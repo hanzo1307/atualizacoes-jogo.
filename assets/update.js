@@ -1,16 +1,16 @@
-/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.17).
+/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.18).
    Manter igual ao update.json/manifesto.json. */
 (function(){
 var manifest=
 {
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.17",
-  "versionCode": 50,
+  "latestVersion": "Beta2.18",
+  "versionCode": 51,
   "releasedAt": "2026-12-29",
   "mandatory": false,
-  "title": "Ícones novos, loja que equipa e campanha com história e dificuldade",
-  "summary": "Personagem agora compra e equipa na loja: comprou, equipou — a campanha começa com ele, sem tela de escolha de personagens antes da partida solo. Ao clicar em CAMPANHA, aparece a história do jogo e a escolha de dificuldade (Fácil, Médio, Difícil e HARD, com a barreira do monstro de cada uma) — o sobrevivente equipado da loja aparece discretamente e é só começar. Ícones novos gerados por imagem, sem emoji: armas, balas, dardos, cartuchos, sinalizador, garrafa, pilhas, medicamento, bandagem e lanterna na loja, na mochila e na hotbar. Códigos secretos na pegada da referência, com painel central e histórico real de resgates. Configurações novas na pegada da referência, com categorias à esquerda e cartões de qualidade/FPS. Loja nova com categorias ARMAS, PERSONAGENS e ITENS. Botão JOGAR FORA grande e óbvio ao tocar num item da mochila: cai no chão na frente, pega de volta direto na mão, aliado também pega, sem duplicar. Vistoria em todos os andares: o painel claro de apoio na boca da escadaria foi removido nas 4 caixas. Painel de vida/integridade/moedas mais pra cima, longe do analógico, e pontinhos coloridos na bússola (vermelho, verde, azul e roxo). Nome do multiplayer fixo neste aparelho e tela multiplayer nova com salas recentes reais. Desempenho melhor no multiplayer e no gráfico. Salvamentos e progresso intactos.",
+  "title": "Ícones da loja e da mochila corrigidos, título sem duplicar",
+  "summary": "Ícones da loja e da mochila corrigidos e título da loja sem duplicar: armas, itens, munição e categorias aparecem de verdade, sem imagem quebrada, sem sobrepor e sem piscar — sem emoji como ícone. Personagem agora compra e equipa na loja: comprou, equipou — a campanha começa com ele, sem tela de escolha de personagens antes da partida solo. Ao clicar em CAMPANHA, aparece a história do jogo e a escolha de dificuldade (Fácil, Médio, Difícil e HARD, com a barreira do monstro de cada uma) — o sobrevivente equipado da loja aparece discretamente e é só começar. Ícones novos gerados por imagem, sem emoji: armas, balas, dardos, cartuchos, sinalizador, garrafa, pilhas, medicamento, bandagem e lanterna na loja, na mochila e na hotbar. Códigos secretos na pegada da referência, com painel central e histórico real de resgates. Configurações novas na pegada da referência, com categorias à esquerda e cartões de qualidade/FPS. Loja nova com categorias ARMAS, PERSONAGENS e ITENS. Botão JOGAR FORA grande e óbvio ao tocar num item da mochila: cai no chão na frente, pega de volta direto na mão, aliado também pega, sem duplicar. Vistoria em todos os andares: o painel claro de apoio na boca da escadaria foi removido nas 4 caixas. Painel de vida/integridade/moedas mais pra cima, longe do analógico, e pontinhos coloridos na bússola (vermelho, verde, azul e roxo). Nome do multiplayer fixo neste aparelho e tela multiplayer nova com salas recentes reais. Desempenho melhor no multiplayer e no gráfico. Salvamentos e progresso intactos.",
   "image": "assets/menu-novo.jpg",
   "categories": {
     "novidades": [
@@ -45,6 +45,7 @@ var manifest=
       "Pacotes do multiplayer menores e parceiro longe sem custar desenho nem animação."
     ],
     "correcoes": [
+      "Ícones da mochila corrigidos: armas, munição, lanterna e categorias aparecem de verdade, sem imagem quebrada, sem sobrepor e sem piscar — na mochila, na loja e na hotbar, sem emoji como ícone.",
       "Vistoria em todos os andares: a tábua/painel claro que ainda aparecia na boca da escadaria foi removida (apoio virou montante escuro recuado) e painéis iguais foram conferidos nos 4 andares.",
       "Cabeça dos jogadores girando: olhar com teto de desvio e rosto junto com a cabeça.",
       "Armas sem som: áudios recarregam se falharem e o som acorda ao usar a arma.",
@@ -62,8 +63,8 @@ var manifest=
   },
   "notes": [
     {
-      "b": "O que chegou de novo:",
-      "t": " ícones de armas, munição e itens gerados por imagem, sem emoji, na loja, na mochila e na hotbar (Beta2.17)."
+      "b": "Correção:",
+      "t": " Ícones da mochila corrigidos: armas, munição, lanterna e categorias aparecem de verdade, sem imagem quebrada, sem sobrepor e sem piscar — na mochila, na loja e na hotbar, sem emoji como ícone. (Beta2.18)."
     },
     {
       "b": "Atualização:",
@@ -139,6 +140,33 @@ var manifest=
     "assets/icons/tranqGun.webp"
   ],
   "history": [
+    {
+      "version": "Beta2.18",
+      "releasedAt": "2026-12-29",
+      "title": "Ícones da loja e da mochila corrigidos, título sem duplicar",
+      "image": "assets/menu-novo.jpg",
+      "summary": "Ícones da loja e da mochila corrigidos e título da loja sem duplicar: armas, itens, munição e categorias aparecem de verdade, sem imagem quebrada, sem sobrepor e sem piscar — sem emoji como ícone. Personagem agora compra e equipa na loja: comprou, equipou — a campanha começa com ele, sem tela de escolha de personagens antes da partida solo. Ao clicar em CAMPANHA, aparece a história do jogo e a escolha de dificuldade (Fácil, Médio, Difícil e HARD, com a barreira do monstro de cada uma) — o sobrevivente equipado da loja aparece discretamente e é só começar. Ícones novos gerados por imagem, sem emoji: armas, balas, dardos, cartuchos, sinalizador, garrafa, pilhas, medicamento, bandagem e lanterna na loja, na mochila e na hotbar. Códigos secretos na pegada da referência, com painel central e histórico real de resgates. Configurações novas na pegada da referência, com categorias à esquerda e cartões de qualidade/FPS. Loja nova com categorias ARMAS, PERSONAGENS e ITENS. Botão JOGAR FORA grande e óbvio ao tocar num item da mochila: cai no chão na frente, pega de volta direto na mão, aliado também pega, sem duplicar. Vistoria em todos os andares: o painel claro de apoio na boca da escadaria foi removido nas 4 caixas. Painel de vida/integridade/moedas mais pra cima, longe do analógico, e pontinhos coloridos na bússola (vermelho, verde, azul e roxo). Nome do multiplayer fixo neste aparelho e tela multiplayer nova com salas recentes reais. Desempenho melhor no multiplayer e no gráfico. Salvamentos e progresso intactos.",
+      "highlights": [
+        "Ícones da mochila corrigidos: armas, munição, lanterna e categorias aparecem de verdade, sem imagem quebrada, sem sobrepor e sem piscar — na mochila, na loja e na hotbar, sem emoji como ícone."
+      ],
+      "categories": {
+        "novidades": [],
+        "melhorias": [],
+        "correcoes": [
+          "Ícones da mochila corrigidos: armas, munição, lanterna e categorias aparecem de verdade, sem imagem quebrada, sem sobrepor e sem piscar — na mochila, na loja e na hotbar, sem emoji como ícone."
+        ]
+      },
+      "notes": [
+        {
+          "b": "Correção:",
+          "t": " Ícones da mochila corrigidos: armas, munição, lanterna e categorias aparecem de verdade, sem imagem quebrada, sem sobrepor e sem piscar — na mochila, na loja e na hotbar, sem emoji como ícone. (Beta2.18)."
+        },
+        {
+          "b": "Atualização:",
+          "t": " baixa só os arquivos alterados e mantém a versão anterior se algo falhar."
+        }
+      ]
+    },
     {
       "version": "Beta2.17",
       "releasedAt": "2026-12-29",
@@ -612,7 +640,7 @@ var manifest=
       "assets/icons/tranqGun.webp"
     ],
     "fileHashes": {
-      "index.html": "ddedcf725c446020d6012cccd26e8b1ac200da72f4c3264e80e09ed4d6239c8c",
+      "index.html": "f8e20c9b522a6704cba2044a73542d8f3cd5289478b6192fc673d1d4f6b4664c",
       "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -651,14 +679,14 @@ var manifest=
       "assets/icons/sinalizador.webp": "286fe8296cfd011ec4d2c57af93249e16efb55891cf4b2c771364cc22d1d961b",
       "assets/icons/tranqGun.webp": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780"
     },
-    "totalBytes": 13098797,
+    "totalBytes": 13107406,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "ddedcf725c446020d6012cccd26e8b1ac200da72f4c3264e80e09ed4d6239c8c",
+    "index.html": "f8e20c9b522a6704cba2044a73542d8f3cd5289478b6192fc673d1d4f6b4664c",
     "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -752,6 +780,7 @@ var manifest=
     "wss": true
   },
   "highlights": [
+    "Ícones da loja e da mochila corrigidos e título da loja sem duplicar: armas, itens, munição e categorias aparecem de verdade, sem imagem quebrada, sem sobrepor e sem piscar — sem emoji como ícone.",
     "10 vistorias em todos os andares + desempenho: grade do subsolo não prende mais quem está dentro, caches da sala secreta só por dentro, documentos sem contar duplicado no co-op, monstro volta em 8s exatos, luzes dentro do teto, folhas do elevador deslizam, exterior não vira 2º andar no áudio, reconexão e drops do multiplayer mais confiáveis.",
     "Personagem agora compra e equipa na loja: comprou, equipou — a campanha começa com ele, sem tela de escolha de personagens antes da partida solo.",
     "CAMPANHA / SOLO na pegada nova: história curta, SELECIONE A DIFICULDADE com Fácil, Médio, Difícil e HARD à esquerda e painel com recursos, ameaças, experiência e barreira inicial de cada uma — o sobrevivente equipado da loja aparece discretamente e é só tocar em ACORDAR.",
