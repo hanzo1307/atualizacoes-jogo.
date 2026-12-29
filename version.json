@@ -1,13 +1,13 @@
 {
   "game": "03:17",
-  "version": "Beta2.16",
-  "versionCode": 49,
+  "version": "Beta2.17",
+  "versionCode": 50,
   "preparedAt": "2026-12-29T12:33:00-03:00",
   "entry": "index.html",
   "basePath": ".",
   "optimization": {
     "indexHtmlBeforeBytes": 84933369,
-    "indexHtmlAfterBytes": 2210323,
+    "indexHtmlAfterBytes": 2215947,
     "embeddedDataUrisRemoved": 168,
     "uniqueAssetsExternalized": 23,
     "note": "Assets extraídos sem perda (bytes idênticos, SHA-256 conferidos); referências restauradas para caminhos relativos assets/ originais.",
@@ -92,13 +92,13 @@
     },
     {
       "path": "assets/manifesto.js",
-      "sizeBytes": 47314,
-      "sha256": "b2558cd4af11ab04fb6941fb8502ca042242ba4bebb5c6cb1d3f8edb96e87f31"
+      "sizeBytes": 54250,
+      "sha256": "bdfc738eaebb3b99242afa53927662acdc4727b1eb6a1d349f76ef81e121f7d3"
     },
     {
       "path": "assets/manifesto.json",
-      "sizeBytes": 47000,
-      "sha256": "f0c217029c33641a0229300ea381fab547ac5bb54e218e1e7a1d5fc55cb9ce9e"
+      "sizeBytes": 53958,
+      "sha256": "235a8e63204f5abce42601890b88716524320f6db04a2b7fba7efba60ee09919"
     },
     {
       "path": "assets/menu-corredor.webp",
@@ -152,27 +152,97 @@
     },
     {
       "path": "assets/update.js",
-      "sizeBytes": 47314,
-      "sha256": "b2558cd4af11ab04fb6941fb8502ca042242ba4bebb5c6cb1d3f8edb96e87f31"
+      "sizeBytes": 54250,
+      "sha256": "bdfc738eaebb3b99242afa53927662acdc4727b1eb6a1d349f76ef81e121f7d3"
     },
     {
       "path": "assets/update.json",
-      "sizeBytes": 47000,
-      "sha256": "f0c217029c33641a0229300ea381fab547ac5bb54e218e1e7a1d5fc55cb9ce9e"
+      "sizeBytes": 53958,
+      "sha256": "235a8e63204f5abce42601890b88716524320f6db04a2b7fba7efba60ee09919"
     },
     {
       "path": "index.html",
-      "sizeBytes": 2210323,
-      "sha256": "8ce432b17ab2e918f822fc8260f3191cb032c0e0c9399b2e47b8a0b1044de964"
+      "sizeBytes": 2234438,
+      "sha256": "ddedcf725c446020d6012cccd26e8b1ac200da72f4c3264e80e09ed4d6239c8c"
     },
     {
       "path": "assets/rato-guincho.mp3",
       "sizeBytes": 11775,
       "sha256": "08f64607d788410e12794c21345584e65946123013a51cbd7e418b3b9faba3c1"
+    },
+    {
+      "path": "assets/icons/balas.webp",
+      "sizeBytes": 4438,
+      "sha256": "ccef900fe5b6fcab1f24228fdfac90ca7feaef61124acfa7db292e49eb99c680"
+    },
+    {
+      "path": "assets/icons/bandagem.webp",
+      "sizeBytes": 5152,
+      "sha256": "f7a8a1faccbc882af7480fda1fe0c51fa5ee98890511ceaffee00445f878016f"
+    },
+    {
+      "path": "assets/icons/bastao.webp",
+      "sizeBytes": 2556,
+      "sha256": "3b1d438e06924674ae839ad3d4d682f1ed12dcb602ecbbe9f0c601a72ad41fd7"
+    },
+    {
+      "path": "assets/icons/cartuchos.webp",
+      "sizeBytes": 3460,
+      "sha256": "17afd77fa18e75e07102229bc796c5c101708b3bb3ff0860821b2344a49cc884"
+    },
+    {
+      "path": "assets/icons/choque.webp",
+      "sizeBytes": 5650,
+      "sha256": "ccae9459ada07221eeab495fe00068b424aa9bb492783e0b092069b76ca801ca"
+    },
+    {
+      "path": "assets/icons/dardos.webp",
+      "sizeBytes": 4986,
+      "sha256": "a69aba322974cff089699d79be05131f164dc8f74ba1b7d65d4b7637567d1a1d"
+    },
+    {
+      "path": "assets/icons/escopeta.webp",
+      "sizeBytes": 2528,
+      "sha256": "a7384e90bc77f121c2e08e3a84d63ea42f0188f544dd549d51b3382bbeabe062"
+    },
+    {
+      "path": "assets/icons/garrafa.webp",
+      "sizeBytes": 5252,
+      "sha256": "875f6a3bf4b44bae7bf70ad2f5330216d9e3abd26f6424a6ec8e08303642d415"
+    },
+    {
+      "path": "assets/icons/lanterna.webp",
+      "sizeBytes": 3444,
+      "sha256": "5403cab9c92f9962072aadddbb16a5049be5b68f947f3e489c5cf42b5a246ea4"
+    },
+    {
+      "path": "assets/icons/pilhas.webp",
+      "sizeBytes": 2772,
+      "sha256": "91bd3055a46d95a9c78a1f9d4e9341b521c0af341b14e725213690a6c2dc6ab4"
+    },
+    {
+      "path": "assets/icons/pistola.webp",
+      "sizeBytes": 4104,
+      "sha256": "4858ceafef318030c3e5d1f372163e79ee1d2454f7484653307303fc28cf7fbf"
+    },
+    {
+      "path": "assets/icons/remedio.webp",
+      "sizeBytes": 3844,
+      "sha256": "7a3df04d48fe9fec95a9a76b42010fd8a79cf98259341e68a69a34eb2aa4d8f4"
+    },
+    {
+      "path": "assets/icons/sinalizador.webp",
+      "sizeBytes": 6012,
+      "sha256": "286fe8296cfd011ec4d2c57af93249e16efb55891cf4b2c771364cc22d1d961b"
+    },
+    {
+      "path": "assets/icons/tranqGun.webp",
+      "sizeBytes": 3786,
+      "sha256": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780"
     }
   ],
-  "totalBytes": 13205326,
-  "fileCount": 29,
+  "totalBytes": 13315213,
+  "fileCount": 43,
   "updateServer": {
     "primaryBase": "https://raw.githubusercontent.com/hanzo1307/atualizacoes-jogo./main/",
     "fallbackBase": "https://cdn.jsdelivr.net/gh/hanzo1307/atualizacoes-jogo.@main/",

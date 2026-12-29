@@ -1,19 +1,22 @@
-/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.16).
+/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.17).
    Manter igual ao update.json/manifesto.json. */
 (function(){
 var manifest=
 {
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.16",
-  "versionCode": 49,
+  "latestVersion": "Beta2.17",
+  "versionCode": 50,
   "releasedAt": "2026-12-29",
   "mandatory": false,
-  "title": "Loja, configurações e códigos novos, multiplayer com nome fixo e mais leve",
-  "summary": "Códigos secretos na pegada da referência, com painel central e histórico real de resgates. Configurações novas na pegada da referência, com categorias à esquerda e cartões de qualidade/FPS. Loja nova com categorias ARMAS, PERSONAGENS e ITENS. Botão JOGAR FORA grande e óbvio ao tocar num item da mochila: cai no chão na frente, pega de volta direto na mão, aliado também pega, sem duplicar. Vistoria em todos os andares: o painel claro de apoio na boca da escadaria foi removido nas 4 caixas. Painel de vida/integridade/moedas mais pra cima, longe do analógico, e pontinhos coloridos na bússola (vermelho, verde, azul e roxo). Nome do multiplayer fixo neste aparelho e tela multiplayer nova com salas recentes reais. Desempenho melhor no multiplayer e no gráfico. Salvamentos e progresso intactos.",
+  "title": "Ícones novos, loja que equipa e campanha com história e dificuldade",
+  "summary": "Personagem agora compra e equipa na loja: comprou, equipou — a campanha começa com ele, sem tela de escolha de personagens antes da partida solo. Ao clicar em CAMPANHA, aparece a história do jogo e a escolha de dificuldade (Fácil, Médio, Difícil e HARD, com a barreira do monstro de cada uma) — o sobrevivente equipado da loja aparece discretamente e é só começar. Ícones novos gerados por imagem, sem emoji: armas, balas, dardos, cartuchos, sinalizador, garrafa, pilhas, medicamento, bandagem e lanterna na loja, na mochila e na hotbar. Códigos secretos na pegada da referência, com painel central e histórico real de resgates. Configurações novas na pegada da referência, com categorias à esquerda e cartões de qualidade/FPS. Loja nova com categorias ARMAS, PERSONAGENS e ITENS. Botão JOGAR FORA grande e óbvio ao tocar num item da mochila: cai no chão na frente, pega de volta direto na mão, aliado também pega, sem duplicar. Vistoria em todos os andares: o painel claro de apoio na boca da escadaria foi removido nas 4 caixas. Painel de vida/integridade/moedas mais pra cima, longe do analógico, e pontinhos coloridos na bússola (vermelho, verde, azul e roxo). Nome do multiplayer fixo neste aparelho e tela multiplayer nova com salas recentes reais. Desempenho melhor no multiplayer e no gráfico. Salvamentos e progresso intactos.",
   "image": "assets/menu-novo.jpg",
   "categories": {
     "novidades": [
+      "Personagem agora compra e equipa na loja: comprou, equipou — a campanha começa com ele, sem tela de escolha de personagens antes da partida solo.",
+      "CAMPANHA / SOLO na pegada nova: história curta, SELECIONE A DIFICULDADE com Fácil, Médio, Difícil e HARD à esquerda e painel com recursos, ameaças, experiência e barreira inicial de cada uma — o sobrevivente equipado da loja aparece discretamente e é só tocar em ACORDAR.",
+      "Ícones novos gerados por imagem, sem emoji: armas, balas, dardos, cartuchos, sinalizador, garrafa, pilhas, medicamento, bandagem e lanterna na loja, na mochila e na hotbar.",
       "Códigos secretos na pegada da referência: corredor escuro, título 03:17, painel central, campo e botão grandes e histórico real de resgates neste aparelho.",
       "Configurações novas na pegada da referência: corredor escuro, GRÁFICOS / CONTROLES / ÁUDIO / INTERFACE à esquerda, cartões LEVE / MÉDIO / ALTO / ULTRA e FPS 30 / 60 / 90 / 120 / AUTO — tudo funcional, salvo neste aparelho e aplicado na hora.",
       "Loja nova na pegada da referência: menu ARMAS / PERSONAGENS / ITENS à esquerda, cartões com retrato, preço e COMPRAR, moedas no topo — os 7 sobreviventes reais, armas e itens reais, sem moeda inventada.",
@@ -60,7 +63,7 @@ var manifest=
   "notes": [
     {
       "b": "O que chegou de novo:",
-      "t": " botão JOGAR FORA direto na mochila ao tocar no item, tábua da escadaria removida, nome do multiplayer fixo neste aparelho, tela multiplayer nova com salas recentes reais (só as que você criou ou entrou) e desempenho melhor no multiplayer e no gráfico e configurações novas e códigos secretos na pegada da referência (Beta2.16)."
+      "t": " ícones de armas, munição e itens gerados por imagem, sem emoji, na loja, na mochila e na hotbar (Beta2.17)."
     },
     {
       "b": "Atualização:",
@@ -85,9 +88,9 @@ var manifest=
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.16.apk",
+    "apkFileName": "0317-Beta2.17.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.16.zip",
+    "zipFileName": "03-17-Beta2.17.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -119,9 +122,30 @@ var manifest=
     "assets/temporex-numbers.mp3",
     "assets/manifesto.js",
     "assets/manifesto.json",
-    "assets/rato-guincho.mp3"
+    "assets/rato-guincho.mp3",
+    "assets/icons/balas.webp",
+    "assets/icons/bandagem.webp",
+    "assets/icons/bastao.webp",
+    "assets/icons/cartuchos.webp",
+    "assets/icons/choque.webp",
+    "assets/icons/dardos.webp",
+    "assets/icons/escopeta.webp",
+    "assets/icons/garrafa.webp",
+    "assets/icons/lanterna.webp",
+    "assets/icons/pilhas.webp",
+    "assets/icons/pistola.webp",
+    "assets/icons/remedio.webp",
+    "assets/icons/sinalizador.webp",
+    "assets/icons/tranqGun.webp"
   ],
   "history": [
+    {
+      "version": "Beta2.17",
+      "releasedAt": "2026-12-29",
+      "title": "Ícones de armas e munição gerados por imagem, sem emoji",
+      "image": "assets/menu-novo.jpg",
+      "summary": "Ícones novos gerados por imagem, sem emoji: armas, balas, dardos, cartuchos, sinalizador, garrafa, pilhas, medicamento, bandagem e lanterna na loja, na mochila e na hotbar. Códigos secretos na pegada da referência, com painel central e histórico real de resgates. Configurações novas na pegada da referência, com categorias à esquerda e cartões de qualidade/FPS. Loja nova com categorias ARMAS, PERSONAGENS e ITENS. Botão JOGAR FORA grande e óbvio ao tocar num item da mochila: cai no chão na frente, pega de volta direto na mão, aliado também pega, sem duplicar. Vistoria em todos os andares: o painel claro de apoio na boca da escadaria foi removido nas 4 caixas. Painel de vida/integridade/moedas mais pra cima, longe do analógico, e pontinhos coloridos na bússola (vermelho, verde, azul e roxo). Nome do multiplayer fixo neste aparelho e tela multiplayer nova com salas recentes reais. Desempenho melhor no multiplayer e no gráfico. Salvamentos e progresso intactos."
+    },
     {
       "version": "Beta2.16",
       "releasedAt": "2026-12-29",
@@ -571,10 +595,24 @@ var manifest=
       "assets/surv-male-a.glb",
       "assets/surv-male-b.glb",
       "assets/temporex-numbers.mp3",
-      "assets/rato-guincho.mp3"
+      "assets/rato-guincho.mp3",
+      "assets/icons/balas.webp",
+      "assets/icons/bandagem.webp",
+      "assets/icons/bastao.webp",
+      "assets/icons/cartuchos.webp",
+      "assets/icons/choque.webp",
+      "assets/icons/dardos.webp",
+      "assets/icons/escopeta.webp",
+      "assets/icons/garrafa.webp",
+      "assets/icons/lanterna.webp",
+      "assets/icons/pilhas.webp",
+      "assets/icons/pistola.webp",
+      "assets/icons/remedio.webp",
+      "assets/icons/sinalizador.webp",
+      "assets/icons/tranqGun.webp"
     ],
     "fileHashes": {
-      "index.html": "8ce432b17ab2e918f822fc8260f3191cb032c0e0c9399b2e47b8a0b1044de964",
+      "index.html": "ddedcf725c446020d6012cccd26e8b1ac200da72f4c3264e80e09ed4d6239c8c",
       "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -597,16 +635,30 @@ var manifest=
       "assets/surv-male-a.glb": "699cbb06a252d370f42f1c903317826679969a55249c4fff81eb30134e42b61f",
       "assets/surv-male-b.glb": "fad00f6b6e48f0c948dd9b8608aeb14a11fd266db645056608ab7d6f2c3dec8c",
       "assets/temporex-numbers.mp3": "f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf",
-      "assets/rato-guincho.mp3": "08f64607d788410e12794c21345584e65946123013a51cbd7e418b3b9faba3c1"
+      "assets/rato-guincho.mp3": "08f64607d788410e12794c21345584e65946123013a51cbd7e418b3b9faba3c1",
+      "assets/icons/balas.webp": "ccef900fe5b6fcab1f24228fdfac90ca7feaef61124acfa7db292e49eb99c680",
+      "assets/icons/bandagem.webp": "f7a8a1faccbc882af7480fda1fe0c51fa5ee98890511ceaffee00445f878016f",
+      "assets/icons/bastao.webp": "3b1d438e06924674ae839ad3d4d682f1ed12dcb602ecbbe9f0c601a72ad41fd7",
+      "assets/icons/cartuchos.webp": "17afd77fa18e75e07102229bc796c5c101708b3bb3ff0860821b2344a49cc884",
+      "assets/icons/choque.webp": "ccae9459ada07221eeab495fe00068b424aa9bb492783e0b092069b76ca801ca",
+      "assets/icons/dardos.webp": "a69aba322974cff089699d79be05131f164dc8f74ba1b7d65d4b7637567d1a1d",
+      "assets/icons/escopeta.webp": "a7384e90bc77f121c2e08e3a84d63ea42f0188f544dd549d51b3382bbeabe062",
+      "assets/icons/garrafa.webp": "875f6a3bf4b44bae7bf70ad2f5330216d9e3abd26f6424a6ec8e08303642d415",
+      "assets/icons/lanterna.webp": "5403cab9c92f9962072aadddbb16a5049be5b68f947f3e489c5cf42b5a246ea4",
+      "assets/icons/pilhas.webp": "91bd3055a46d95a9c78a1f9d4e9341b521c0af341b14e725213690a6c2dc6ab4",
+      "assets/icons/pistola.webp": "4858ceafef318030c3e5d1f372163e79ee1d2454f7484653307303fc28cf7fbf",
+      "assets/icons/remedio.webp": "7a3df04d48fe9fec95a9a76b42010fd8a79cf98259341e68a69a34eb2aa4d8f4",
+      "assets/icons/sinalizador.webp": "286fe8296cfd011ec4d2c57af93249e16efb55891cf4b2c771364cc22d1d961b",
+      "assets/icons/tranqGun.webp": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780"
     },
-    "totalBytes": 13016698,
+    "totalBytes": 13098797,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "8ce432b17ab2e918f822fc8260f3191cb032c0e0c9399b2e47b8a0b1044de964",
+    "index.html": "ddedcf725c446020d6012cccd26e8b1ac200da72f4c3264e80e09ed4d6239c8c",
     "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -629,7 +681,21 @@ var manifest=
     "assets/surv-male-a.glb": "699cbb06a252d370f42f1c903317826679969a55249c4fff81eb30134e42b61f",
     "assets/surv-male-b.glb": "fad00f6b6e48f0c948dd9b8608aeb14a11fd266db645056608ab7d6f2c3dec8c",
     "assets/temporex-numbers.mp3": "f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf",
-    "assets/rato-guincho.mp3": "08f64607d788410e12794c21345584e65946123013a51cbd7e418b3b9faba3c1"
+    "assets/rato-guincho.mp3": "08f64607d788410e12794c21345584e65946123013a51cbd7e418b3b9faba3c1",
+    "assets/icons/balas.webp": "ccef900fe5b6fcab1f24228fdfac90ca7feaef61124acfa7db292e49eb99c680",
+    "assets/icons/bandagem.webp": "f7a8a1faccbc882af7480fda1fe0c51fa5ee98890511ceaffee00445f878016f",
+    "assets/icons/bastao.webp": "3b1d438e06924674ae839ad3d4d682f1ed12dcb602ecbbe9f0c601a72ad41fd7",
+    "assets/icons/cartuchos.webp": "17afd77fa18e75e07102229bc796c5c101708b3bb3ff0860821b2344a49cc884",
+    "assets/icons/choque.webp": "ccae9459ada07221eeab495fe00068b424aa9bb492783e0b092069b76ca801ca",
+    "assets/icons/dardos.webp": "a69aba322974cff089699d79be05131f164dc8f74ba1b7d65d4b7637567d1a1d",
+    "assets/icons/escopeta.webp": "a7384e90bc77f121c2e08e3a84d63ea42f0188f544dd549d51b3382bbeabe062",
+    "assets/icons/garrafa.webp": "875f6a3bf4b44bae7bf70ad2f5330216d9e3abd26f6424a6ec8e08303642d415",
+    "assets/icons/lanterna.webp": "5403cab9c92f9962072aadddbb16a5049be5b68f947f3e489c5cf42b5a246ea4",
+    "assets/icons/pilhas.webp": "91bd3055a46d95a9c78a1f9d4e9341b521c0af341b14e725213690a6c2dc6ab4",
+    "assets/icons/pistola.webp": "4858ceafef318030c3e5d1f372163e79ee1d2454f7484653307303fc28cf7fbf",
+    "assets/icons/remedio.webp": "7a3df04d48fe9fec95a9a76b42010fd8a79cf98259341e68a69a34eb2aa4d8f4",
+    "assets/icons/sinalizador.webp": "286fe8296cfd011ec4d2c57af93249e16efb55891cf4b2c771364cc22d1d961b",
+    "assets/icons/tranqGun.webp": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780"
   },
   "multiplayer": {
     "revision": 3,
@@ -686,6 +752,10 @@ var manifest=
     "wss": true
   },
   "highlights": [
+    "10 vistorias em todos os andares + desempenho: grade do subsolo não prende mais quem está dentro, caches da sala secreta só por dentro, documentos sem contar duplicado no co-op, monstro volta em 8s exatos, luzes dentro do teto, folhas do elevador deslizam, exterior não vira 2º andar no áudio, reconexão e drops do multiplayer mais confiáveis.",
+    "Personagem agora compra e equipa na loja: comprou, equipou — a campanha começa com ele, sem tela de escolha de personagens antes da partida solo.",
+    "CAMPANHA / SOLO na pegada nova: história curta, SELECIONE A DIFICULDADE com Fácil, Médio, Difícil e HARD à esquerda e painel com recursos, ameaças, experiência e barreira inicial de cada uma — o sobrevivente equipado da loja aparece discretamente e é só tocar em ACORDAR.",
+    "Ícones novos gerados por imagem, sem emoji: armas, balas, dardos, cartuchos, sinalizador, garrafa, pilhas, medicamento, bandagem e lanterna na loja, na mochila e na hotbar.",
     "Códigos secretos na pegada da referência: corredor escuro, título 03:17, painel central, campo e botão grandes e histórico real de resgates neste aparelho.",
     "Configurações novas na pegada da referência: corredor escuro, GRÁFICOS / CONTROLES / ÁUDIO / INTERFACE à esquerda, cartões LEVE / MÉDIO / ALTO / ULTRA e FPS 30 / 60 / 90 / 120 / AUTO — tudo funcional, salvo neste aparelho e aplicado na hora.",
     "Loja nova na pegada da referência: menu ARMAS / PERSONAGENS / ITENS à esquerda, cartões com retrato, preço e COMPRAR, moedas no topo — os 7 sobreviventes reais, armas e itens reais, sem moeda inventada.",
@@ -718,7 +788,6 @@ var manifest=
     "Pegou do chão, foi pra mão: arma ou item de defesa largado entra equipado na hora, trocando com o que estava na mão sem perder nada — e o sinalizador aceso largado no chão dá pra pegar de volta, aceso pelo tempo que falta."
   ]
 };
-window.__0317_UPDATE_MANIFEST__=manifest;
-if(window.__0317UpdateManifest)window.__0317UpdateManifest(manifest,
-  document.currentScript?document.currentScript.src:"");
+if(typeof window!=="undefined")window.__0317_UPDATE_MANIFEST__=manifest;
+if(typeof module!=="undefined"&&module.exports)module.exports=manifest;
 })();
