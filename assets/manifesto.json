@@ -1,16 +1,24 @@
 {
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.15",
-  "versionCode": 48,
+  "latestVersion": "Beta2.16",
+  "versionCode": 49,
   "releasedAt": "2026-12-29",
   "mandatory": false,
-  "title": "Dropar itens, escadas confiáveis e monstro audível",
-  "summary": "Multiplayer com menos travada, dropar itens no chão e pegar de volta, escadas sem oscilar de andar, chuva mais baixa com o monstro audível, espectador com lanterna infinita, monstro some por 8 segundos quando mata, sinalizador aceso na mão por 2 minutos, cabeça sem girar, HUD com bússola e som das armas corrigido. Garrafa quebrando com o vidro do áudio do Renato. Salvamentos e progresso intactos. Vistoria completa dos andares 1, 2 e 3 com correções de arquitetura, monstro, áudio entre andares e sincronização do co-op. E o 3º andar ganhou moedas, ratos, baratas e o objetivo secundário do registro da direção. Segunda vistoria completa com correções de espectador, monstro, co-op e áudio, otimização em todos os andares e ratos com o guincho do áudio do Renato. Morreu, volta pra sala inicial.",
+  "title": "Loja, configurações e códigos novos, multiplayer com nome fixo e mais leve",
+  "summary": "Códigos secretos na pegada da referência, com painel central e histórico real de resgates. Configurações novas na pegada da referência, com categorias à esquerda e cartões de qualidade/FPS. Loja nova com categorias ARMAS, PERSONAGENS e ITENS. Botão JOGAR FORA grande e óbvio ao tocar num item da mochila: cai no chão na frente, pega de volta direto na mão, aliado também pega, sem duplicar. Vistoria em todos os andares: o painel claro de apoio na boca da escadaria foi removido nas 4 caixas. Painel de vida/integridade/moedas mais pra cima, longe do analógico, e pontinhos coloridos na bússola (vermelho, verde, azul e roxo). Nome do multiplayer fixo neste aparelho e tela multiplayer nova com salas recentes reais. Desempenho melhor no multiplayer e no gráfico. Salvamentos e progresso intactos.",
   "image": "assets/menu-novo.jpg",
   "categories": {
     "novidades": [
+      "Códigos secretos na pegada da referência: corredor escuro, título 03:17, painel central, campo e botão grandes e histórico real de resgates neste aparelho.",
+      "Configurações novas na pegada da referência: corredor escuro, GRÁFICOS / CONTROLES / ÁUDIO / INTERFACE à esquerda, cartões LEVE / MÉDIO / ALTO / ULTRA e FPS 30 / 60 / 90 / 120 / AUTO — tudo funcional, salvo neste aparelho e aplicado na hora.",
+      "Loja nova na pegada da referência: menu ARMAS / PERSONAGENS / ITENS à esquerda, cartões com retrato, preço e COMPRAR, moedas no topo — os 7 sobreviventes reais, armas e itens reais, sem moeda inventada.",
+      "Multiplayer: seu nome fica fixo neste aparelho — digitou uma vez, já vem preenchido ao abrir (Vinícius é só o exemplo).",
+      "Tela multiplayer nova: ENTRAR EM SALA e CRIAR SALA à esquerda, LISTA DE SALAS à direita — só salas recentes reais deste aparelho, sem sala inventada; tocar numa recente preenche o código.",
+      "Desempenho: pacotes do multiplayer menores, estado só quando muda, voz mais leve e luzes de efeito sem travar o primeiro tiro/sinalizador.",
+      "Mochila: toque num item e aparece o botão grande JOGAR FORA — o item cai no chão na sua frente e você ou um aliado pega de volta. Não some.",
       "Agora dá pra dropar itens: botão LARGAR no inventário, o item cai no chão e você ou um aliado pega de volta.",
+      "Painel de vida, integridade e moedas mais pra cima, longe do analógico — na bússola, cada jogador tem um pontinho da sua cor — vermelho, verde, azul e roxo (caído pisca com contorno branco), sem nome e sem vida de aliado.",
       "Multiplayer mais leve: menos travada jogando com a equipe.",
       "Quem vira espectador fica com a lanterna infinita.",
       "Quando o monstro mata um jogador, ele some por 8 segundos.",
@@ -26,9 +34,11 @@
       "Pegou do chão, foi pra mão: arma ou item de defesa largado entra equipado na hora, trocando com o que estava na mão sem perder nada — e o sinalizador aceso largado no chão dá pra pegar de volta, aceso pelo tempo que falta."
     ],
     "melhorias": [
+      "Desempenho: pacotes do multiplayer menores, estado só quando muda, voz mais leve e luzes de efeito sem travar o primeiro tiro/sinalizador.",
       "Pacotes do multiplayer menores e parceiro longe sem custar desenho nem animação."
     ],
     "correcoes": [
+      "Vistoria em todos os andares: a tábua/painel claro que ainda aparecia na boca da escadaria foi removida (apoio virou montante escuro recuado) e painéis iguais foram conferidos nos 4 andares.",
       "Cabeça dos jogadores girando: olhar com teto de desvio e rosto junto com a cabeça.",
       "Armas sem som: áudios recarregam se falharem e o som acorda ao usar a arma.",
       "Escadas mais confiáveis: a troca de andar não oscila mais no patamar e voltar na hora funciona.",
@@ -46,7 +56,7 @@
   "notes": [
     {
       "b": "O que chegou de novo:",
-      "t": " dropar itens no chão, escadas confiáveis, chuva mais baixa com o monstro audível, multiplayer mais leve, espectador com lanterna infinita, monstro some por 8 segundos ao matar, sinalizador 2 minutos na mão, cabeça sem girar, bússola na HUD e som das armas corrigido e garrafa quebrando com o vidro do áudio do Renato (Beta2.15)."
+      "t": " botão JOGAR FORA direto na mochila ao tocar no item, tábua da escadaria removida, nome do multiplayer fixo neste aparelho, tela multiplayer nova com salas recentes reais (só as que você criou ou entrou) e desempenho melhor no multiplayer e no gráfico e configurações novas e códigos secretos na pegada da referência (Beta2.16)."
     },
     {
       "b": "Atualização:",
@@ -71,9 +81,9 @@
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.15.apk",
+    "apkFileName": "0317-Beta2.16.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.15.zip",
+    "zipFileName": "03-17-Beta2.16.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -108,6 +118,49 @@
     "assets/rato-guincho.mp3"
   ],
   "history": [
+    {
+      "version": "Beta2.16",
+      "releasedAt": "2026-12-29",
+      "title": "Loja, configurações e códigos novos, multiplayer com nome fixo e mais leve",
+      "image": "assets/menu-novo.jpg",
+      "summary": "Códigos secretos na pegada da referência. Configurações novas na pegada da referência. Botão JOGAR FORA na mochila, tábua da escadaria removida, nome do multiplayer fixo, tela multiplayer nova com salas recentes reais e desempenho melhor no multiplayer e no gráfico. Salvamentos e progresso intactos.",
+      "highlights": [
+        "Códigos secretos na pegada da referência: corredor escuro, título 03:17, painel central, campo e botão grandes e histórico real de resgates neste aparelho.",
+        "Configurações novas na pegada da referência: corredor escuro, GRÁFICOS / CONTROLES / ÁUDIO / INTERFACE à esquerda, cartões LEVE / MÉDIO / ALTO / ULTRA e FPS 30 / 60 / 90 / 120 / AUTO — tudo funcional, salvo neste aparelho e aplicado na hora.",
+        "Loja nova na pegada da referência: menu ARMAS / PERSONAGENS / ITENS à esquerda, cartões com retrato, preço e COMPRAR, moedas no topo — os 7 sobreviventes reais, armas e itens reais, sem moeda inventada.",
+        "Multiplayer: seu nome fica fixo neste aparelho — digitou uma vez, já vem preenchido ao abrir (Vinícius é só o exemplo).",
+        "Tela multiplayer nova: ENTRAR EM SALA e CRIAR SALA à esquerda, LISTA DE SALAS à direita — só salas recentes reais deste aparelho, sem sala inventada; tocar numa recente preenche o código.",
+        "Desempenho: pacotes do multiplayer menores, estado só quando muda, voz mais leve e luzes de efeito sem travar o primeiro tiro/sinalizador.",
+        "Mochila: toque num item e aparece o botão grande JOGAR FORA — o item cai no chão na sua frente e você ou um aliado pega de volta. Não some.",
+        "Vistoria em todos os andares: a tábua/painel claro que ainda aparecia na boca da escadaria foi removida (apoio virou montante escuro recuado) e painéis iguais foram conferidos nos 4 andares."
+      ],
+      "categories": {
+        "novidades": [
+          "Códigos secretos na pegada da referência: corredor escuro, título 03:17, painel central, campo e botão grandes e histórico real de resgates neste aparelho.",
+          "Configurações novas na pegada da referência: corredor escuro, GRÁFICOS / CONTROLES / ÁUDIO / INTERFACE à esquerda, cartões LEVE / MÉDIO / ALTO / ULTRA e FPS 30 / 60 / 90 / 120 / AUTO — tudo funcional, salvo neste aparelho e aplicado na hora.",
+          "Loja nova na pegada da referência: menu ARMAS / PERSONAGENS / ITENS à esquerda, cartões com retrato, preço e COMPRAR, moedas no topo — os 7 sobreviventes reais, armas e itens reais, sem moeda inventada.",
+          "Multiplayer: seu nome fica fixo neste aparelho — digitou uma vez, já vem preenchido ao abrir (Vinícius é só o exemplo).",
+          "Tela multiplayer nova: ENTRAR EM SALA e CRIAR SALA à esquerda, LISTA DE SALAS à direita — só salas recentes reais deste aparelho, sem sala inventada; tocar numa recente preenche o código.",
+          "Mochila: toque num item e aparece o botão grande JOGAR FORA — o item cai no chão na sua frente e você ou um aliado pega de volta. Não some."
+        ],
+        "melhorias": [
+          "Desempenho: pacotes do multiplayer menores, estado só quando muda, voz mais leve e luzes de efeito sem travar o primeiro tiro/sinalizador."
+        ],
+        "correcoes": [
+          "Vistoria em todos os andares: a tábua/painel claro que ainda aparecia na boca da escadaria foi removida (apoio virou montante escuro recuado) e painéis iguais foram conferidos nos 4 andares."
+        ]
+      },
+      "notes": [
+        {
+          "b": "O que chegou de novo:",
+          "t": " botão JOGAR FORA direto na mochila ao tocar no item, tábua da escadaria removida, nome do multiplayer fixo neste aparelho, tela multiplayer nova com salas recentes reais (só as que você criou ou entrou) e desempenho melhor no multiplayer e no gráfico e configurações novas e códigos secretos na pegada da referência (Beta2.16)."
+        },
+        {
+          "b": "Atualização:",
+          "t": " baixa só os arquivos alterados e mantém a versão anterior se algo falhar."
+        }
+      ]
+    },
     {
       "version": "Beta2.15",
       "releasedAt": "2026-12-29",
@@ -517,7 +570,7 @@
       "assets/rato-guincho.mp3"
     ],
     "fileHashes": {
-      "index.html": "4c19c6505ada82a571b6e2a742fab9bb81861458e7b2a18a28b6ac65a1821b3e",
+      "index.html": "8ce432b17ab2e918f822fc8260f3191cb032c0e0c9399b2e47b8a0b1044de964",
       "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -542,14 +595,14 @@
       "assets/temporex-numbers.mp3": "f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf",
       "assets/rato-guincho.mp3": "08f64607d788410e12794c21345584e65946123013a51cbd7e418b3b9faba3c1"
     },
-    "totalBytes": 12956214,
+    "totalBytes": 13016698,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "4c19c6505ada82a571b6e2a742fab9bb81861458e7b2a18a28b6ac65a1821b3e",
+    "index.html": "8ce432b17ab2e918f822fc8260f3191cb032c0e0c9399b2e47b8a0b1044de964",
     "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -629,6 +682,15 @@
     "wss": true
   },
   "highlights": [
+    "Códigos secretos na pegada da referência: corredor escuro, título 03:17, painel central, campo e botão grandes e histórico real de resgates neste aparelho.",
+    "Configurações novas na pegada da referência: corredor escuro, GRÁFICOS / CONTROLES / ÁUDIO / INTERFACE à esquerda, cartões LEVE / MÉDIO / ALTO / ULTRA e FPS 30 / 60 / 90 / 120 / AUTO — tudo funcional, salvo neste aparelho e aplicado na hora.",
+    "Loja nova na pegada da referência: menu ARMAS / PERSONAGENS / ITENS à esquerda, cartões com retrato, preço e COMPRAR, moedas no topo — os 7 sobreviventes reais, armas e itens reais, sem moeda inventada.",
+    "Multiplayer: seu nome fica fixo neste aparelho — digitou uma vez, já vem preenchido ao abrir (Vinícius é só o exemplo).",
+    "Tela multiplayer nova: ENTRAR EM SALA e CRIAR SALA à esquerda, LISTA DE SALAS à direita — só salas recentes reais deste aparelho, sem sala inventada; tocar numa recente preenche o código.",
+    "Desempenho: pacotes do multiplayer menores, estado só quando muda, voz mais leve e luzes de efeito sem travar o primeiro tiro/sinalizador.",
+    "Mochila: toque num item e aparece o botão grande JOGAR FORA — o item cai no chão na sua frente e você ou um aliado pega de volta. Não some.",
+    "Vistoria em todos os andares: a tábua/painel claro que ainda aparecia na boca da escadaria foi removida (apoio virou montante escuro recuado) e painéis iguais foram conferidos nos 4 andares.",
+    "Painel de vida, integridade e moedas mais pra cima, longe do analógico — na bússola, cada jogador tem um pontinho da sua cor — vermelho, verde, azul e roxo (caído pisca com contorno branco), sem nome e sem vida de aliado.",
     "Agora dá pra dropar itens: botão LARGAR no inventário, o item cai no chão e você ou um aliado pega de volta.",
     "Escadas mais confiáveis: a troca de andar não oscila mais no patamar e voltar na hora funciona.",
     "Chuva bem mais baixa e abafada dentro do prédio — pegadas, respiração e voz do monstro ficam na frente.",
