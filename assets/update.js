@@ -1,15 +1,15 @@
-/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.11).
+/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.12).
    Manter igual ao update.json/manifesto.json. */
 (function(){
 var manifest={
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.11",
-  "versionCode": 44,
+  "latestVersion": "Beta2.12",
+  "versionCode": 45,
   "releasedAt": "2026-12-29",
   "mandatory": false,
-  "title": "Menu novo minimalista",
-  "summary": "Menu inicial novo, minimalista e bonito, na pegada da imagem enviada pelo Renato: corredor escuro com a criatura ao fundo, titulo 03:17 SURVIVAL HORROR no centro e lista limpa a esquerda, sem icones, placas ou textos sobrando. Multiplayer, atualizacoes e salvamentos preservados.",
+  "title": "Correcao da atualizacao do menu novo",
+  "summary": "Corrige a atualizacao da Beta2.10 para o menu novo: o tamanho total do pacote estava desatualizado e o mapa de arquivos do servidor nao incluia a imagem do menu, entao o download nao conferia e a versao anterior era mantida. Agora o pacote confere por completo. Menu minimalista, multiplayer e salvamentos preservados.",
   "image": "assets/menu-novo.jpg",
   "categories": {
     "novidades": [
@@ -18,7 +18,9 @@ var manifest={
     "melhorias": [
       "Menu minimalista: sairam icones, descricoes, relogio, perfil e placas do menu; sobrou so o essencial, bonito e direto. O ponto verde/vermelho do servidor continua ao lado de ATUALIZACAO."
     ],
-    "correcoes": []
+    "correcoes": [
+      "Atualizacao corrigida: tamanho total do pacote recalculado e imagem do menu incluida no mapa de download do servidor; o download agora confere e aplica sem reinstalar."
+    ]
   },
   "notes": [
     {
@@ -44,9 +46,9 @@ var manifest={
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.11.apk",
+    "apkFileName": "0317-Beta2.12.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.11.zip",
+    "zipFileName": "03-17-Beta2.12.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -79,6 +81,13 @@ var manifest={
     "assets/manifesto.json"
   ],
   "history": [
+    {
+      "version": "Beta2.12",
+      "releasedAt": "2026-12-29",
+      "title": "Correcao da atualizacao do menu novo",
+      "image": "assets/menu-novo.jpg",
+      "summary": "Corrige a atualizacao da Beta2.10 para o menu novo: o tamanho total do pacote estava desatualizado e o mapa de arquivos do servidor nao incluia a imagem do menu, entao o download nao conferia e a versao anterior era mantida. Agora o pacote confere por completo. Menu minimalista, multiplayer e salvamentos preservados."
+    },
     {
       "version": "Beta2.11",
       "releasedAt": "2026-12-29",
@@ -331,7 +340,7 @@ var manifest={
       "assets/temporex-numbers.mp3"
     ],
     "fileHashes": {
-      "index.html": "9a148a4c5da0a28a50fb13d82164bc65b9c9a073319b86d213eadcc6fed0623c",
+      "index.html": "2b57e8c68d95633f1935e900ce2f1152d2286a444f312fd6f5f400ba426e7292",
       "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -354,14 +363,14 @@ var manifest={
       "assets/temporex-numbers.mp3": "f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf",
       "assets/menu-novo.jpg": "0cb12e6ceca776d5e72f2d6a1d1f8ff070374cfb95a98b181c2264ba487aa59e"
     },
-    "totalBytes": 12754709,
+    "totalBytes": 12814456,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "9a148a4c5da0a28a50fb13d82164bc65b9c9a073319b86d213eadcc6fed0623c",
+    "index.html": "2b57e8c68d95633f1935e900ce2f1152d2286a444f312fd6f5f400ba426e7292",
     "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
