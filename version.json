@@ -1,13 +1,13 @@
 {
   "game": "03:17",
-  "version": "Beta2.13",
-  "versionCode": 46,
-  "preparedAt": "2026-12-29T09:51:00-03:00",
+  "version": "Beta2.14",
+  "versionCode": 47,
+  "preparedAt": "2026-12-29T10:20:00-03:00",
   "entry": "index.html",
   "basePath": ".",
   "optimization": {
     "indexHtmlBeforeBytes": 84933369,
-    "indexHtmlAfterBytes": 2023358,
+    "indexHtmlAfterBytes": 2075608,
     "embeddedDataUrisRemoved": 168,
     "uniqueAssetsExternalized": 22,
     "note": "Assets extraídos sem perda (bytes idênticos, SHA-256 conferidos); referências restauradas para caminhos relativos assets/ originais.",
@@ -87,13 +87,13 @@
     },
     {
       "path": "assets/manifesto.js",
-      "sizeBytes": 25642,
-      "sha256": "bdd0d68ef348f162d13e8de2389947faa3859159029cd88562e64b71fad69cf3"
+      "sizeBytes": 27230,
+      "sha256": "2f5dc5d9048a402fcd82dd88e557d9aa0a9c4b0e80d1aaf82419cc163fec53e0"
     },
     {
       "path": "assets/manifesto.json",
-      "sizeBytes": 25329,
-      "sha256": "b34dac4ef7e47701fc78e42141e00c7f492550e1109b885b500470d423533ce5"
+      "sizeBytes": 26915,
+      "sha256": "586dca4480736872e9091171f8d4fee6d24cdf753550c6985f751b4c94cccbd1"
     },
     {
       "path": "assets/menu-corredor.webp",
@@ -147,21 +147,21 @@
     },
     {
       "path": "assets/update.js",
-      "sizeBytes": 25642,
-      "sha256": "bdd0d68ef348f162d13e8de2389947faa3859159029cd88562e64b71fad69cf3"
+      "sizeBytes": 27230,
+      "sha256": "2f5dc5d9048a402fcd82dd88e557d9aa0a9c4b0e80d1aaf82419cc163fec53e0"
     },
     {
       "path": "assets/update.json",
-      "sizeBytes": 25329,
-      "sha256": "b34dac4ef7e47701fc78e42141e00c7f492550e1109b885b500470d423533ce5"
+      "sizeBytes": 26915,
+      "sha256": "586dca4480736872e9091171f8d4fee6d24cdf753550c6985f751b4c94cccbd1"
     },
     {
       "path": "index.html",
-      "sizeBytes": 2071730,
-      "sha256": "52aac40d08faa9b24a44da6e016b7f21b27017f1d70696b24c35fd2191b1d00c"
+      "sizeBytes": 2075608,
+      "sha256": "46f557f5b532cff3d2f31bb93de3edc7bfc986a455ede7b62649acd05a28edf3"
     }
   ],
-  "totalBytes": 12953645,
+  "totalBytes": 12963871,
   "fileCount": 27,
   "updateServer": {
     "primaryBase": "https://raw.githubusercontent.com/hanzo1307/atualizacoes-jogo./main/",

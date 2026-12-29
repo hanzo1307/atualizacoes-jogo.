@@ -1,43 +1,42 @@
-/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.13).
+/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.14).
    Manter igual ao update.json/manifesto.json. */
 (function(){
-var manifest={
+var manifest=
+{
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.13",
-  "versionCode": 46,
+  "latestVersion": "Beta2.14",
+  "versionCode": 47,
   "releasedAt": "2026-12-29",
   "mandatory": false,
-  "title": "Otimizacao, monstro de quatro, personagens e inventario novo",
-  "summary": "Jogo mais leve no celular; o monstro anda em pe patrulhando e, quando ve voce, desce de quatro e corre que nem lobo; sobreviventes param de girar e se contorcer; inventario novo com categorias, grade de itens e detalhes. Multiplayer, salvamentos e progresso intactos.",
+  "title": "Nota com as principais atualizações",
+  "summary": "A aba ATUALIZAÇÃO agora mostra uma nota clara com as principais novidades da versão. Também traz o inventário novo, o monstro correndo de quatro na perseguição, sobreviventes corrigidos e escadas sem travada. Multiplayer, salvamentos e progresso intactos.",
   "image": "assets/menu-novo.jpg",
   "categories": {
     "novidades": [
-      "Inventario novo, sombrio e minimalista, na pegada da referencia do Renato: categorias (armas, municao, cura, ferramentas, chaves, documentos), grade de itens com quantidade e painel de detalhes com descricao, atributos reais e acoes usar/equipar/entregar. Sanidade, vida e espaco da mochila no topo.",
-      "O monstro anda em pe patrulhando e investigando; quando ve o jogador e persegue, desce de quatro e corre que nem lobo, e levanta de novo ao perder o alvo.",
-      "Sobreviventes corrigidos: sem girar sem parar e sem se contorcer — cabeca e tronco com limites humanos, corpo virado pra direcao certa.",
-      "Na escolha do personagem, cada um se apresenta com gesto da sua categoria: o seguranca saca o tranquilizante e mira, a medica confere o estojo, o mecanico gira a chave, a investigadora levanta a camera e assim por diante, voltando a olhar pra voce."
+      "Nota de atualizações: agora esta aba mostra as principais novidades de cada versão.",
+      "Inventário novo, com categorias, grade de itens e detalhes de cada item.",
+      "O monstro patrulha em pé e, quando vê você, corre de quatro igual um lobo.",
+      "Sobreviventes sem girar nem se contorcer, cada um com apresentação própria na escolha.",
+      "Jogo mais leve no celular e escadas sem travada ao trocar de andar."
     ],
     "melhorias": [
-      "Otimizacao de desempenho para aparelhos como o Moto g34, sem remover nenhum sistema.",
-      "Grao de filme pre-renderizado, luzes tremendo a meia taxa no Leve/Medio e resolucao dinamica sem oscilar.",
-      "Menos trabalho por quadro: olhos do monstro sem alocacao, luzes invisiveis fora da conta e HUD da equipe atualizada a ~7 Hz.",
-      "Transicao entre andares continua: luzes pre-aquecidas em pares na escada/elevador, resolucao dinamica sem reagir ao pico da troca e estado do co-op fora do frame da transicao."
+      "Jogo mais leve em aparelhos como o Moto g34, sem remover nenhum sistema.",
+      "Transição entre andares contínua, sem sensação de troca de mapa."
     ],
     "correcoes": [
-      "Personagens girando/contorcendo: rotacoes procedurais nos eixos errados dos ossos foram removidas/corrigidas e a mistura de animacoes nao cai mais na pose de repouso.",
-      "Giro do parceiro no multiplayer limitado e normalizado.",
-      "Travada ao subir/descer escadas (sensacao de troca de mapa): a causa era o conjunto de luzes pontuais mudando inteiro no frame da troca de andar, forcando recompilacao dos shaders. Agora as luzes do andar de destino sao pre-aquecidas em pares durante a subida, o culling usa o alcance real de cada luz com teto por qualidade e nada e forcado no frame da troca — transicao continua, sem congelamento."
+      "Sobreviventes não giram sem parar nem se contorcem.",
+      "Travada ao subir e descer escadas corrigida."
     ]
   },
   "notes": [
     {
       "b": "O que chegou de novo:",
-      "t": " otimizacao de desempenho, escadas sem travada ao trocar de andar, monstro correndo de quatro na perseguicao, sobreviventes sem girar/contorcer, apresentacao de cada personagem na escolha e inventario novo com categorias e detalhes (Beta2.13)."
+      "t": " nota com as principais atualizações nesta aba, inventário novo, monstro correndo de quatro, sobreviventes corrigidos e escadas sem travada (Beta2.14)."
     },
     {
       "b": "Atualização:",
-      "t": " baixa só os arquivos alterados, valida a integridade e mantém a versão anterior se algo falhar."
+      "t": " baixa só os arquivos alterados e mantém a versão anterior se algo falhar."
     }
   ],
   "compatibility": {
@@ -58,9 +57,9 @@ var manifest={
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.13.apk",
+    "apkFileName": "0317-Beta2.14.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.13.zip",
+    "zipFileName": "03-17-Beta2.14.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -93,6 +92,47 @@ var manifest={
     "assets/manifesto.json"
   ],
   "history": [
+    {
+      "version": "Beta2.14",
+      "releasedAt": "2026-12-29",
+      "title": "Nota com as principais atualizações",
+      "image": "assets/menu-novo.jpg",
+      "summary": "A aba ATUALIZAÇÃO agora mostra uma nota clara com as principais novidades da versão. Também traz o inventário novo, o monstro correndo de quatro na perseguição, sobreviventes corrigidos e escadas sem travada. Multiplayer, salvamentos e progresso intactos.",
+      "highlights": [
+        "Nota de atualizações: agora esta aba mostra as principais novidades de cada versão.",
+        "Inventário novo, com categorias, grade de itens e detalhes de cada item.",
+        "O monstro patrulha em pé e, quando vê você, corre de quatro igual um lobo.",
+        "Sobreviventes sem girar nem se contorcer, cada um com apresentação própria na escolha.",
+        "Jogo mais leve no celular e escadas sem travada ao trocar de andar."
+      ],
+      "categories": {
+        "novidades": [
+          "Nota de atualizações: agora esta aba mostra as principais novidades de cada versão.",
+          "Inventário novo, com categorias, grade de itens e detalhes de cada item.",
+          "O monstro patrulha em pé e, quando vê você, corre de quatro igual um lobo.",
+          "Sobreviventes sem girar nem se contorcer, cada um com apresentação própria na escolha.",
+          "Jogo mais leve no celular e escadas sem travada ao trocar de andar."
+        ],
+        "melhorias": [
+          "Jogo mais leve em aparelhos como o Moto g34, sem remover nenhum sistema.",
+          "Transição entre andares contínua, sem sensação de troca de mapa."
+        ],
+        "correcoes": [
+          "Sobreviventes não giram sem parar nem se contorcem.",
+          "Travada ao subir e descer escadas corrigida."
+        ]
+      },
+      "notes": [
+        {
+          "b": "O que chegou de novo:",
+          "t": " nota com as principais atualizações nesta aba, inventário novo, monstro correndo de quatro, sobreviventes corrigidos e escadas sem travada (Beta2.14)."
+        },
+        {
+          "b": "Atualização:",
+          "t": " baixa só os arquivos alterados e mantém a versão anterior se algo falhar."
+        }
+      ]
+    },
     {
       "version": "Beta2.13",
       "releasedAt": "2026-12-29",
@@ -127,6 +167,12 @@ var manifest={
           "b": "Atualização:",
           "t": " baixa só os arquivos alterados, valida a integridade e mantém a versão anterior se algo falhar."
         }
+      ],
+      "highlights": [
+        "Inventário novo, com categorias, grade de itens e detalhes de cada item.",
+        "O monstro patrulha em pé e, quando vê você, corre de quatro igual um lobo.",
+        "Sobreviventes sem girar nem se contorcer, cada um com apresentação própria na escolha.",
+        "Jogo mais leve no celular e escadas sem travada ao trocar de andar."
       ]
     },
     {
@@ -388,7 +434,7 @@ var manifest={
       "assets/temporex-numbers.mp3"
     ],
     "fileHashes": {
-      "index.html": "52aac40d08faa9b24a44da6e016b7f21b27017f1d70696b24c35fd2191b1d00c",
+      "index.html": "46f557f5b532cff3d2f31bb93de3edc7bfc986a455ede7b62649acd05a28edf3",
       "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -411,14 +457,14 @@ var manifest={
       "assets/surv-male-b.glb": "fad00f6b6e48f0c948dd9b8608aeb14a11fd266db645056608ab7d6f2c3dec8c",
       "assets/temporex-numbers.mp3": "f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf"
     },
-    "totalBytes": 12851703,
+    "totalBytes": 12855581,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "52aac40d08faa9b24a44da6e016b7f21b27017f1d70696b24c35fd2191b1d00c",
+    "index.html": "46f557f5b532cff3d2f31bb93de3edc7bfc986a455ede7b62649acd05a28edf3",
     "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -494,8 +540,16 @@ var manifest={
     "discovery": "auto",
     "https": true,
     "wss": true
-  }
-};
+  },
+  "highlights": [
+    "Nota de atualizações: agora esta aba mostra as principais novidades de cada versão.",
+    "Inventário novo, com categorias, grade de itens e detalhes de cada item.",
+    "O monstro patrulha em pé e, quando vê você, corre de quatro igual um lobo.",
+    "Sobreviventes sem girar nem se contorcer, cada um com apresentação própria na escolha.",
+    "Jogo mais leve no celular e escadas sem travada ao trocar de andar."
+  ]
+}
+;
 window.__0317_UPDATE_MANIFEST__=manifest;
 if(window.__0317UpdateManifest)window.__0317UpdateManifest(manifest,
   document.currentScript?document.currentScript.src:"");
