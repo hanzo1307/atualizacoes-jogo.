@@ -1,17 +1,17 @@
 {
   "game": "03:17",
-  "version": "Beta2.14",
-  "versionCode": 47,
-  "preparedAt": "2026-12-29T10:20:00-03:00",
+  "version": "Beta2.15",
+  "versionCode": 48,
+  "preparedAt": "2026-12-29T10:57:00-03:00",
   "entry": "index.html",
   "basePath": ".",
   "optimization": {
     "indexHtmlBeforeBytes": 84933369,
-    "indexHtmlAfterBytes": 2075608,
+    "indexHtmlAfterBytes": 2149839,
     "embeddedDataUrisRemoved": 168,
-    "uniqueAssetsExternalized": 22,
+    "uniqueAssetsExternalized": 23,
     "note": "Assets extraídos sem perda (bytes idênticos, SHA-256 conferidos); referências restauradas para caminhos relativos assets/ originais.",
-    "assetFilesExternalized": 24
+    "assetFilesExternalized": 25
   },
   "updateStrategy": {
     "downloadOnlyChangedFiles": true,
@@ -71,6 +71,11 @@
       "sha256": "28ac5cfaeffb6946a6ad839cb7ad33ea2b2f3f7131b9d9782c4f0dbe61802234"
     },
     {
+      "path": "assets/garrafa-quebra.mp3",
+      "sizeBytes": 14627,
+      "sha256": "fe432e7764bd21b955d9a4273f605d5103144e6d82713464a710adde63adc609"
+    },
+    {
       "path": "assets/jumpscare-grito.mp3",
       "sizeBytes": 53170,
       "sha256": "5ecdb786e1a3a79d37f276fd6979ebdc43bc0ed013042a2f90b9cd93ec078e4a"
@@ -87,13 +92,13 @@
     },
     {
       "path": "assets/manifesto.js",
-      "sizeBytes": 27230,
-      "sha256": "2f5dc5d9048a402fcd82dd88e557d9aa0a9c4b0e80d1aaf82419cc163fec53e0"
+      "sizeBytes": 39380,
+      "sha256": "463a63d20d6bc5ffb4198cf41e54e4582c9a9057f89f62f9c338ee25fb4f7a21"
     },
     {
       "path": "assets/manifesto.json",
-      "sizeBytes": 26915,
-      "sha256": "586dca4480736872e9091171f8d4fee6d24cdf753550c6985f751b4c94cccbd1"
+      "sizeBytes": 39065,
+      "sha256": "78e7dfc9292cb8b2d4208f1125cd7c6e12598a076fce3acd7ebcb8a48c2421de"
     },
     {
       "path": "assets/menu-corredor.webp",
@@ -147,22 +152,27 @@
     },
     {
       "path": "assets/update.js",
-      "sizeBytes": 27230,
-      "sha256": "2f5dc5d9048a402fcd82dd88e557d9aa0a9c4b0e80d1aaf82419cc163fec53e0"
+      "sizeBytes": 39380,
+      "sha256": "463a63d20d6bc5ffb4198cf41e54e4582c9a9057f89f62f9c338ee25fb4f7a21"
     },
     {
       "path": "assets/update.json",
-      "sizeBytes": 26915,
-      "sha256": "586dca4480736872e9091171f8d4fee6d24cdf753550c6985f751b4c94cccbd1"
+      "sizeBytes": 39065,
+      "sha256": "78e7dfc9292cb8b2d4208f1125cd7c6e12598a076fce3acd7ebcb8a48c2421de"
     },
     {
       "path": "index.html",
-      "sizeBytes": 2075608,
-      "sha256": "46f557f5b532cff3d2f31bb93de3edc7bfc986a455ede7b62649acd05a28edf3"
+      "sizeBytes": 2149839,
+      "sha256": "4c19c6505ada82a571b6e2a742fab9bb81861458e7b2a18a28b6ac65a1821b3e"
+    },
+    {
+      "path": "assets/rato-guincho.mp3",
+      "sizeBytes": 11775,
+      "sha256": "08f64607d788410e12794c21345584e65946123013a51cbd7e418b3b9faba3c1"
     }
   ],
-  "totalBytes": 12963871,
-  "fileCount": 27,
+  "totalBytes": 13113104,
+  "fileCount": 29,
   "updateServer": {
     "primaryBase": "https://raw.githubusercontent.com/hanzo1307/atualizacoes-jogo./main/",
     "fallbackBase": "https://cdn.jsdelivr.net/gh/hanzo1307/atualizacoes-jogo.@main/",
