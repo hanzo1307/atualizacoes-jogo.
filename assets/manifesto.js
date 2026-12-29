@@ -1,20 +1,20 @@
-/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.20).
+/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.21).
    Manter igual ao update.json/manifesto.json. */
 (function(){
 var manifest=
 {
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.20",
-  "versionCode": 53,
+  "latestVersion": "Beta2.21",
+  "versionCode": 54,
   "releasedAt": "2026-12-29",
   "mandatory": false,
-  "title": "Correção urgente: o jogo volta a abrir",
-  "summary": "Correção do erro que travava a abertura do 3D na Beta2.19: o material de vidro e papel das armas na mão era lido de um objeto que ainda não existia. Agora vem dos materiais do mapa, já criados antes. Menu sai do CARREGANDO, campanha, multiplayer e loja abrem, e tudo da Beta2.19 continua: texturas, armas remodeladas, animações, porão sujo com água nos pés, corpos, portas falsas removidas, móveis fora das portas, quinas fechadas e desempenho.",
+  "title": "Porão seco: águas removidas, corpos ficam",
+  "summary": "A pedido do Renato, as águas do porão foram removidas: sem água rasa, sem poças, sem piso molhado, sem passo molhado e sem pingos no subsolo. O porão continua sujo, com mofo, ferrugem, canos, ralos e barris — e os corpos ficam: 9 no total, a maior parte no porão, sem exagero. A antiga área alagada virou área de serviço seca. Tudo o resto continua: abertura corrigida, texturas, armas remodeladas, animações, portas falsas removidas, móveis fora das portas, quinas fechadas e desempenho.",
   "image": "assets/menu-novo.jpg",
   "categories": {
     "novidades": [
-      "Porão com cara de porão: mais sujeira, mofo e ferrugem nas paredes, canos e registros, ralos e água rasa nos pés — passo molhado na área alagada e nas poças, sem travar o movimento.",
+      "Porão seco: águas removidas — sem água rasa, poças, piso molhado, passo molhado ou pingos no subsolo. A área alagada virou área de serviço. Sujeira, mofo, ferrugem, canos, registros, ralos e barris continuam, e os corpos ficam.",
       "Porta falsa fora: fim de corredor que não abria virou parede de verdade, sem folha nem maçaneta de enfeite. Porta real, trancada e barricada continuam como eram.",
       "Móveis fora das portas: bancadas, mesas e prateleiras que tampavam a passagem no 3º andar (e uma no 2º) foram afastadas — porta abre e o caminho fica livre.",
       "Corpos de vítimas anteriores pelo prédio, com a base dos personagens que já temos: a maior parte no porão, poucos nos outros andares, sem exagero e sem bloquear rota.",
@@ -73,6 +73,10 @@ var manifest=
   },
   "notes": [
     {
+      "b": "Porão seco:",
+      "t": " águas removidas a pedido — sem água nos pés, sem poças, sem passo molhado e sem pingos. Sujeira, mofo, ferrugem, canos, ralos e barris continuam."
+    },
+    {
       "b": "Correção urgente:",
       "t": " o erro que travava a abertura do 3D na Beta2.19 foi resolvido — o jogo volta a abrir normalmente, com tudo da atualização anterior."
     },
@@ -91,10 +95,6 @@ var manifest=
     {
       "b": "Desempenho:",
       "t": " menos queda de FPS ao sair da sala — o prédio revela os objetos em fatias e a resolução reage mais rápido."
-    },
-    {
-      "b": "Porão:",
-      "t": " com cara de porão — mais sujeira, mofo, ferrugem, canos, ralos e água nos pés, com passo molhado na área alagada."
     },
     {
       "b": "Portas:",
@@ -135,9 +135,9 @@ var manifest=
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.20.apk",
+    "apkFileName": "0317-Beta2.21.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.20.zip",
+    "zipFileName": "03-17-Beta2.21.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -186,6 +186,13 @@ var manifest=
     "assets/icons/tranqGun.webp"
   ],
   "history": [
+    {
+      "version": "Beta2.21",
+      "releasedAt": "2026-12-29",
+      "title": "Porão seco: águas removidas, corpos ficam",
+      "image": "assets/menu-novo.jpg",
+      "summary": "Águas do porão removidas (sem poças, piso molhado, passo molhado ou pingos); sujeira, canos, ralos e os 9 corpos continuam."
+    },
     {
       "version": "Beta2.20",
       "releasedAt": "2026-12-29",
@@ -711,7 +718,7 @@ var manifest=
       "assets/icons/tranqGun.webp"
     ],
     "fileHashes": {
-      "index.html": "9c58097dbe400c5fed0a7ae049cf2d827b8fdb922dfdd4afba85707166f1bd16",
+      "index.html": "a94acb75a5efcbfa8384871e76d8b8466c1afca42055d0bcab614d0c67d8dfbd",
       "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -750,14 +757,14 @@ var manifest=
       "assets/icons/sinalizador.webp": "286fe8296cfd011ec4d2c57af93249e16efb55891cf4b2c771364cc22d1d961b",
       "assets/icons/tranqGun.webp": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780"
     },
-    "totalBytes": 13134232,
+    "totalBytes": 13132662,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "9c58097dbe400c5fed0a7ae049cf2d827b8fdb922dfdd4afba85707166f1bd16",
+    "index.html": "a94acb75a5efcbfa8384871e76d8b8466c1afca42055d0bcab614d0c67d8dfbd",
     "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -851,9 +858,9 @@ var manifest=
     "wss": true
   },
   "highlights": [
+    "Porão seco: as águas foram removidas a pedido do Renato — sem água rasa, poças, piso molhado, passo molhado ou pingos no subsolo; a antiga área alagada virou área de serviço seca. O porão mantém sujeira, mofo, ferrugem, canos, registros, ralos e barris, e os 9 corpos continuam (maioria no porão, sem exagero).",
     "Abertura corrigida: o erro que impedia o 3D de iniciar na Beta2.19 foi resolvido na raiz — menu, campanha, multiplayer e loja voltam a abrir normalmente, com tudo da atualização anterior preservado.",
     "Quinas fechadas: os pontos abertos nos cantos dos cômodos e fins de corredor foram vedados em todos os andares — sem fresta pra dentro da parede, sem ver o vazio encostando a câmera na quina. Vergas novas fecham também o vão sobre os vidros da observação e da sala de espera do 3º andar. A estante secreta ganhou fundo fechado e verga sobre a passagem, e a fresta no batente da porta da Oficina do subsolo foi fechada.",
-    "Porão com cara de porão: mais sujeira, mofo e ferrugem nas paredes, canos e registros, ralos e água rasa nos pés — passo molhado na área alagada e nas poças, sem travar o movimento.",
     "Porta falsa fora: fim de corredor que não abria virou parede de verdade, sem folha nem maçaneta de enfeite. Porta real, trancada e barricada continuam como eram.",
     "Móveis fora das portas: bancadas, mesas e prateleiras que tampavam a passagem no 3º andar (e uma no 2º) foram afastadas — porta abre e o caminho fica livre.",
     "Corpos de vítimas anteriores pelo prédio, com a base dos personagens que já temos: a maior parte no porão, poucos nos outros andares, sem exagero e sem bloquear rota.",
@@ -897,8 +904,7 @@ var manifest=
     "Morreu, volta pra sala inicial: quem morre de verdade acorda no dormitório onde a partida começa — itens, moedas e objetivo da equipe ficam.",
     "Pegou do chão, foi pra mão: arma ou item de defesa largado entra equipado na hora, trocando com o que estava na mão sem perder nada — e o sinalizador aceso largado no chão dá pra pegar de volta, aceso pelo tempo que falta."
   ]
-}
-;
+};
 if(typeof window!=="undefined")window.__0317_UPDATE_MANIFEST__=manifest;
 if(typeof module!=="undefined"&&module.exports)module.exports=manifest;
 })();
