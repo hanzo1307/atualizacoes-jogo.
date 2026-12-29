@@ -1,15 +1,19 @@
 {
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.18",
-  "versionCode": 51,
+  "latestVersion": "Beta2.19",
+  "versionCode": 52,
   "releasedAt": "2026-12-29",
   "mandatory": false,
-  "title": "Ícones da loja e da mochila corrigidos, título sem duplicar",
-  "summary": "Ícones da loja e da mochila corrigidos e título da loja sem duplicar: armas, itens, munição e categorias aparecem de verdade, sem imagem quebrada, sem sobrepor e sem piscar — sem emoji como ícone. Personagem agora compra e equipa na loja: comprou, equipou — a campanha começa com ele, sem tela de escolha de personagens antes da partida solo. Ao clicar em CAMPANHA, aparece a história do jogo e a escolha de dificuldade (Fácil, Médio, Difícil e HARD, com a barreira do monstro de cada uma) — o sobrevivente equipado da loja aparece discretamente e é só começar. Ícones novos gerados por imagem, sem emoji: armas, balas, dardos, cartuchos, sinalizador, garrafa, pilhas, medicamento, bandagem e lanterna na loja, na mochila e na hotbar. Códigos secretos na pegada da referência, com painel central e histórico real de resgates. Configurações novas na pegada da referência, com categorias à esquerda e cartões de qualidade/FPS. Loja nova com categorias ARMAS, PERSONAGENS e ITENS. Botão JOGAR FORA grande e óbvio ao tocar num item da mochila: cai no chão na frente, pega de volta direto na mão, aliado também pega, sem duplicar. Vistoria em todos os andares: o painel claro de apoio na boca da escadaria foi removido nas 4 caixas. Painel de vida/integridade/moedas mais pra cima, longe do analógico, e pontinhos coloridos na bússola (vermelho, verde, azul e roxo). Nome do multiplayer fixo neste aparelho e tela multiplayer nova com salas recentes reais. Desempenho melhor no multiplayer e no gráfico. Salvamentos e progresso intactos.",
+  "title": "Texturas, armas, animações, porão sujo e desempenho",
+  "summary": "Texturas corrigidas: placas, cartazes e decals com cor certa e sem sangrar na borda; piso e teto sem esticar conforme a laje; menos cintilação sob a lanterna. Armas remodeladas mais realistas na mão: aço escovado, polímero com pegada, madeira com veio, detalhes e recuo imediato — continuam só atordoando, nos mesmos tempos. Animação de todos os personagens corrigida: cabeça acompanha o olhar sem girar, interagir não contorce o corpo, parceiro lento anda no ritmo certo e agachar não afunda no piso. Desempenho ao sair da sala: paredes por andar, revelação em fatias, pré-aquecimento sem vazar entre andares e resolução que reage mais rápido à queda de FPS. Salvamentos e progresso intactos. Porão com cara de porão: sujeira, mofo, ferrugem, ralos e água nos pés com passo molhado. Porta que não abria e era só enfeite virou parede. Móveis que tampavam porta no 3º andar foram afastados. Corpos de vítimas anteriores, a maior parte no porão, sem exagero. Quinas fechadas: os pontos abertos nos cantos dos cômodos e fins de corredor foram vedados em todos os andares — sem fresta pra dentro da parede, sem ver o vazio encostando a câmera na quina. Vergas novas fecham também o vão sobre os vidros da observação e da sala de espera do 3º andar. A estante secreta ganhou fundo fechado e verga sobre a passagem, e a fresta no batente da porta da Oficina do subsolo foi fechada.",
   "image": "assets/menu-novo.jpg",
   "categories": {
     "novidades": [
+      "Porão com cara de porão: mais sujeira, mofo e ferrugem nas paredes, canos e registros, ralos e água rasa nos pés — passo molhado na área alagada e nas poças, sem travar o movimento.",
+      "Porta falsa fora: fim de corredor que não abria virou parede de verdade, sem folha nem maçaneta de enfeite. Porta real, trancada e barricada continuam como eram.",
+      "Móveis fora das portas: bancadas, mesas e prateleiras que tampavam a passagem no 3º andar (e uma no 2º) foram afastadas — porta abre e o caminho fica livre.",
+      "Corpos de vítimas anteriores pelo prédio, com a base dos personagens que já temos: a maior parte no porão, poucos nos outros andares, sem exagero e sem bloquear rota.",
       "Personagem agora compra e equipa na loja: comprou, equipou — a campanha começa com ele, sem tela de escolha de personagens antes da partida solo.",
       "CAMPANHA / SOLO na pegada nova: história curta, SELECIONE A DIFICULDADE com Fácil, Médio, Difícil e HARD à esquerda e painel com recursos, ameaças, experiência e barreira inicial de cada uma — o sobrevivente equipado da loja aparece discretamente e é só tocar em ACORDAR.",
       "Ícones novos gerados por imagem, sem emoji: armas, balas, dardos, cartuchos, sinalizador, garrafa, pilhas, medicamento, bandagem e lanterna na loja, na mochila e na hotbar.",
@@ -37,10 +41,15 @@
       "Pegou do chão, foi pra mão: arma ou item de defesa largado entra equipado na hora, trocando com o que estava na mão sem perder nada — e o sinalizador aceso largado no chão dá pra pegar de volta, aceso pelo tempo que falta."
     ],
     "melhorias": [
+      "Desempenho ao sair da sala: paredes por andar, revelação em fatias, pré-aquecimento sem vazar entre andares e resolução que reage mais rápido à queda de FPS.",
       "Desempenho: pacotes do multiplayer menores, estado só quando muda, voz mais leve e luzes de efeito sem travar o primeiro tiro/sinalizador.",
       "Pacotes do multiplayer menores e parceiro longe sem custar desenho nem animação."
     ],
     "correcoes": [
+      "Quinas fechadas: os pontos abertos nos cantos dos cômodos e fins de corredor foram vedados em todos os andares — sem fresta pra dentro da parede, sem ver o vazio encostando a câmera na quina. Vergas novas fecham também o vão sobre os vidros da observação e da sala de espera do 3º andar. A estante secreta ganhou fundo fechado e verga sobre a passagem, e a fresta no batente da porta da Oficina do subsolo foi fechada.",
+      "Animação de todos os personagens corrigida: cabeça acompanha o olhar sem girar, interagir não contorce o corpo, parceiro lento anda no ritmo certo e agachar não afunda no piso.",
+      "Armas remodeladas mais realistas na mão: aço escovado, polímero com pegada, madeira com veio, detalhes e recuo imediato — continuam só atordoando, nos mesmos tempos.",
+      "Texturas corrigidas: placas, cartazes e decals com cor certa e sem sangrar na borda; piso e teto sem esticar conforme a laje; menos cintilação sob a lanterna.",
       "Ícones da mochila corrigidos: armas, munição, lanterna e categorias aparecem de verdade, sem imagem quebrada, sem sobrepor e sem piscar — na mochila, na loja e na hotbar, sem emoji como ícone.",
       "Vistoria em todos os andares: a tábua/painel claro que ainda aparecia na boca da escadaria foi removida (apoio virou montante escuro recuado) e painéis iguais foram conferidos nos 4 andares.",
       "Cabeça dos jogadores girando: olhar com teto de desvio e rosto junto com a cabeça.",
@@ -59,12 +68,44 @@
   },
   "notes": [
     {
-      "b": "Correção:",
-      "t": " Ícones da mochila corrigidos: armas, munição, lanterna e categorias aparecem de verdade, sem imagem quebrada, sem sobrepor e sem piscar — na mochila, na loja e na hotbar, sem emoji como ícone. (Beta2.18)."
+      "b": "Texturas:",
+      "t": " placas, cartazes e paredes com cor certa, sem sangrar na borda, sem esticar e com menos cintilação sob a lanterna."
+    },
+    {
+      "b": "Armas:",
+      "t": " remodeladas mais realistas na mão — aço escovado, pegada de borracha, madeira com veio, detalhes e recuo imediato. Continuam só atordoando, nos mesmos tempos."
+    },
+    {
+      "b": "Personagens:",
+      "t": " animação e texturas de todos corrigidas — cabeça acompanha o olhar sem girar, interagir não contorce o corpo, parceiro anda no ritmo certo e agachar não afunda no piso."
+    },
+    {
+      "b": "Desempenho:",
+      "t": " menos queda de FPS ao sair da sala — o prédio revela os objetos em fatias e a resolução reage mais rápido."
+    },
+    {
+      "b": "Porão:",
+      "t": " com cara de porão — mais sujeira, mofo, ferrugem, canos, ralos e água nos pés, com passo molhado na área alagada."
+    },
+    {
+      "b": "Portas:",
+      "t": " porta que não abria e era só enfeite virou parede. Porta real, trancada e barricada continuam como eram."
+    },
+    {
+      "b": "Móveis:",
+      "t": " os que tampavam porta no 3º andar foram afastados — caminho livre."
+    },
+    {
+      "b": "Corpos:",
+      "t": " vítimas anteriores pelo prédio, com a base dos personagens que já temos — a maior parte no porão, sem exagero e sem bloquear rota."
+    },
+    {
+      "b": "Quinas:",
+      "t": " pontos abertos nos cantos fechados em todos os andares — sem fresta pra dentro da parede nem ver o vazio encostando a câmera na quina."
     },
     {
       "b": "Atualização:",
-      "t": " baixa só os arquivos alterados e mantém a versão anterior se algo falhar."
+      "t": " baixa só os arquivos alterados e mantém a versão anterior se algo falhar. Salvamentos e progresso intactos."
     }
   ],
   "compatibility": {
@@ -85,9 +126,9 @@
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.17.apk",
+    "apkFileName": "0317-Beta2.19.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.17.zip",
+    "zipFileName": "03-17-Beta2.19.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -136,6 +177,24 @@
     "assets/icons/tranqGun.webp"
   ],
   "history": [
+    {
+      "version": "Beta2.19",
+      "releasedAt": "2026-12-29",
+      "title": "Texturas, armas, animações, porão sujo e desempenho",
+      "image": "assets/menu-novo.jpg",
+      "summary": "Texturas corrigidas: placas, cartazes e decals com cor certa e sem sangrar na borda; piso e teto sem esticar conforme a laje; menos cintilação sob a lanterna. Armas remodeladas mais realistas na mão: aço escovado, polímero com pegada, madeira com veio, detalhes e recuo imediato — continuam só atordoando, nos mesmos tempos. Animação de todos os personagens corrigida: cabeça acompanha o olhar sem girar, interagir não contorce o corpo, parceiro lento anda no ritmo certo e agachar não afunda no piso. Desempenho ao sair da sala: paredes por andar, revelação em fatias, pré-aquecimento sem vazar entre andares e resolução que reage mais rápido à queda de FPS. Salvamentos e progresso intactos. Porão com cara de porão: sujeira, mofo, ferrugem, ralos e água nos pés com passo molhado. Porta que não abria e era só enfeite virou parede. Móveis que tampavam porta no 3º andar foram afastados. Corpos de vítimas anteriores, a maior parte no porão, sem exagero. Quinas fechadas: os pontos abertos nos cantos dos cômodos e fins de corredor foram vedados em todos os andares — sem fresta pra dentro da parede, sem ver o vazio encostando a câmera na quina. Vergas novas fecham também o vão sobre os vidros da observação e da sala de espera do 3º andar. A estante secreta ganhou fundo fechado e verga sobre a passagem, e a fresta no batente da porta da Oficina do subsolo foi fechada.",
+      "highlights": [
+        "Quinas fechadas: os pontos abertos nos cantos dos cômodos e fins de corredor foram vedados em todos os andares — sem fresta pra dentro da parede, sem ver o vazio encostando a câmera na quina. Vergas novas fecham também o vão sobre os vidros da observação e da sala de espera do 3º andar. A estante secreta ganhou fundo fechado e verga sobre a passagem, e a fresta no batente da porta da Oficina do subsolo foi fechada.",
+        "Porão com cara de porão: mais sujeira, mofo e ferrugem nas paredes, canos e registros, ralos e água rasa nos pés — passo molhado na área alagada e nas poças, sem travar o movimento.",
+        "Porta falsa fora: fim de corredor que não abria virou parede de verdade, sem folha nem maçaneta de enfeite. Porta real, trancada e barricada continuam como eram.",
+        "Móveis fora das portas: bancadas, mesas e prateleiras que tampavam a passagem no 3º andar (e uma no 2º) foram afastadas — porta abre e o caminho fica livre.",
+        "Corpos de vítimas anteriores pelo prédio, com a base dos personagens que já temos: a maior parte no porão, poucos nos outros andares, sem exagero e sem bloquear rota.",
+        "Texturas corrigidas: placas, cartazes e decals com cor certa e sem sangrar na borda; piso e teto sem esticar conforme a laje; menos cintilação sob a lanterna.",
+        "Armas remodeladas mais realistas na mão: aço escovado, polímero com pegada, madeira com veio, detalhes e recuo imediato — continuam só atordoando, nos mesmos tempos.",
+        "Animação de todos os personagens corrigida: cabeça acompanha o olhar sem girar, interagir não contorce o corpo, parceiro lento anda no ritmo certo e agachar não afunda no piso.",
+        "Desempenho ao sair da sala: paredes por andar, revelação em fatias, pré-aquecimento sem vazar entre andares e resolução que reage mais rápido à queda de FPS."
+      ]
+    },
     {
       "version": "Beta2.18",
       "releasedAt": "2026-12-29",
@@ -636,7 +695,7 @@
       "assets/icons/tranqGun.webp"
     ],
     "fileHashes": {
-      "index.html": "f8e20c9b522a6704cba2044a73542d8f3cd5289478b6192fc673d1d4f6b4664c",
+      "index.html": "f8847d559d955552b0b381327f784fe57e1c01ad65176be582a0cd5783186ef6",
       "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -675,14 +734,14 @@
       "assets/icons/sinalizador.webp": "286fe8296cfd011ec4d2c57af93249e16efb55891cf4b2c771364cc22d1d961b",
       "assets/icons/tranqGun.webp": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780"
     },
-    "totalBytes": 13107406,
+    "totalBytes": 13132199,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "f8e20c9b522a6704cba2044a73542d8f3cd5289478b6192fc673d1d4f6b4664c",
+    "index.html": "f8847d559d955552b0b381327f784fe57e1c01ad65176be582a0cd5783186ef6",
     "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -776,6 +835,15 @@
     "wss": true
   },
   "highlights": [
+    "Quinas fechadas: os pontos abertos nos cantos dos cômodos e fins de corredor foram vedados em todos os andares — sem fresta pra dentro da parede, sem ver o vazio encostando a câmera na quina. Vergas novas fecham também o vão sobre os vidros da observação e da sala de espera do 3º andar. A estante secreta ganhou fundo fechado e verga sobre a passagem, e a fresta no batente da porta da Oficina do subsolo foi fechada.",
+    "Porão com cara de porão: mais sujeira, mofo e ferrugem nas paredes, canos e registros, ralos e água rasa nos pés — passo molhado na área alagada e nas poças, sem travar o movimento.",
+    "Porta falsa fora: fim de corredor que não abria virou parede de verdade, sem folha nem maçaneta de enfeite. Porta real, trancada e barricada continuam como eram.",
+    "Móveis fora das portas: bancadas, mesas e prateleiras que tampavam a passagem no 3º andar (e uma no 2º) foram afastadas — porta abre e o caminho fica livre.",
+    "Corpos de vítimas anteriores pelo prédio, com a base dos personagens que já temos: a maior parte no porão, poucos nos outros andares, sem exagero e sem bloquear rota.",
+    "Texturas corrigidas: placas, cartazes e decals com cor certa e sem sangrar na borda; piso e teto sem esticar conforme a laje; menos cintilação sob a lanterna.",
+    "Armas remodeladas mais realistas na mão: aço escovado, polímero com pegada, madeira com veio, detalhes e recuo imediato — continuam só atordoando, nos mesmos tempos.",
+    "Animação de todos os personagens corrigida: cabeça acompanha o olhar sem girar, interagir não contorce o corpo, parceiro lento anda no ritmo certo e agachar não afunda no piso.",
+    "Desempenho ao sair da sala: paredes por andar, revelação em fatias, pré-aquecimento sem vazar entre andares e resolução que reage mais rápido à queda de FPS.",
     "Ícones da loja e da mochila corrigidos e título da loja sem duplicar: armas, itens, munição e categorias aparecem de verdade, sem imagem quebrada, sem sobrepor e sem piscar — sem emoji como ícone.",
     "10 vistorias em todos os andares + desempenho: grade do subsolo não prende mais quem está dentro, caches da sala secreta só por dentro, documentos sem contar duplicado no co-op, monstro volta em 8s exatos, luzes dentro do teto, folhas do elevador deslizam, exterior não vira 2º andar no áudio, reconexão e drops do multiplayer mais confiáveis.",
     "Personagem agora compra e equipa na loja: comprou, equipou — a campanha começa com ele, sem tela de escolha de personagens antes da partida solo.",
