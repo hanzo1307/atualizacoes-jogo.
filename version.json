@@ -1,8 +1,8 @@
 {
   "game": "03:17",
-  "version": "Beta2.10",
-  "versionCode": 43,
-  "preparedAt": "2026-12-28T23:56:00-03:00",
+  "version": "Beta2.11",
+  "versionCode": 44,
+  "preparedAt": "2026-12-29T00:10:35-03:00",
   "entry": "index.html",
   "basePath": ".",
   "optimization": {
@@ -87,13 +87,13 @@
     },
     {
       "path": "assets/manifesto.js",
-      "sizeBytes": 18818,
-      "sha256": "583a8eb2b3bfb55f1356edcb75afca00e676e610a80dc2907de0bd95f7b3eb7c"
+      "sizeBytes": 19957,
+      "sha256": "b7b9fb1102196cce6d0d0db1d20423ac4cd775d4eabcd665e913cd5361920734"
     },
     {
       "path": "assets/manifesto.json",
-      "sizeBytes": 18505,
-      "sha256": "b84000751346a63dd81bd05d64a93fb78639efda8a703659bc345d7a461a8c57"
+      "sizeBytes": 19644,
+      "sha256": "1e3b811b1c85233afef261c69672e4710fcc372eb1d31f20d38d05cfbb11ce92"
     },
     {
       "path": "assets/menu-corredor.webp",
@@ -104,6 +104,11 @@
       "path": "assets/menu-fundo.webp",
       "sizeBytes": 530104,
       "sha256": "d7efbce3c44c96693126be0e3e5443886d10e1f77dd846ec60077197c09dc205"
+    },
+    {
+      "path": "assets/menu-novo.jpg",
+      "sizeBytes": 48806,
+      "sha256": "0cb12e6ceca776d5e72f2d6a1d1f8ff070374cfb95a98b181c2264ba487aa59e"
     },
     {
       "path": "assets/monstro-voz.mp3",
@@ -142,22 +147,22 @@
     },
     {
       "path": "assets/update.js",
-      "sizeBytes": 18818,
-      "sha256": "583a8eb2b3bfb55f1356edcb75afca00e676e610a80dc2907de0bd95f7b3eb7c"
+      "sizeBytes": 19957,
+      "sha256": "b7b9fb1102196cce6d0d0db1d20423ac4cd775d4eabcd665e913cd5361920734"
     },
     {
       "path": "assets/update.json",
-      "sizeBytes": 18505,
-      "sha256": "b84000751346a63dd81bd05d64a93fb78639efda8a703659bc345d7a461a8c57"
+      "sizeBytes": 19644,
+      "sha256": "1e3b811b1c85233afef261c69672e4710fcc372eb1d31f20d38d05cfbb11ce92"
     },
     {
       "path": "index.html",
-      "sizeBytes": 2023542,
-      "sha256": "ac21b6024635f122c7022b2e200cd09cb76ee1110dd62c16e1e7c9197d874d49"
+      "sizeBytes": 2033400,
+      "sha256": "9a148a4c5da0a28a50fb13d82164bc65b9c9a073319b86d213eadcc6fed0623c"
     }
   ],
-  "totalBytes": 12829355,
-  "fileCount": 26,
+  "totalBytes": 12892575,
+  "fileCount": 27,
   "updateServer": {
     "primaryBase": "https://raw.githubusercontent.com/hanzo1307/atualizacoes-jogo./main/",
     "fallbackBase": "https://cdn.jsdelivr.net/gh/hanzo1307/atualizacoes-jogo.@main/",

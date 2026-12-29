@@ -1,18 +1,20 @@
 {
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.10",
-  "versionCode": 43,
-  "releasedAt": "2026-12-28",
+  "latestVersion": "Beta2.11",
+  "versionCode": 44,
+  "releasedAt": "2026-12-29",
   "mandatory": false,
-  "title": "Indicador do servidor",
-  "summary": "Ponto verde quando o servidor esta ativo e vermelho quando esta offline, no menu e na tela de atualizacao. Sem texto tecnico; multiplayer, atualizacoes e menu silencioso preservados.",
-  "image": "assets/menu-corredor.webp",
+  "title": "Menu novo minimalista",
+  "summary": "Menu inicial novo, minimalista e bonito, na pegada da imagem enviada pelo Renato: corredor escuro com a criatura ao fundo, titulo 03:17 SURVIVAL HORROR no centro e lista limpa a esquerda, sem icones, placas ou textos sobrando. Multiplayer, atualizacoes e salvamentos preservados.",
+  "image": "assets/menu-novo.jpg",
   "categories": {
     "novidades": [
-      "Indicador simples do servidor: verde ativo, vermelho offline."
+      "Menu inicial refeito a partir da imagem do Renato: corredor abandonado com a criatura parada ao fundo, titulo centrado e opcoes em lista simples a esquerda, com a barrinha vermelha na opcao selecionada."
     ],
-    "melhorias": [],
+    "melhorias": [
+      "Menu minimalista: sairam icones, descricoes, relogio, perfil e placas do menu; sobrou so o essencial, bonito e direto. O ponto verde/vermelho do servidor continua ao lado de ATUALIZACAO."
+    ],
     "correcoes": []
   },
   "notes": [
@@ -39,9 +41,9 @@
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.10.apk",
+    "apkFileName": "0317-Beta2.11.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.10.zip",
+    "zipFileName": "03-17-Beta2.11.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -62,6 +64,7 @@
     "assets/jumpscare-rosto2.webp",
     "assets/menu-corredor.webp",
     "assets/menu-fundo.webp",
+    "assets/menu-novo.jpg",
     "assets/monstro-voz.mp3",
     "assets/pistola-recarga.mp3",
     "assets/pistola-tiro.mp3",
@@ -73,6 +76,13 @@
     "assets/manifesto.json"
   ],
   "history": [
+    {
+      "version": "Beta2.11",
+      "releasedAt": "2026-12-29",
+      "title": "Menu novo minimalista",
+      "image": "assets/menu-novo.jpg",
+      "summary": "Menu inicial novo, minimalista e bonito, na pegada da imagem enviada pelo Renato: corredor escuro com a criatura ao fundo, titulo 03:17 SURVIVAL HORROR no centro e lista limpa a esquerda, sem icones, placas ou textos sobrando. Multiplayer, atualizacoes e salvamentos preservados."
+    },
     {
       "version": "Beta2.10",
       "releasedAt": "2026-12-28",
@@ -308,6 +318,7 @@
       "assets/jumpscare-rosto2.webp",
       "assets/menu-corredor.webp",
       "assets/menu-fundo.webp",
+      "assets/menu-novo.jpg",
       "assets/monstro-voz.mp3",
       "assets/pistola-recarga.mp3",
       "assets/pistola-tiro.mp3",
@@ -317,7 +328,7 @@
       "assets/temporex-numbers.mp3"
     ],
     "fileHashes": {
-      "index.html": "ac21b6024635f122c7022b2e200cd09cb76ee1110dd62c16e1e7c9197d874d49",
+      "index.html": "9a148a4c5da0a28a50fb13d82164bc65b9c9a073319b86d213eadcc6fed0623c",
       "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -337,7 +348,8 @@
       "assets/surv-female.glb": "dadbe5750c73d9077c6c8841d4fcb71b76aa4073041944e66c271a16876821de",
       "assets/surv-male-a.glb": "699cbb06a252d370f42f1c903317826679969a55249c4fff81eb30134e42b61f",
       "assets/surv-male-b.glb": "fad00f6b6e48f0c948dd9b8608aeb14a11fd266db645056608ab7d6f2c3dec8c",
-      "assets/temporex-numbers.mp3": "f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf"
+      "assets/temporex-numbers.mp3": "f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf",
+      "assets/menu-novo.jpg": "0cb12e6ceca776d5e72f2d6a1d1f8ff070374cfb95a98b181c2264ba487aa59e"
     },
     "totalBytes": 12754709,
     "requiresReinstall": false,
@@ -346,7 +358,7 @@
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "ac21b6024635f122c7022b2e200cd09cb76ee1110dd62c16e1e7c9197d874d49",
+    "index.html": "9a148a4c5da0a28a50fb13d82164bc65b9c9a073319b86d213eadcc6fed0623c",
     "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -366,7 +378,8 @@
     "assets/surv-female.glb": "dadbe5750c73d9077c6c8841d4fcb71b76aa4073041944e66c271a16876821de",
     "assets/surv-male-a.glb": "699cbb06a252d370f42f1c903317826679969a55249c4fff81eb30134e42b61f",
     "assets/surv-male-b.glb": "fad00f6b6e48f0c948dd9b8608aeb14a11fd266db645056608ab7d6f2c3dec8c",
-    "assets/temporex-numbers.mp3": "f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf"
+    "assets/temporex-numbers.mp3": "f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf",
+    "assets/menu-novo.jpg": "0cb12e6ceca776d5e72f2d6a1d1f8ff070374cfb95a98b181c2264ba487aa59e"
   },
   "multiplayer": {
     "revision": 3,
