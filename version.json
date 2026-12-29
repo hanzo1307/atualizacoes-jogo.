@@ -157,5 +157,17 @@
     }
   ],
   "totalBytes": 12836121,
-  "fileCount": 26
+  "fileCount": 26,
+  "updateServer": {
+    "primaryBase": "https://raw.githubusercontent.com/hanzo1307/atualizacoes-jogo./main/",
+    "fallbackBase": "https://cdn.jsdelivr.net/gh/hanzo1307/atualizacoes-jogo.@main/",
+    "versionUrl": "https://raw.githubusercontent.com/hanzo1307/atualizacoes-jogo./main/version.json",
+    "versionFallbackUrl": "https://cdn.jsdelivr.net/gh/hanzo1307/atualizacoes-jogo.@main/version.json",
+    "manifestUrl": "https://raw.githubusercontent.com/hanzo1307/atualizacoes-jogo./main/assets/update.json",
+    "manifestFallbackUrl": "https://cdn.jsdelivr.net/gh/hanzo1307/atualizacoes-jogo.@main/assets/update.json",
+    "manifestScriptUrl": "https://cdn.jsdelivr.net/gh/hanzo1307/atualizacoes-jogo.@main/assets/update.js",
+    "payloadUrl": "https://raw.githubusercontent.com/hanzo1307/atualizacoes-jogo./main/payload.json",
+    "payloadFallbackUrl": "https://cdn.jsdelivr.net/gh/hanzo1307/atualizacoes-jogo.@main/payload.json",
+    "note": "GitHub Raw principal (JSON via fetch, CORS *); jsDelivr fallback (tambem serve update.js como JavaScript). Binarios em .payload/*.partNNN base64, reconstruir e validar SHA-256 antes de aplicar; em falha manter versao anterior."
+  }
 }
