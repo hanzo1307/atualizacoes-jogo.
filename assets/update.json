@@ -1,12 +1,12 @@
 {
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.19",
-  "versionCode": 52,
+  "latestVersion": "Beta2.20",
+  "versionCode": 53,
   "releasedAt": "2026-12-29",
   "mandatory": false,
-  "title": "Texturas, armas, animações, porão sujo e desempenho",
-  "summary": "Texturas corrigidas: placas, cartazes e decals com cor certa e sem sangrar na borda; piso e teto sem esticar conforme a laje; menos cintilação sob a lanterna. Armas remodeladas mais realistas na mão: aço escovado, polímero com pegada, madeira com veio, detalhes e recuo imediato — continuam só atordoando, nos mesmos tempos. Animação de todos os personagens corrigida: cabeça acompanha o olhar sem girar, interagir não contorce o corpo, parceiro lento anda no ritmo certo e agachar não afunda no piso. Desempenho ao sair da sala: paredes por andar, revelação em fatias, pré-aquecimento sem vazar entre andares e resolução que reage mais rápido à queda de FPS. Salvamentos e progresso intactos. Porão com cara de porão: sujeira, mofo, ferrugem, ralos e água nos pés com passo molhado. Porta que não abria e era só enfeite virou parede. Móveis que tampavam porta no 3º andar foram afastados. Corpos de vítimas anteriores, a maior parte no porão, sem exagero. Quinas fechadas: os pontos abertos nos cantos dos cômodos e fins de corredor foram vedados em todos os andares — sem fresta pra dentro da parede, sem ver o vazio encostando a câmera na quina. Vergas novas fecham também o vão sobre os vidros da observação e da sala de espera do 3º andar. A estante secreta ganhou fundo fechado e verga sobre a passagem, e a fresta no batente da porta da Oficina do subsolo foi fechada.",
+  "title": "Correção urgente: o jogo volta a abrir",
+  "summary": "Correção do erro que travava a abertura do 3D na Beta2.19: o material de vidro e papel das armas na mão era lido de um objeto que ainda não existia. Agora vem dos materiais do mapa, já criados antes. Menu sai do CARREGANDO, campanha, multiplayer e loja abrem, e tudo da Beta2.19 continua: texturas, armas remodeladas, animações, porão sujo com água nos pés, corpos, portas falsas removidas, móveis fora das portas, quinas fechadas e desempenho.",
   "image": "assets/menu-novo.jpg",
   "categories": {
     "novidades": [
@@ -46,6 +46,7 @@
       "Pacotes do multiplayer menores e parceiro longe sem custar desenho nem animação."
     ],
     "correcoes": [
+      "Abertura corrigida: o erro que impedia o 3D de iniciar na Beta2.19 foi resolvido na raiz — menu, campanha, multiplayer e loja voltam a abrir normalmente, com tudo da atualização anterior preservado.",
       "Quinas fechadas: os pontos abertos nos cantos dos cômodos e fins de corredor foram vedados em todos os andares — sem fresta pra dentro da parede, sem ver o vazio encostando a câmera na quina. Vergas novas fecham também o vão sobre os vidros da observação e da sala de espera do 3º andar. A estante secreta ganhou fundo fechado e verga sobre a passagem, e a fresta no batente da porta da Oficina do subsolo foi fechada.",
       "Animação de todos os personagens corrigida: cabeça acompanha o olhar sem girar, interagir não contorce o corpo, parceiro lento anda no ritmo certo e agachar não afunda no piso.",
       "Armas remodeladas mais realistas na mão: aço escovado, polímero com pegada, madeira com veio, detalhes e recuo imediato — continuam só atordoando, nos mesmos tempos.",
@@ -67,6 +68,10 @@
     ]
   },
   "notes": [
+    {
+      "b": "Correção urgente:",
+      "t": " o erro que travava a abertura do 3D na Beta2.19 foi resolvido — o jogo volta a abrir normalmente, com tudo da atualização anterior."
+    },
     {
       "b": "Texturas:",
       "t": " placas, cartazes e paredes com cor certa, sem sangrar na borda, sem esticar e com menos cintilação sob a lanterna."
@@ -126,9 +131,9 @@
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.19.apk",
+    "apkFileName": "0317-Beta2.20.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.19.zip",
+    "zipFileName": "03-17-Beta2.20.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -177,6 +182,13 @@
     "assets/icons/tranqGun.webp"
   ],
   "history": [
+    {
+      "version": "Beta2.20",
+      "releasedAt": "2026-12-29",
+      "title": "Correção urgente: o jogo volta a abrir",
+      "image": "assets/menu-novo.jpg",
+      "summary": "Correção do erro que travava a abertura do 3D na Beta2.19: o material de vidro e papel das armas na mão era lido de um objeto que ainda não existia. Agora vem dos materiais do mapa, já criados antes. Menu sai do CARREGANDO, campanha, multiplayer e loja abrem, e tudo da Beta2.19 continua: texturas, armas remodeladas, animações, porão sujo com água nos pés, corpos, portas falsas removidas, móveis fora das portas, quinas fechadas e desempenho."
+    },
     {
       "version": "Beta2.19",
       "releasedAt": "2026-12-29",
@@ -695,7 +707,7 @@
       "assets/icons/tranqGun.webp"
     ],
     "fileHashes": {
-      "index.html": "f8847d559d955552b0b381327f784fe57e1c01ad65176be582a0cd5783186ef6",
+      "index.html": "9c58097dbe400c5fed0a7ae049cf2d827b8fdb922dfdd4afba85707166f1bd16",
       "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -734,14 +746,14 @@
       "assets/icons/sinalizador.webp": "286fe8296cfd011ec4d2c57af93249e16efb55891cf4b2c771364cc22d1d961b",
       "assets/icons/tranqGun.webp": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780"
     },
-    "totalBytes": 13132199,
+    "totalBytes": 13134232,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "f8847d559d955552b0b381327f784fe57e1c01ad65176be582a0cd5783186ef6",
+    "index.html": "9c58097dbe400c5fed0a7ae049cf2d827b8fdb922dfdd4afba85707166f1bd16",
     "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -835,6 +847,7 @@
     "wss": true
   },
   "highlights": [
+    "Abertura corrigida: o erro que impedia o 3D de iniciar na Beta2.19 foi resolvido na raiz — menu, campanha, multiplayer e loja voltam a abrir normalmente, com tudo da atualização anterior preservado.",
     "Quinas fechadas: os pontos abertos nos cantos dos cômodos e fins de corredor foram vedados em todos os andares — sem fresta pra dentro da parede, sem ver o vazio encostando a câmera na quina. Vergas novas fecham também o vão sobre os vidros da observação e da sala de espera do 3º andar. A estante secreta ganhou fundo fechado e verga sobre a passagem, e a fresta no batente da porta da Oficina do subsolo foi fechada.",
     "Porão com cara de porão: mais sujeira, mofo e ferrugem nas paredes, canos e registros, ralos e água rasa nos pés — passo molhado na área alagada e nas poças, sem travar o movimento.",
     "Porta falsa fora: fim de corredor que não abria virou parede de verdade, sem folha nem maçaneta de enfeite. Porta real, trancada e barricada continuam como eram.",
