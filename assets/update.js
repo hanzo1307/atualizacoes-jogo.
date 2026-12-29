@@ -1,49 +1,31 @@
-/* Manifesto do servidor de atualização do 03:17 — manter igual ao
-   update.json/manifesto.json (objetos redundantes, Beta 2.7: se o
-   gateway falhar num objeto, o jogo tenta o próximo e, por último,
-   o manifesto embutido na página pública). Script não passa por
-   CORS: é a rota que o APK (file://) usa para enxergar versão nova,
-   a configuração multiplayer central (campo "multiplayer") e a
-   identidade do servidor oficial (campo "serverIdentity").
-   Corrigir servidor = editar esses campos em todos os objetos e
-   subir "revision", sem novo APK. A cada versão, atualizar todos
-   os objetos (inclusive SHA-256 de cada arquivo do pacote
-   híbrido), publicar o APK em download.apk e REPUBLICAR o link
-   público (atualiza o snapshot da origem que o gateway entrega). */
+/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.9).
+   Manter igual ao update.json/manifesto.json. */
 (function(){
 var manifest={
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.7",
-  "versionCode": 40,
+  "latestVersion": "Beta2.9",
+  "versionCode": 42,
   "releasedAt": "2026-12-28",
   "mandatory": false,
-  "title": "Gateway das atualizações: manifesto redundante contra o 502",
-  "summary": "Manifesto publicado em objetos redundantes e embutido na página pública; se o gateway falhar num objeto, o próximo responde — logs com a origem de cada tentativa e WSS intacto.",
+  "title": "Tela de atualização limpa e menu inicial sem música",
+  "summary": "Interface de atualização elegante e direta: versão instalada, versão mais recente, data e status. Menu inicial volta a ser silencioso, como antes. Multiplayer e salvamentos preservados.",
   "image": "assets/menu-corredor.webp",
   "categories": {
     "novidades": [
-      "Manifesto com objetos redundantes no servidor: além de assets/update.js e assets/update.json, o mesmo manifesto é publicado como assets/manifesto.js e embutido na própria página pública do jogo. Se o gateway falhar ao entregar um objeto (HTTP 502), o jogo tenta o próximo, um por vez, até um responder de verdade.",
-      "Diagnóstico com origem de cada tentativa: rota, objeto consultado (script, JSON ou página), caminho sem a chave do link, código HTTP e tempo em ms — e a última verificação fica guardada no aparelho para identificar a origem de falhas futuras."
+      "Tela de atualização limpa: só versão instalada, versão mais recente, data e status, com botão claro para atualizar."
     ],
     "melhorias": [
-      "A rota fresca (que fura o cache) entra logo após a primeira falha do gateway: se o 502 estiver guardado no cache do gateway/CDN para o endereço limpo, o endereço fresco busca direto na origem em vez de repetir o erro guardado.",
-      "A página pública só é baixada uma única vez, depois que todas as rotas do manifesto falharem e com espera progressiva; o manifesto embutido nela passa pela mesma validação de identidade e versão das outras rotas."
+      "Menu inicial sem música, como antes."
     ],
     "correcoes": [
-      "Investigação do 502: o arquivo do manifesto existe no servidor, a URL de origem e a chave do link conferem com o link público atual, e internet e WSS estavam funcionando — a falha é o gateway não entregar o objeto do manifesto da origem dos arquivos. A Beta 2.7 contorna esse objeto específico com cópias redundantes e a cópia embutida na página, sem mascarar erro nenhum: sucesso só com manifesto válido recebido.",
-      "Snapshot desatualizado detectado: se o servidor responder um manifesto mais velho que a versão instalada, o diagnóstico registra que a cópia publicada está atrasada (link precisa ser republicado), em vez de fingir que está tudo atual.",
-      "Multiplayer WSS intacto: salas, protocolo 14 e sinalização não mudaram — Beta 2.3 a 2.7 jogam juntas, e o solo continua offline."
+      "Painel de diagnóstico técnico removido da interface do jogador; sistema de atualização, HTTPS e salas WSS preservados."
     ]
   },
   "notes": [
     {
-      "b": "Gateway:",
-      "t": " o 502 nasce na entrega do objeto do manifesto pela hospedagem (gateway não conseguiu resposta válida da origem/snapshot dos arquivos), não no aparelho. A Beta 2.7 publica o manifesto em objetos redundantes e embutido na página pública — o objeto que o gateway comprovadamente entrega, pois é ele que abre o jogo no link — e registra a origem de cada tentativa. Republicar o link público atualiza o snapshot da origem; se ele estiver atrasado, o diagnóstico diz isso com todas as letras."
-    },
-    {
-      "b": "Compatibilidade:",
-      "t": " protocolo 14 inalterado — Beta 2.3, 2.4, 2.5, 2.6 e 2.7 (APK ou link, Wi-Fi ou dados móveis) jogam juntas. Sem internet, o solo e o pacote já aplicado continuam abrindo normalmente."
+      "b": "Atualização:",
+      "t": " baixa só os arquivos alterados, valida a integridade e mantém a versão anterior se algo falhar."
     }
   ],
   "compatibility": {
@@ -64,9 +46,9 @@ var manifest={
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.7.apk",
+    "apkFileName": "0317-Beta2.9.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.7.zip",
+    "zipFileName": "03-17-Beta2.9.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -98,6 +80,20 @@ var manifest={
     "assets/manifesto.json"
   ],
   "history": [
+    {
+      "version": "Beta2.9",
+      "releasedAt": "2026-12-28",
+      "title": "Tela de atualização limpa e menu inicial sem música",
+      "image": "assets/menu-corredor.webp",
+      "summary": "Interface de atualização elegante e direta: versão instalada, versão mais recente, data e status. Menu inicial volta a ser silencioso, como antes. Multiplayer e salvamentos preservados."
+    },
+    {
+      "version": "Beta2.8",
+      "releasedAt": "2026-12-28",
+      "title": "Atualizador GitHub Raw",
+      "image": "assets/menu-corredor.webp",
+      "summary": "APK com consulta ao manifesto HTTPS no GitHub Raw, download só dos arquivos alterados, validação de integridade e recuperação segura. Multiplayer preservado."
+    },
     {
       "version": "Beta2.7",
       "releasedAt": "2026-12-28",
@@ -321,7 +317,7 @@ var manifest={
       "assets/temporex-numbers.mp3"
     ],
     "fileHashes": {
-      "index.html": "4cc5baa7fd1edb7db4d3d8ecf46142ab196689b0d2979da9e9a65f5b6eb36550",
+      "index.html": "75b1fe4105df859166d3d00a5a951c5b0b05a6da0778891d98a43fa7a0d26521",
       "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -343,14 +339,14 @@ var manifest={
       "assets/surv-male-b.glb": "fad00f6b6e48f0c948dd9b8608aeb14a11fd266db645056608ab7d6f2c3dec8c",
       "assets/temporex-numbers.mp3": "f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf"
     },
-    "totalBytes": 12754525,
+    "totalBytes": 12753306,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "4cc5baa7fd1edb7db4d3d8ecf46142ab196689b0d2979da9e9a65f5b6eb36550",
+    "index.html": "75b1fe4105df859166d3d00a5a951c5b0b05a6da0778891d98a43fa7a0d26521",
     "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",

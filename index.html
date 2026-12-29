@@ -8,7 +8,7 @@
 <link rel="preload" as="image" href="assets/menu-corredor.webp">
 <link rel="icon" href="assets/capa-apk.jpg">
 <link rel="apple-touch-icon" href="assets/capa-apk.jpg">
-<title>03:17-Beta2.7</title>
+<title>03:17-Beta2.9</title>
 <script type="application/json" id="updateManifestEmbedded">{"game":"03:17","channel":"beta","latestVersion":"Beta2.7","versionCode":40,"releasedAt":"2026-12-28","mandatory":false,"title":"Gateway das atualizações: manifesto redundante contra o 502","summary":"Manifesto publicado em objetos redundantes e embutido na página pública; se o gateway falhar num objeto, o próximo responde — logs com a origem de cada tentativa e WSS intacto.","image":"assets/menu-corredor.webp","categories":{"novidades":["Manifesto com objetos redundantes no servidor: além de assets/update.js e assets/update.json, o mesmo manifesto é publicado como assets/manifesto.js e embutido na própria página pública do jogo. Se o gateway falhar ao entregar um objeto (HTTP 502), o jogo tenta o próximo, um por vez, até um responder de verdade.","Diagnóstico com origem de cada tentativa: rota, objeto consultado (script, JSON ou página), caminho sem a chave do link, código HTTP e tempo em ms — e a última verificação fica guardada no aparelho para identificar a origem de falhas futuras."],"melhorias":["A rota fresca (que fura o cache) entra logo após a primeira falha do gateway: se o 502 estiver guardado no cache do gateway/CDN para o endereço limpo, o endereço fresco busca direto na origem em vez de repetir o erro guardado.","A página pública só é baixada uma única vez, depois que todas as rotas do manifesto falharem e com espera progressiva; o manifesto embutido nela passa pela mesma validação de identidade e versão das outras rotas."],"correcoes":["Investigação do 502: o arquivo do manifesto existe no servidor, a URL de origem e a chave do link conferem com o link público atual, e internet e WSS estavam funcionando — a falha é o gateway não entregar o objeto do manifesto da origem dos arquivos. A Beta 2.7 contorna esse objeto específico com cópias redundantes e a cópia embutida na página, sem mascarar erro nenhum: sucesso só com manifesto válido recebido.","Snapshot desatualizado detectado: se o servidor responder um manifesto mais velho que a versão instalada, o diagnóstico registra que a cópia publicada está atrasada (link precisa ser republicado), em vez de fingir que está tudo atual.","Multiplayer WSS intacto: salas, protocolo 14 e sinalização não mudaram — Beta 2.3 a 2.7 jogam juntas, e o solo continua offline."]},"notes":[{"b":"Gateway:","t":" o 502 nasce na entrega do objeto do manifesto pela hospedagem (gateway não conseguiu resposta válida da origem/snapshot dos arquivos), não no aparelho. A Beta 2.7 publica o manifesto em objetos redundantes e embutido na página pública — o objeto que o gateway comprovadamente entrega, pois é ele que abre o jogo no link — e registra a origem de cada tentativa. Republicar o link público atualiza o snapshot da origem; se ele estiver atrasado, o diagnóstico diz isso com todas as letras."},{"b":"Compatibilidade:","t":" protocolo 14 inalterado — Beta 2.3, 2.4, 2.5, 2.6 e 2.7 (APK ou link, Wi-Fi ou dados móveis) jogam juntas. Sem internet, o solo e o pacote já aplicado continuam abrindo normalmente."}],"compatibility":{"platform":"Android","minAndroid":"7.0 (API 24)","packageName":"com.renato.oultimosinal","preservesData":true,"installOverPrevious":true,"multiplayerProtocol":14,"multiplayerSameVersionRequired":false,"apkRequiredFor":["invólucro nativo Android","permissões","ícone","nome do pacote"],"multiplayerMinClientVersion":"Beta2.3"},"download":{"apk":"","apkFileName":"0317-Beta2.7.apk","zip":"","zipFileName":"03-17-Beta2.7.zip","sizeBytes":null,"sha256":""},"files":["index.html","assets/update.json","assets/update.js","assets/amem-final.mp3","assets/amem-radio.mp3","assets/amem-sussurro.mp3","assets/bigfoot.glb","assets/capa-apk.jpg","assets/capa2-criatura.webp","assets/escopeta-recarga.mp3","assets/escopeta-tiro.mp3","assets/jumpscare-grito.mp3","assets/jumpscare-rosto.webp","assets/jumpscare-rosto2.webp","assets/menu-corredor.webp","assets/menu-fundo.webp","assets/monstro-voz.mp3","assets/pistola-recarga.mp3","assets/pistola-tiro.mp3","assets/surv-female.glb","assets/surv-male-a.glb","assets/surv-male-b.glb","assets/temporex-numbers.mp3","assets/manifesto.js","assets/manifesto.json"],"hotUpdate":{"enabled":false,"files":[],"fileHashes":{}},"fileHashes":{"assets/amem-final.mp3":"0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb","assets/amem-radio.mp3":"cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f","assets/amem-sussurro.mp3":"d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5","assets/bigfoot.glb":"ebd1aa9b2de42b441609d47d16365a2642a28fa08229764edbe4fe99c5f669d6","assets/capa-apk.jpg":"8308a647274cd08578440fed6b6f2e5542b6f710ea07b334d9861586e18e0647","assets/capa2-criatura.webp":"3ba2459b5e7bee39b03993b40f0ba680abee35e2aef1028f3ec69cf25124be88","assets/escopeta-recarga.mp3":"81b440868d2235ddbb521a3fa8052e53bba4e286b2259df0987cb6cf7f2ea6b7","assets/escopeta-tiro.mp3":"28ac5cfaeffb6946a6ad839cb7ad33ea2b2f3f7131b9d9782c4f0dbe61802234","assets/jumpscare-grito.mp3":"5ecdb786e1a3a79d37f276fd6979ebdc43bc0ed013042a2f90b9cd93ec078e4a","assets/jumpscare-rosto.webp":"bb31fd0e29642ee2a629c07f7495a45a366b977a247e6d582db307c62d03baf8","assets/jumpscare-rosto2.webp":"34731afd65679df208f7387f539aeb77347dbc4006f08b01b18f77c37720af43","assets/menu-corredor.webp":"c075b17e39545af276c22b8dc89c1aff15041d429489065de79d4e9e35c6115d","assets/menu-fundo.webp":"d7efbce3c44c96693126be0e3e5443886d10e1f77dd846ec60077197c09dc205","assets/monstro-voz.mp3":"5eeeac44f7f69415633e420628f31a3b87de0fc31238ab753204383553213b2e","assets/pistola-recarga.mp3":"1faf414486ba8daf71b0800d9f1fea94128425c8d866a4c4112587f98b5a4c37","assets/pistola-tiro.mp3":"8a558777d41d09920b93e0f10c5c60c02646258538087ea9808e27c224780e2b","assets/surv-female.glb":"dadbe5750c73d9077c6c8841d4fcb71b76aa4073041944e66c271a16876821de","assets/surv-male-a.glb":"699cbb06a252d370f42f1c903317826679969a55249c4fff81eb30134e42b61f","assets/surv-male-b.glb":"fad00f6b6e48f0c948dd9b8608aeb14a11fd266db645056608ab7d6f2c3dec8c","assets/temporex-numbers.mp3":"f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf"},"multiplayer":{"revision":3,"protocol":14,"minProtocol":14,"maxProtocol":14,"minClientVersion":"Beta2.3","maxPlayers":4,"roomPrefix":"oultimosinal-","maintenance":"","motd":"","signaling":{"host":"0.peerjs.com","port":443,"path":"/","secure":true},"iceServers":[{"urls":"stun:stun.l.google.com:19302"},{"urls":"stun:stun1.l.google.com:19302"},{"urls":"turn:openrelay.metered.ca:80","username":"openrelayproject","credential":"openrelayproject"},{"urls":"turn:openrelay.metered.ca:443","username":"openrelayproject","credential":"openrelayproject"},{"urls":"turn:openrelay.metered.ca:443?transport=tcp","username":"openrelayproject","credential":"openrelayproject"}],"discovery":{"auto":true,"https":true,"wss":true,"reconnectInitialMs":15000,"reconnectMaxMs":300000}},"serverIdentity":{"game":"03:17","name":"Servidor oficial 03:17","discovery":"auto","https":true,"wss":true},"embeddedInPage":true}</script>
 <script>
 /* Beta 2.2 — carregador da atualização híbrida (sem reinstalar).
@@ -20,7 +20,7 @@
    jogo confirmar que abriu; se não confirmar, a abertura seguinte
    descarta o pacote e volta à versão do APK sozinha. */
 (function(){
-  var BUNDLED_VERSION="Beta2.7";
+  var BUNDLED_VERSION="Beta2.9";
   if(!window.__0317BundledVersion)
     window.__0317BundledVersion=BUNDLED_VERSION;
   window.__0317HotAssetMap=window.__0317HotAssetMap||{};
@@ -60,15 +60,20 @@
       req.result.createObjectStore("bundles");};
     req.onerror=function(){clearTimeout(timer);done(null);};
     req.onsuccess=function(){
+      if(settled)return;
       try{
         var tx=req.result.transaction("bundles","readonly");
         var get=tx.objectStore("bundles").get(active);
         get.onerror=function(){clearTimeout(timer);done(null);};
         get.onsuccess=function(){
           clearTimeout(timer);
+          if(settled)return; /* timeout ja abriu a versao do APK:
+             pacote tardio nao pode reescrever a pagina em uso */
           var bundle=get.result;
           if(!bundle||bundle.version!==active||!bundle.files||
-             !bundle.files["index.html"]){
+             !bundle.files["index.html"]||
+             (bundle.fileCount&&
+              Object.keys(bundle.files).length!==bundle.fileCount)){
             try{localStorage.removeItem("0317_hot_active");}catch(e){}
             done(null);return;
           }
@@ -1371,6 +1376,11 @@
   .updSteps li.err{color:#ff9a8a}
   #updRollback{width:100%;margin-top:10px}
   .updAltBtn{width:100%;margin-top:9px}
+  .updClean{max-width:560px}
+  .updGridClean{grid-template-columns:1fr 1fr}
+  .updCheckClean{opacity:.85}
+  .updStatusClean{text-align:center;color:#a9b3aa;font-size:13.5px;
+    letter-spacing:.04em;margin:12px 4px 2px;line-height:1.55}
   .srvLayers{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
   .srvLayers li{display:flex;justify-content:space-between;gap:12px;
     font-size:13px;color:#bcc5bb;border-top:1px solid rgba(255,255,255,.08);
@@ -1497,7 +1507,6 @@
     </nav>
     <div id="menuFoot">
       <div><span class="ver">BETA 2.7</span></div>
-      <div id="titleMusicHint">♪ TOQUE NA TELA PARA OUVIR · TEMPOREX — NUMBERS</div>
       <div style="margin-top:6px">INSTALAÇÃO DE PESQUISA SERRA NEGRA · ELE ESTÁ OUVINDO</div>
     </div>
   </div>
@@ -1546,75 +1555,26 @@
     </div>
   </div>
 </div>
-<div class="panel hidden" id="updatePanel" role="dialog" aria-label="Central de atualizações">
+<div class="panel hidden" id="updatePanel" role="dialog" aria-label="Atualização">
   <button class="panelBack" data-back="updatePanel" aria-label="Voltar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>VOLTAR</button>
-  <div class="card">
-    <h2>CENTRAL DE ATUALIZAÇÕES</h2>
+  <div class="card updClean">
+    <h2>ATUALIZAÇÃO</h2>
     <div class="updHero">
-      <img id="updHeroImg" src="assets/capa2-criatura.webp" alt="Criatura de 03:17 em um corredor escuro">
+      <img id="updHeroImg" src="assets/capa2-criatura.webp" alt="">
       <div class="updHeroShade"></div>
       <div class="updHeroTxt">
-        <div class="updVer" id="updVer">Beta 2.7</div>
-        <div class="updSub" id="updSub">Versão instalada neste aparelho · verificando o servidor…</div>
+        <div class="updVer" id="updVer">Beta 2.9</div>
+        <div class="updSub" id="updSub">Verificando…</div>
         <div class="updDate" id="updDate"></div>
       </div>
     </div>
-    <div class="updGrid" aria-label="Estado da atualização">
-      <div class="updCard"><small>Instalada</small><b id="updInstalled">Beta 2.7</b><span id="updInstalledCode">código 40</span></div>
-      <div class="updCard"><small>Servidor</small><b id="updServer">Verificando…</b><span id="updServerDate">aguardando resposta</span></div>
-      <div class="updCard"><small>Última verificação</small><b id="updChecked">Agora</b><span>automática ao abrir e periodicamente</span></div>
-      <div class="updCard"><small>Compatibilidade</small><b id="updCompat">Android 7.0+</b><span id="updCompatSub">instala por cima e preserva os dados</span></div>
+    <div class="updGrid updGridClean" aria-label="Versões">
+      <div class="updCard"><small>Versão instalada</small><b id="updInstalled">Beta 2.9</b></div>
+      <div class="updCard"><small>Versão mais recente</small><b id="updServer">Verificando…</b><span id="updServerDate"></span></div>
     </div>
     <div id="updAction"></div>
-    <button class="closeBtn" id="updCheckBtn">↻ VERIFICAR AGORA</button>
-    <h3 class="updH">SERVIDOR OFICIAL · DESCOBERTA AUTOMÁTICA</h3>
-    <section class="updCard" id="srvCard">
-      <small>APK e link público · mesmo servidor · sem configurar nada</small>
-      <b id="srvStatus">Localizando o servidor oficial…</b>
-      <span id="srvHint">Ao abrir, o jogo procura o servidor sozinho: manifesto HTTPS (atualizações e configuração) e sinalização WSS (salas).</span>
-      <ul class="srvLayers">
-        <li><span>Internet neste aparelho</span><b id="srvLInternet">não testado</b></li>
-        <li><span>HTTPS · manifesto e atualizações</span><b id="srvLHttps">não testado</b></li>
-        <li><span>WSS · sinalização das salas</span><b id="srvLWss">não testado</b></li>
-        <li><span>Configuração do servidor</span><b id="srvLConfig">não testado</b></li>
-      </ul>
-      <span id="srvMeta"></span>
-      <button class="closeBtn" id="srvTestBtn">◎ TESTAR CONEXÃO AGORA</button>
-      <ul class="srvLog" id="srvLog"></ul>
-    </section>
-    <h3 class="updH" id="updNotesH">PRINCIPAIS ATUALIZAÇÕES</h3>
-    <div class="updCats">
-      <section class="updCard updCat"><h4>NOVIDADES</h4><ul id="updNews"></ul></section>
-      <section class="updCard updCat"><h4>MELHORIAS</h4><ul id="updImprovements"></ul></section>
-      <section class="updCard updCat"><h4>CORREÇÕES</h4><ul id="updFixes"></ul></section>
-    </div>
-    <section class="updCard updSafe">
-      <small>Aplicação segura</small>
-      <ul>
-        <li>Instale por cima da versão atual: moedas, sobreviventes, códigos, configurações e progresso ficam neste aparelho.</li>
-        <li>Se o download falhar ou o arquivo não conferir com o manifesto, nada é aplicado e a versão instalada continua funcionando.</li>
-        <li>A verificação é automática e silenciosa; o aviso espera o menu e nunca interrompe uma partida.</li>
-      </ul>
-    </section>
-    <h3 class="updH">ATUALIZAÇÃO SEM REINSTALAR</h3>
-    <section class="updCard">
-      <small>Pacote híbrido neste aparelho</small>
-      <b id="updHotStatus">Versão do APK em uso</b>
-      <span id="updHotSub">Quando houver versão nova, ela pode ser baixada, validada e aplicada por cima do APK, sem reinstalar e sem perder o progresso. Funciona offline depois de aplicada.</span>
-      <ol class="updSteps" id="updSteps">
-        <li data-step="consultar">Consultar o manifesto no servidor</li>
-        <li data-step="comparar">Comparar versão, código e compatibilidade</li>
-        <li data-step="baixar">Baixar os arquivos da versão nova</li>
-        <li data-step="validar">Validar integridade arquivo por arquivo (SHA-256)</li>
-        <li data-step="preservar">Preservar progresso e configurações</li>
-        <li data-step="aplicar">Guardar o pacote e reiniciar na versão nova</li>
-      </ol>
-      <span id="updRemoteVsApk"></span>
-      <button class="closeBtn hidden" id="updRollback">↩ VOLTAR À VERSÃO DO APK</button>
-    </section>
-    <h3 class="updH">HISTÓRICO DE VERSÕES</h3>
-    <div class="updHist" id="updHistory"></div>
-    <button class="closeBtn" data-close="updatePanel">ENTENDI</button>
+    <button class="closeBtn updCheckClean" id="updCheckBtn">VERIFICAR</button>
+    <button class="closeBtn" data-close="updatePanel">FECHAR</button>
   </div>
 </div>
 <div id="updToast" class="hidden" role="status" aria-live="polite">
@@ -9011,54 +8971,11 @@ var AMEN={els:{},last:0,
     try{AMEN.els[k].pause();}catch(e){}});}
 };
 
-/* ---------- toque da tela de início: Temporex — Numbers ----------
-   Só na tela de início: começa no primeiro toque/clique (o navegador
-   bloqueia autoplay), repete em loop e para ao acordar. */
-var TITLE_MUSIC={el:null,playing:false,fadeT:null,
-  ensure:function(){
-    if(!TITLE_MUSIC.el){var a=new Audio("assets/temporex-numbers.mp3");
-      a.loop=true;a.preload="auto";a.volume=0;TITLE_MUSIC.el=a;}
-    return TITLE_MUSIC.el;},
-  start:function(){
-    if(G.mode!=="title"||AU.muted||TITLE_MUSIC.playing)return;
-    var a=TITLE_MUSIC.ensure();
-    TITLE_MUSIC.playing=true;
-    var ok=function(){
-      if(!TITLE_MUSIC.playing)return;
-      TITLE_MUSIC.fadeTo(0.42,1400);
-      var h=$("titleMusicHint");if(h)h.textContent="♪ Temporex — Numbers";};
-    try{var pr=a.play();
-      if(pr&&pr.then)pr.then(ok).catch(function(){TITLE_MUSIC.playing=false;});
-      else ok();
-    }catch(e){TITLE_MUSIC.playing=false;}},
-  fadeTo:function(target,ms){
-    var a=TITLE_MUSIC.el;if(!a)return;
-    clearInterval(TITLE_MUSIC.fadeT);
-    var from=a.volume,t0=Date.now();
-    TITLE_MUSIC.fadeT=setInterval(function(){
-      var k=Math.min(1,(Date.now()-t0)/ms);
-      a.volume=from+(target-from)*k;
-      if(k>=1)clearInterval(TITLE_MUSIC.fadeT);},50);},
-  stop:function(){
-    if(!TITLE_MUSIC.el||!TITLE_MUSIC.playing)return;
-    TITLE_MUSIC.playing=false;
-    TITLE_MUSIC.fadeTo(0,700);
-    var a=TITLE_MUSIC.el;
-    setTimeout(function(){if(!TITLE_MUSIC.playing)try{a.pause();}catch(e){}},750);},
-  suspend:function(){if(TITLE_MUSIC.playing&&TITLE_MUSIC.el)
-    try{TITLE_MUSIC.el.pause();}catch(e){}},
-  resume:function(){
-    if(G.mode!=="title"||!TITLE_MUSIC.playing||!TITLE_MUSIC.el)return;
-    try{var pr=TITLE_MUSIC.el.play();if(pr&&pr.catch)pr.catch(function(){});}catch(e){}}
-};
-["pointerdown","touchstart","keydown"].forEach(function(ev){
-  document.addEventListener(ev,function(e){
-    var id=e.target&&e.target.id;
-    if(id==="startBtn"||id==="startLightBtn"||id==="mpStartBtn")return;
-    TITLE_MUSIC.start();
-  },{passive:true});
-});
-setTimeout(function(){TITLE_MUSIC.start();},800); // tenta sozinho; se o navegador barrar, o 1º toque liga
+/* Menu inicial sem musica (pedido do Renato): TITLE_MUSIC fica
+   como no-op para as chamadas existentes nao quebrarem. */
+var TITLE_MUSIC={el:null,playing:false,
+  start:function(){},stop:function(){},
+  suspend:function(){},resume:function(){}};
 
 /* ---------- mundo / grade ---------- */
 var CELL=1, GW=280, GH=42, CEIL_H=3.0; /* Beta 0.4: GH 40→42, ala sul maior nos 3 andares */ // 1 célula = 1 metro · térreo x0 · 2º andar x+110 · subsolo x+170
@@ -16590,14 +16507,18 @@ var panelReturn=null;
    Versões anteriores à Beta2.2 consultavam o endereço errado: elas
    não enxergam versão nova nesta aba — a Beta2.2 precisa ser
    instalada uma vez por fora; daí em diante, a aba baixa as próximas. */
-var GAME_VERSION="Beta2.7";
-var GAME_VERSION_LABEL="Beta 2.7";
+var GAME_VERSION="Beta2.9";
+var GAME_VERSION_LABEL="Beta 2.9";
 /* Endereço público completo do servidor de atualização. O invólucro
    do APK pode injetar window.__UPDATE_MANIFEST_URL__ para apontar
    outro servidor sem recompilar o jogo. */
-var UPDATE_SERVER_ID="https://muse.ai/s/o-ultimo-sinal-exj7exdzxtxnhxuxq/";
-var UPDATE_SERVER_TOKEN="v0rTK9iN8CACA3y3RX7jRACNBw4AtiN7hMhHnc5J_J4";
-var UPDATE_SERVER_BASE=UPDATE_SERVER_ID+UPDATE_SERVER_TOKEN+"/";
+var UPDATE_SERVER_ID="https://raw.githubusercontent.com/hanzo1307/atualizacoes-jogo./main/";
+var UPDATE_SERVER_TOKEN="";
+var UPDATE_SERVER_BASE=UPDATE_SERVER_ID;var UPDATE_FALLBACK_BASE="https://cdn.jsdelivr.net/gh/hanzo1307/atualizacoes-jogo.@main/";
+/* URL definitiva do version.json (GitHub Raw) + fallback jsDelivr. */
+var UPDATE_VERSION_URL=UPDATE_SERVER_BASE+"version.json";
+var UPDATE_VERSION_FALLBACK_URL=UPDATE_FALLBACK_BASE+"version.json";
+var UPDATE_MANIFEST_URL=UPDATE_SERVER_BASE+"assets/update.json";/* Beta2.8 staging: GitHub Raw principal (JSON via fetch, CORS *); jsDelivr fallback e rota script (Raw serve .js como text/plain+nosniff). */
 /* Beta 2.5 — ENDEREÇO CENTRALIZADO do servidor oficial (fonte única).
    Análise de como o APK encontrava o servidor (preservado, sem troca):
    não há servidor de jogo próprio nem endereço local — a infraestrutura
@@ -16632,7 +16553,7 @@ var UPDATE_ASSETS=["assets/amem-final.mp3","assets/amem-radio.mp3",
   "assets/pistola-tiro.mp3","assets/surv-female.glb","assets/surv-male-a.glb",
   "assets/surv-male-b.glb","assets/temporex-numbers.mp3",
   "assets/update.js","assets/manifesto.js"];
-var GAME_VERSION_CODE=40;
+var GAME_VERSION_CODE=42;
 /* Conteúdo local da versão instalada: aparece sem internet e quando o
    servidor confirma que esta já é a mais recente. O manifesto do
    servidor traz os mesmos campos para a versão nova (categorias,
@@ -16933,34 +16854,19 @@ function renderUpdateHistory(manifest){
 }
 function renderUpdateMeta(status,manifest){
   var latest=manifest&&manifest.latestVersion;
-  var compat=(manifest&&manifest.compatibility)||{};
   if($("updInstalled"))$("updInstalled").textContent=GAME_VERSION_LABEL;
-  if($("updInstalledCode"))
-    $("updInstalledCode").textContent="código "+GAME_VERSION_CODE;
   if($("updServer"))
     $("updServer").textContent=
       status==="checking"?"Verificando…":
-      status==="offline"?updateErrorInfo().server:
+      status==="offline"?"—":
       latest?versionLabel(latest):"—";
   if($("updServerDate"))
     $("updServerDate").textContent=
-      status==="offline"?updateErrorInfo().date:
-      manifest&&manifest.releasedAt?
-        "publicada em "+formatUpdateDate(manifest.releasedAt):
-        status==="checking"?"aguardando resposta":"servidor conferido";
-  if($("updChecked"))
-    $("updChecked").textContent=UPDATE_STATE.checkedAt?
-      new Date(UPDATE_STATE.checkedAt).toLocaleTimeString("pt-BR",
-        {hour:"2-digit",minute:"2-digit"}):"Agora";
-  if($("updCompat"))
-    $("updCompat").textContent=compat.minAndroid?
-      "Android "+compat.minAndroid:"Android 7.0+";
-  if($("updCompatSub"))
-    $("updCompatSub").textContent=
-      (compat.packageName?compat.packageName+" · ":"")+
-      "instala por cima e preserva os dados";
+      manifest&&manifest.releasedAt&&status!=="offline"?
+        formatUpdateDate(manifest.releasedAt):"";
   var date=$("updDate");
-  if(date)date.textContent=manifest&&manifest.releasedAt?
+  if(date)date.textContent=manifest&&manifest.releasedAt&&
+    status!=="offline"?
     "Publicada em "+formatUpdateDate(manifest.releasedAt):"";
   var hero=$("updHeroImg");
   if(hero&&manifest&&manifest.image&&status==="newer"){
@@ -16990,7 +16896,6 @@ function markUpdateSeen(){
     persistSave();
   }
   refreshUpdateBadge();
-  renderUpdateHistory(UPDATE_STATE.manifest);
 }
 /* Aviso de atualização nova: nunca abre painel nem cobre a partida.
    Em jogo, fica pendente e só aparece quando voltar ao menu. */
@@ -17011,8 +16916,7 @@ function flushUpdateNotice(){
       versionLabel(m.latestVersion)+" disponível";
   if($("updToastSub"))
     $("updToastSub").textContent=
-      "Você está na "+GAME_VERSION_LABEL+
-      ". Veja novidades, melhorias e correções antes de baixar.";
+      "Você está na "+GAME_VERSION_LABEL+". Toque em VER para atualizar.";
   toastBox.classList.remove("hidden");
   UPDATE_STATE.notifiedVersion=m.latestVersion;
   UPDATE_STATE.pendingNotice=null;
@@ -17039,91 +16943,49 @@ function renderUpdateState(status,manifest,manifestUrl){
   action.innerHTML="";
   var latest=manifest&&manifest.latestVersion;
   renderUpdateMeta(status,manifest);
-  renderUpdateHistory(manifest);
-  renderHotStatus(manifest);
+  function statusLine(text){
+    var el=document.createElement("p");
+    el.className="updStatusClean";el.id="updHint";
+    el.textContent=text;action.appendChild(el);return el;
+  }
   if(status==="newer"&&latest){
     ver.textContent=versionLabel(latest);
-    sub.textContent=(manifest.mandatory?
-      "Atualização obrigatória no servidor · você está na ":
-      "Nova versão no servidor · você está na ")+GAME_VERSION_LABEL;
-    renderUpdateCategories(manifest);
-    var dl=(manifest.download||{});
+    sub.textContent="Atualização disponível";
     if(!updateVersionCodeOk(manifest)){
-      var blocked=document.createElement("p");
-      blocked.className="updHint";blocked.id="updHint";
-      blocked.textContent="O servidor anunciou a "+
-        versionLabel(latest)+", mas o código dela ("+
-        manifest.versionCode+") não é maior que o instalado ("+
-        GAME_VERSION_CODE+"). Por segurança, o download fica bloqueado até o manifesto ser corrigido.";
-      action.appendChild(blocked);
+      statusLine("Atualização indisponível no momento. "+
+        "Sua versão continua funcionando normalmente.");
     }else{
-      resetHotSteps();
-      setHotStep("consultar","ok");
-      setHotStep("comparar","ok");
       var hotBtn=document.createElement("button");
       hotBtn.className="closeBtn updBtn";hotBtn.id="updHotApply";
-      hotBtn.textContent="⬇ ATUALIZAR SEM REINSTALAR — "+
-        versionLabel(latest).toUpperCase();
+      hotBtn.textContent="ATUALIZAR PARA "+versionLabel(latest).toUpperCase();
       hotBtn.addEventListener("click",function(){
         applyHotUpdate(hotBtn);});
       action.appendChild(hotBtn);
-      var btn=document.createElement("button");
-      btn.className="closeBtn updAltBtn";btn.id="updDownload";
-      btn.textContent="↓ BAIXAR "+versionLabel(latest).toUpperCase()+
-        (dl.apk?" (.APK)":" (.ZIP)")+
-        (dl.sizeBytes?" · "+formatUpdateBytes(dl.sizeBytes):"");
-      btn.addEventListener("click",function(){
-        downloadLatestUpdate(btn);});
-      action.appendChild(btn);
-      var hint=document.createElement("p");
-      hint.className="updHint";hint.id="updHint";
-      hint.textContent=hotUpdateReady(manifest)?
-        "O botão principal baixa os arquivos da versão nova, valida o SHA-256 de cada um e aplica por cima do APK, sem reinstalar e sem perder progresso. O botão de baixo baixa o pacote completo para instalar manualmente.":
-        (dl.apk?
-        "Baixa o APK da versão mais recente direto do servidor. Antes de baixar, o jogo salva seu progresso neste aparelho; instale por cima da versão atual — moedas, sobreviventes desbloqueados e progresso ficam. Se o Android pedir, permita instalar desta fonte.":
-        "Baixa o jogo completo da versão mais recente direto do servidor, num .zip só (página, sons e modelos), conferindo a versão dos arquivos antes de entregar. Instalando por cima da antiga, moedas, sobreviventes e progresso ficam.");
-      action.appendChild(hint);
+      statusLine("Atualiza sem reinstalar e sem perder seu progresso. "+
+        "Se algo falhar, a versão atual é mantida.");
     }
-    setUpdateMenuSub("⬇ "+versionLabel(latest)+
-      " disponível — toque para ver e baixar",true);
+    setUpdateMenuSub(versionLabel(latest)+" disponível",true);
     notifyUpdateAvailable(manifest);
   }else if(status==="current"){
     ver.textContent=GAME_VERSION_LABEL;
-    var serverOlder=!!(manifest&&latest&&
-      compareVersions(latest,GAME_VERSION)<0);
-    sub.textContent=serverOlder?
-      "Versão instalada neste aparelho · servidor respondeu e ainda está publicando a "+GAME_VERSION_LABEL:
-      "Versão instalada neste aparelho — é a mais recente (servidor conferido agora)";
-    renderUpdateCategories(serverOlder?null:manifest);
-    setUpdateMenuSub(GAME_VERSION_LABEL+
-      " · você está na mais recente ✓",false);
+    sub.textContent="Seu jogo está atualizado.";
+    setUpdateMenuSub(GAME_VERSION_LABEL+" · atualizado",false);
   }else if(status==="offline"){
     ver.textContent=GAME_VERSION_LABEL;
-    var errInfo=updateErrorInfo();
-    sub.textContent=errInfo.sub;
-    renderUpdateCategories(null);
+    sub.textContent="Não foi possível verificar agora.";
     var retry=document.createElement("button");
     retry.className="closeBtn updBtn";retry.id="updRetry";
-    retry.textContent="↻ VERIFICAR DE NOVO";
+    retry.textContent="TENTAR DE NOVO";
     retry.addEventListener("click",function(){
-      retry.disabled=true;retry.textContent="↻ VERIFICANDO…";
+      retry.disabled=true;retry.textContent="VERIFICANDO…";
       srvDiscover(true);});
     action.appendChild(retry);
-    var oh=document.createElement("p");
-    oh.className="updHint";oh.id="updHint";
-    oh.textContent=errInfo.hint;
-    action.appendChild(oh);
-    setUpdateMenuSub(GAME_VERSION_LABEL+
-      " · toque para verificar atualização",false);
+    statusLine("Sua versão continua funcionando normalmente.");
+    setUpdateMenuSub(GAME_VERSION_LABEL,false);
   }else{ /* checking */
     ver.textContent=GAME_VERSION_LABEL;
-    sub.textContent="Versão instalada neste aparelho · verificando o servidor…";
-    renderUpdateCategories(
-      UPDATE_STATE.manifest&&
-      compareVersions(UPDATE_STATE.manifest.latestVersion,
-        GAME_VERSION)>0?UPDATE_STATE.manifest:null);
-    setUpdateMenuSub(GAME_VERSION_LABEL+
-      " · verificando o servidor…",false);
+    sub.textContent="Verificando…";
+    setUpdateMenuSub(GAME_VERSION_LABEL+" · verificando…",false);
   }
   refreshUpdateBadge();
 }
@@ -17168,7 +17030,9 @@ function hotFilesOf(manifest){
 }
 function hotHashesOf(manifest){
   var hot=(manifest&&manifest.hotUpdate)||{};
-  return hot.fileHashes||manifest.fileHashes||null;
+  if(hot.fileHashes&&Object.keys(hot.fileHashes).length)
+    return hot.fileHashes;
+  return (manifest&&manifest.fileHashes)||null;
 }
 function hotUpdateReady(manifest){
   if(!manifest)return false;
@@ -17234,6 +17098,7 @@ function openHotDb(){
     req.onupgradeneeded=function(){
       req.result.createObjectStore("bundles");};
     req.onerror=function(){reject(req.error||new Error("IndexedDB"));};
+    req.onblocked=function(){reject(new Error("armazenamento ocupado"));};
     req.onsuccess=function(){resolve(req.result);};
   });
 }
@@ -17244,6 +17109,9 @@ function idbHotRequest(makeRequest){
       var req=makeRequest(tx.objectStore("bundles"));
       req.onsuccess=function(){resolve(req.result);};
       req.onerror=function(){reject(req.error||new Error("IndexedDB"));};
+      tx.onerror=function(){reject(tx.error||new Error("IndexedDB"));};
+      tx.onabort=function(){reject(tx.error||
+        new Error("armazenamento interrompido"));};
       tx.oncomplete=function(){db.close();};
     });
   });
@@ -17276,20 +17144,17 @@ function applyHotUpdate(btn){
   function fail(step,message){
     setHotStep(step,"err");
     btn.disabled=false;
-    btn.textContent="↻ TENTAR ATUALIZAR DE NOVO";
-    if(hint)hint.textContent=message+
-      " Nada foi aplicado: a versão instalada continua funcionando e o progresso ficou intacto.";
+    btn.textContent="TENTAR DE NOVO";
+    if(hint)hint.textContent="Não foi possível atualizar agora. "+message+
+      " Sua versão atual foi mantida, com o progresso intacto.";
   }
-  if(!updateVersionCodeOk(m)){
-    fail("comparar","O código da versão anunciada não é maior que o instalado.");
+  if(compareVersions(m.latestVersion,GAME_VERSION)<=0||
+     !updateVersionCodeOk(m)){
+    fail("comparar","Você já está na versão mais recente.");
     return;
   }
   if(!hotUpdateReady(m)){
-    fail("validar","O manifesto desta versão não traz a lista completa de arquivos com SHA-256, então o pacote não pode ser validado para aplicar sem reinstalar. Use o botão de baixar o APK.");
-    return;
-  }
-  if(!(typeof crypto!=="undefined"&&crypto.subtle&&crypto.subtle.digest)){
-    fail("validar","Este aparelho não oferece SHA-256 para validar os arquivos.");
+    fail("validar","Esta atualização ainda não está pronta para baixar.");
     return;
   }
   resetHotSteps();
@@ -17297,32 +17162,70 @@ function applyHotUpdate(btn){
   setHotStep("comparar","ok");
   btn.disabled=true;
   var files=hotFilesOf(m),hashes=hotHashesOf(m);
-  var downloaded={},totalBytes=0,index=0;
+  var downloaded={},totalBytes=0,index=0,reused=0,fetched=0;
   setHotStep("baixar","on");
+  /* Só baixa o que mudou: arquivo local (pacote guardado ou assets
+     do APK) cujo SHA-256 já é o do manifesto é reaproveitado sem
+     rede. O hash é a trava: cópia local diferente nunca é usada. */
+  var localBundleFiles=null;
+  function loadLocalBundle(){
+    var active=hotStored("0317_hot_active");
+    if(!active||active===m.latestVersion||!window.indexedDB)
+      return Promise.resolve(null);
+    return idbHotRequest(function(store){return store.get(active);})
+      .then(function(b){return (b&&b.files)||null;})
+      .catch(function(){return null;});
+  }
+  function localCandidate(path){
+    if(localBundleFiles&&localBundleFiles[path])
+      return Promise.resolve(localBundleFiles[path]);
+    if(typeof fetch==="undefined")return Promise.resolve(null);
+    var ctrl=(typeof AbortController!=="undefined")?
+      new AbortController():null;
+    var timer=ctrl?setTimeout(function(){ctrl.abort();},6000):null;
+    var opts={cache:"force-cache",credentials:"omit"};
+    if(ctrl)opts.signal=ctrl.signal;
+    return fetch(path,opts)
+      .then(function(r){if(timer)clearTimeout(timer);
+        return r.ok?r.arrayBuffer():null;})
+      .catch(function(){if(timer)clearTimeout(timer);return null;});
+  }
   function nextFile(){
     if(index>=files.length)return validateAll();
     var path=files[index];
-    btn.textContent="BAIXANDO SEM REINSTALAR… "+index+"/"+files.length;
-    return fetchUpdateFile(path).then(function(buf){
-      downloaded[path]=buf;
-      totalBytes+=buf.byteLength;
-      index++;
-      btn.textContent="BAIXANDO SEM REINSTALAR… "+index+"/"+files.length+
-        " · "+formatUpdateBytes(totalBytes);
-      return nextFile();
+    btn.textContent="ATUALIZANDO… "+Math.round(index/files.length*100)+"%";
+    return localCandidate(path).then(function(local){
+      if(!local)return null;
+      return sha256Hex(new Uint8Array(local)).then(function(got){
+        return (got&&got===String(hashes[path]).toLowerCase())?
+          local:null;
+      });
+    }).then(function(reuse){
+      if(reuse){
+        downloaded[path]=reuse;reused++;
+        totalBytes+=reuse.byteLength;index++;
+        btn.textContent="ATUALIZANDO… "+
+          Math.round(index/files.length*100)+"%";
+        return nextFile();
+      }
+      return fetchUpdateFile(path).then(function(buf){
+        downloaded[path]=buf;fetched++;
+        totalBytes+=buf.byteLength;index++;
+        btn.textContent="ATUALIZANDO… "+
+          Math.round(index/files.length*100)+"%";
+        return nextFile();
+      });
     }).catch(function(){
-      fail("baixar","Não consegui baixar "+path+" do servidor. Confira a internet.");
+      fail("baixar","Confira sua internet e tente de novo.");
     });
   }
   function validateAll(){
     setHotStep("baixar","ok");
     setHotStep("validar","on");
-    btn.textContent="VALIDANDO INTEGRIDADE…";
+    btn.textContent="ATUALIZANDO…";
     var expectedTotal=(m.hotUpdate&&m.hotUpdate.totalBytes)||0;
     if(expectedTotal&&totalBytes!==expectedTotal){
-      fail("validar","O tamanho baixado ("+formatUpdateBytes(totalBytes)+
-        ") não confere com o manifesto ("+
-        formatUpdateBytes(expectedTotal)+").");
+      fail("validar","O download não conferiu.");
       return;
     }
     return Promise.all(files.map(function(path){
@@ -17332,7 +17235,7 @@ function applyHotUpdate(btn){
         });
     })).then(function(results){
       if(!results.every(function(ok){return ok;})){
-        fail("validar","Um arquivo baixado não conferiu com o SHA-256 do manifesto.");
+        fail("validar","O download não conferiu.");
         return;
       }
       var indexHead="";
@@ -17340,8 +17243,7 @@ function applyHotUpdate(btn){
         new Uint8Array(downloaded["index.html"]).subarray(0,262144));}
       catch(e){}
       if(indexHead.indexOf(m.latestVersion)<0){
-        fail("validar","Os arquivos baixados não são da "+
-          versionLabel(m.latestVersion)+" anunciada.");
+        fail("validar","O download não conferiu.");
         return;
       }
       setHotStep("validar","ok");
@@ -17350,10 +17252,11 @@ function applyHotUpdate(btn){
       try{if(typeof settingsSave==="function")settingsSave();}catch(e){}
       setHotStep("preservar","ok");
       setHotStep("aplicar","on");
-      btn.textContent="GUARDANDO O PACOTE NESTE APARELHO…";
+      btn.textContent="ATUALIZANDO…";
       var previousActive=hotStored("0317_hot_active");
       var bundle={version:m.latestVersion,
         versionCode:m.versionCode||0,
+        fileCount:files.length,
         installedAt:new Date().toISOString(),
         files:downloaded};
       return storeHotBundle(bundle).then(function(){
@@ -17365,25 +17268,26 @@ function applyHotUpdate(btn){
           if(hotStored("0317_hot_failed")===m.latestVersion)
             localStorage.removeItem("0317_hot_failed");
         }catch(e){}
+        if(hotStored("0317_hot_active")!==m.latestVersion)
+          throw new Error("ativacao nao gravou");
         return pruneHotBundles([m.latestVersion,previousActive]
           .filter(Boolean));
       }).then(function(){
         setHotStep("aplicar","ok");
         btn.disabled=false;
-        btn.textContent="↻ REINICIAR NA "+
+        btn.textContent="REINICIAR NA "+
           versionLabel(m.latestVersion).toUpperCase();
         btn.onclick=function(){location.reload();};
-        if(hint)hint.textContent="Pacote da "+
-          versionLabel(m.latestVersion)+
-          " baixado, validado e guardado. Toque em reiniciar e não feche o jogo durante a primeira abertura: se ela falhar, o jogo volta sozinho à versão do APK, com o progresso intacto.";
-        renderHotStatus(m);
+        if(hint)hint.textContent=versionLabel(m.latestVersion)+
+          " pronta. Toque em reiniciar para abrir nela.";
         if(typeof SFX!=="undefined"&&SFX.click)SFX.click();
       }).catch(function(){
-        fail("aplicar","Não consegui guardar o pacote neste aparelho (espaço ou armazenamento indisponível).");
+        fail("aplicar","Não foi possível guardar a atualização neste aparelho.");
       });
     });
   }
-  nextFile();
+  loadLocalBundle().then(function(bf){
+    localBundleFiles=bf;return nextFile();});
 }
 function validateUpdateManifest(m){
   if(!(m&&m.game==="03:17"&&parseVersion(m.latestVersion)))return false;
@@ -17461,23 +17365,33 @@ function updateManifestAttempts(){
     add("assets/update.js","script",true,"script local fresco");
     add("assets/manifesto.js","script",false,
       "script local (manifesto.js)");
-    add(UPDATE_SERVER_BASE+"assets/update.js","script",false,
-      "script servidor (update.js)");
     add(UPDATE_SERVER_BASE+"assets/update.json","json",false,
-      "JSON servidor (update.json)");
+      "JSON Raw (update.json)");
+    add(UPDATE_VERSION_URL,"json",false,
+      "JSON Raw (version.json)");
+    add(UPDATE_FALLBACK_BASE+"assets/update.js","script",false,
+      "script jsDelivr (update.js)");
+    add(UPDATE_FALLBACK_BASE+"assets/update.json","json",false,
+      "JSON jsDelivr (update.json)");
+    add(UPDATE_VERSION_FALLBACK_URL,"json",false,
+      "JSON jsDelivr (version.json)");
   }else{
     /* APK (file://): só o endereço público fala com o servidor.
        Objetos redundantes do mesmo manifesto, um por vez. */
-    add(UPDATE_SERVER_BASE+"assets/update.js","script",false,
-      "script servidor (update.js)");
-    add(UPDATE_SERVER_BASE+"assets/update.js","script",true,
-      "script servidor fresco");
-    add(UPDATE_SERVER_BASE+"assets/manifesto.js","script",false,
-      "script servidor (manifesto.js)");
     add(UPDATE_SERVER_BASE+"assets/update.json","json",false,
-      "JSON servidor (update.json)");
-    add(UPDATE_SERVER_ID+"assets/update.js"+UPDATE_SERVER_TOKEN,
-      "script",false,"script servidor (chave na consulta)");
+      "JSON Raw (update.json)");
+    add(UPDATE_SERVER_BASE+"assets/update.json","json",true,
+      "JSON Raw fresco");
+    add(UPDATE_SERVER_BASE+"assets/manifesto.json","json",false,
+      "JSON Raw (manifesto.json)");
+    add(UPDATE_VERSION_URL,"json",false,
+      "JSON Raw (version.json)");
+    add(UPDATE_FALLBACK_BASE+"assets/update.js","script",false,
+      "script jsDelivr (update.js)");
+    add(UPDATE_FALLBACK_BASE+"assets/update.json","json",false,
+      "JSON jsDelivr (update.json)");
+    add(UPDATE_VERSION_FALLBACK_URL,"json",false,
+      "JSON jsDelivr (version.json)");
   }
   return attempts;
 }
@@ -17635,11 +17549,40 @@ function fetchUpdateText(url,timeoutMs,bust){
       e2.ms=Date.now()-startedAt;throw e2;
     });
 }
+/* version.json (GitHub Raw) -> mesmo formato do manifesto:
+   versão, versionCode e SHA-256 de cada arquivo. Sem notas nem
+   config de multiplayer: nesse caso valem as notas genéricas e a
+   configuração multiplayer já conhecida/embutida (nunca apaga). */
+function normalizeVersionManifest(m){
+  if(!m||m.latestVersion)return m;
+  if(m.game!=="03:17"||!m.version||!Array.isArray(m.files))return m;
+  var files=[],hashes={},sizes={},total=0;
+  m.files.forEach(function(f){
+    if(!f||!f.path||!f.sha256)return;
+    if(f.path===".nojekyll"||f.path==="version.json"||
+       f.path==="assets/update.js"||f.path==="assets/update.json"||
+       f.path==="assets/manifesto.js"||f.path==="assets/manifesto.json")
+      return;
+    files.push(f.path);hashes[f.path]=String(f.sha256).toLowerCase();
+    if(+f.sizeBytes>0)sizes[f.path]=+f.sizeBytes;
+    total+=+f.sizeBytes||0;
+  });
+  if(files.indexOf("index.html")<0)return m;
+  return {game:"03:17",latestVersion:m.version,
+    versionCode:m.versionCode||0,files:files,fileHashes:hashes,
+    hotUpdate:{enabled:true,files:files,fileHashes:hashes,
+      fileSizes:sizes,totalBytes:total},
+    download:{apk:"",zip:""},__source:"version.json",
+    notes:[{b:"Nova versão no servidor:",
+      t:" a "+versionLabel(m.version)+
+      " foi confirmada pelo version.json oficial. Só os arquivos alterados são baixados, cada um conferido por SHA-256 antes de aplicar."}]};
+}
 function fetchUpdateManifest(url,bust){
   return fetchUpdateText(url,9000,bust).then(function(text){
     var m=null;
     try{m=JSON.parse(text);}catch(e){
       throw updateNetError("invalid","manifesto não é JSON");}
+    m=normalizeVersionManifest(m);
     if(!validateUpdateManifest(m))
       throw updateNetError("invalid","manifesto inválido");
     return m;
@@ -17799,11 +17742,11 @@ function checkForUpdate(force){
           failures[failures.length-1],attempts.length-1);
         setTimeout(function(){
           var startedAt=Date.now();
-          fetchUpdatePage(UPDATE_SERVER_BASE).then(function(m){
+          fetchUpdatePage(UPDATE_SERVER_BASE+"index.html").then(function(m){
             UPDATE_STATE.attemptLog.push({label:pageAtt.label,ok:true,
               origin:"pagina-publica",path:updateAttemptPath(pageAtt),
               ms:Date.now()-startedAt,version:m.latestVersion});
-            done({manifest:m,url:UPDATE_SERVER_BASE});
+            done({manifest:m,url:UPDATE_SERVER_BASE+"index.html"});
           }).catch(function(err){
             UPDATE_STATE.attemptLog.push({label:pageAtt.label,ok:false,
               origin:"pagina-publica",path:updateAttemptPath(pageAtt),
@@ -18381,25 +18324,123 @@ function triggerBlobDownload(blob,fileName){
   setTimeout(function(){URL.revokeObjectURL(url);},4000);
   return false;
 }
-function fetchUpdateFile(path){
-  function once(){
-    return fetch(appendUpdateQuery(resolveUpdateUrl(path),
-        "v="+Date.now()),{cache:"no-store",credentials:"omit"})
-      .then(function(r){
-        if(!r.ok)throw new Error("HTTP "+r.status);
-        return r.arrayBuffer();
-      });
+var __0317PayloadMap=null;
+function fetchUpdateBases(){
+  var bases=[UPDATE_SERVER_BASE,UPDATE_FALLBACK_BASE],out=[],seen={};
+  bases.forEach(function(b){if(b&&!seen[b]){seen[b]=1;out.push(b);}});
+  return out;
+}
+function fetchUpdateRaw(url){
+  var ctrl=(typeof AbortController!=="undefined")?
+    new AbortController():null;
+  var timer=ctrl?setTimeout(function(){ctrl.abort();},45000):null;
+  var opts={cache:"no-store",credentials:"omit"};
+  if(ctrl)opts.signal=ctrl.signal;
+  return fetch(appendUpdateQuery(url,"v="+Date.now()),opts)
+    .then(function(r){
+      if(timer)clearTimeout(timer);
+      if(!r.ok)throw new Error("HTTP "+r.status);
+      return r.arrayBuffer();
+    },function(e){if(timer)clearTimeout(timer);throw e;});
+}
+function fetchUpdateFromBases(relPath){
+  var bases=fetchUpdateBases(),i=0;
+  function attempt(){
+    if(i>=bases.length)throw new Error("todas as bases falharam: "+relPath);
+    var base=bases[i++];
+    return fetchUpdateRaw(base+relPath).catch(function(){return attempt();});
   }
-  return once().catch(function(){return once();});
+  return attempt();
+}
+function loadPayloadMap(){
+  if(__0317PayloadMap)return Promise.resolve(__0317PayloadMap);
+  return fetchUpdateFromBases("payload.json").then(function(buf){
+    var map=JSON.parse(new TextDecoder().decode(new Uint8Array(buf)));
+    __0317PayloadMap=(map&&map.files)||{};
+    return __0317PayloadMap;
+  }).catch(function(){return {};});
+}
+function base64ToBuffer(b64){
+  var bin=atob(b64.replace(/\s+/g,"")),bytes=new Uint8Array(bin.length);
+  for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+  return bytes.buffer;
+}
+function fetchUpdateFile(path){
+  /* Binarios vivem em .payload/*.partNNN (base64) no GitHub Raw;
+     textos vem direto. Qualquer falha lanca erro e o applyHotUpdate
+     nao aplica nada: a versao instalada continua (fallback). */
+  return loadPayloadMap().then(function(map){
+    var entry=map[path];
+    if(!entry||!entry.parts||!entry.parts.length)
+      return fetchUpdateFromBases(path);
+    var texts=[],idx=0;
+    function nextPart(){
+      if(idx>=entry.parts.length)
+        return base64ToBuffer(texts.join(""));
+      return fetchUpdateFromBases(entry.parts[idx++]).then(function(buf){
+        texts.push(new TextDecoder().decode(new Uint8Array(buf)));
+        return nextPart();
+      });
+    }
+    return nextPart();
+  });
+}
+function sha256HexPure(bytes){
+  var K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,
+    0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,
+    0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,
+    0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,
+    0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,
+    0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,
+    0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,
+    0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,
+    0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,
+    0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,
+    0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+  var H=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,
+    0x9b05688c,0x1f83d9ab,0x5be0cd19];
+  var len=bytes.length,bitLen=len*8;
+  var padded=((len+9+63)>>6)<<6,msg=new Uint8Array(padded);
+  msg.set(bytes);msg[len]=0x80;
+  var dv=new DataView(msg.buffer);
+  dv.setUint32(padded-4,bitLen>>>0);
+  dv.setUint32(padded-8,Math.floor(bitLen/4294967296));
+  var w=new Uint32Array(64);
+  function rr(x,n){return (x>>>n)|(x<<(32-n));}
+  for(var off=0;off<padded;off+=64){
+    for(var t=0;t<16;t++)w[t]=dv.getUint32(off+t*4);
+    for(t=16;t<64;t++){
+      var s0=rr(w[t-15],7)^rr(w[t-15],18)^(w[t-15]>>>3);
+      var s1=rr(w[t-2],17)^rr(w[t-2],19)^(w[t-2]>>>10);
+      w[t]=(w[t-16]+s0+w[t-7]+s1)|0;
+    }
+    var a=H[0],b=H[1],c=H[2],d=H[3],e=H[4],f=H[5],g=H[6],h=H[7];
+    for(t=0;t<64;t++){
+      var S1=rr(e,6)^rr(e,11)^rr(e,25);
+      var ch=(e&f)^(~e&g);
+      var t1=(h+S1+ch+K[t]+w[t])|0;
+      var S0=rr(a,2)^rr(a,13)^rr(a,22);
+      var mj=(a&b)^(a&c)^(b&c);
+      var t2=(S0+mj)|0;
+      h=g;g=f;f=e;e=(d+t1)|0;d=c;c=b;b=a;a=(t1+t2)|0;
+    }
+    H[0]=(H[0]+a)|0;H[1]=(H[1]+b)|0;H[2]=(H[2]+c)|0;H[3]=(H[3]+d)|0;
+    H[4]=(H[4]+e)|0;H[5]=(H[5]+f)|0;H[6]=(H[6]+g)|0;H[7]=(H[7]+h)|0;
+  }
+  return H.map(function(x){
+    return ("0000000"+(x>>>0).toString(16)).slice(-8);}).join("");
 }
 function sha256Hex(bytes){
-  if(!(typeof crypto!=="undefined"&&crypto.subtle&&crypto.subtle.digest))
-    return Promise.resolve(null);
-  return crypto.subtle.digest("SHA-256",bytes).then(function(buf){
-    return Array.prototype.map.call(new Uint8Array(buf),function(b){
-      return ("0"+b.toString(16)).slice(-2);
-    }).join("");
-  }).catch(function(){return null;});
+  if(typeof crypto!=="undefined"&&crypto.subtle&&crypto.subtle.digest)
+    return crypto.subtle.digest("SHA-256",bytes).then(function(buf){
+      return Array.prototype.map.call(new Uint8Array(buf),function(b){
+        return ("0"+b.toString(16)).slice(-2);
+      }).join("");
+    }).catch(function(){return sha256HexPure(bytes);});
+  /* WebView Android em file:// pode nao ser contexto seguro:
+     sem crypto.subtle, o SHA-256 em JS puro valida igual. */
+  return Promise.resolve().then(function(){
+    return sha256HexPure(bytes);});
 }
 function downloadLatestUpdate(btn){
   var m=UPDATE_STATE.manifest;
@@ -18506,7 +18547,12 @@ if(typeof window!=="undefined")window.__update0317={
   attempts:updateManifestAttempts,resolve:resolveUpdateUrl,
   extractEmbedded:extractEmbeddedManifest,
   failureOrigin:updateFailureOrigin,
-  serverBase:UPDATE_SERVER_BASE,markSeen:markUpdateSeen,
+  serverBase:UPDATE_SERVER_BASE,fallbackBase:UPDATE_FALLBACK_BASE,
+  versionUrl:UPDATE_VERSION_URL,
+  versionFallbackUrl:UPDATE_VERSION_FALLBACK_URL,
+  manifestUrl:UPDATE_MANIFEST_URL,
+  normalizeVersion:normalizeVersionManifest,
+  fetchFile:fetchUpdateFile,markSeen:markUpdateSeen,
   applyHot:applyHotUpdate,rollbackHot:rollbackHotUpdate,
   hotReady:hotUpdateReady,hotFiles:hotFilesOf,
   progress:function(pct){
@@ -20658,19 +20704,11 @@ function mpRateOk(peer,kind,limit,windowMs){
 function mpServerInfoText(){
   var cfg=MP_CFG||MP_CFG_DEFAULT;
   var gate=mpCfgGate(cfg,MP_CFG_AT,Date.now());
-  var txt="Servidor de salas: "+cfg.signaling.host+
-    " · protocolo "+MP_VER+" · config. rev. "+cfg.revision+
-    " ("+MP_CFG_SOURCE+") · você: "+GAME_VERSION_LABEL+
-    " ("+(mpPlatform()==="apk"?"APK":"link")+")";
+  var txt=GAME_VERSION_LABEL;
   if(MP.connected){
     var q=MP.ping?(MP.ping<90?"boa":MP.ping<200?"média":"fraca"):"medindo…";
-    txt+="<br>Sala: "+playerCount()+"/"+MP_MAX+" · ping "+
-      (MP.ping?MP.ping+"ms":"—")+" ("+q+") · sessões "+
-      MP.stats.joins+" · retomadas "+MP.stats.resumes+
-      " · recusas "+MP.stats.rejects;
+    txt+=" · Sala: "+playerCount()+"/"+MP_MAX+" · conexão "+q;
   }
-  if(typeof srvStatusShort==="function")
-    txt+="<br>"+mpEsc(srvStatusShort());
   if(cfg.motd)txt+="<br>"+mpEsc(cfg.motd);
   if(!gate.ok)txt+="<br><b>"+mpEsc(gate.msg)+"</b>";
   return txt;
@@ -23692,11 +23730,10 @@ function bindMenuUI(){
     openPanel("updatePanel");markUpdateSeen();srvDiscover(false);});
   $("updCheckBtn").addEventListener("click",function(){
     var b=$("updCheckBtn");b.disabled=true;
-    b.textContent="↻ VERIFICANDO…";
+    b.textContent="VERIFICANDO…";
     srvDiscover(true).then(function(){
-      b.disabled=false;b.textContent="↻ VERIFICAR AGORA";});});
-  $("srvTestBtn").addEventListener("click",function(){
-    audioInit();SFX.click();srvDiscover(true);});
+      b.disabled=false;b.textContent="VERIFICAR";});});
+  /* sem botao de diagnostico na interface do jogador */
   $("updToastOpen").addEventListener("click",function(){
     $("updToast").classList.add("hidden");
     openPanel("updatePanel");markUpdateSeen();srvDiscover(false);});
@@ -25329,7 +25366,7 @@ window.__test0317=function(){
     ok("esconderijos variados",hideCount>=15,hideCount+" novos + "+
       lockerCount+" armários");
     ok("lanterna na mão (viewmodel)",!!flashView);
-    ok("versão Beta 2.7",document.title.indexOf("Beta2.7")>=0,document.title);
+    ok("versão Beta 2.8",document.title.indexOf("Beta2.8")>=0,document.title);
     /* --- Beta 0.6: passos dele, 2º andar, sem frases, sangue podre --- */
     ok("pegadas do monstro (SFX.monsterStep espacial)",
       typeof SFX.monsterStep==="function"&&
@@ -25766,22 +25803,17 @@ window.__test0317=function(){
         compatibility:{minAndroid:"7.0 (API 24)",
           packageName:"com.renato.oultimosinal"},
         download:{apk:"",sizeBytes:12582912}},"assets/update.json");
-      ok("Beta 2.2: central mostra cartões, categorias, data e baixar",
+      ok("Beta 2.9: tela limpa mostra instalada, recente, data e atualizar",
         !!$("menuUpdate")&&
         $("menuUpdate").textContent.indexOf("ATUALIZAÇÃO")>=0&&
         !$("menuHow")&&!!$("updatePanel")&&
         $("updVer").textContent==="Beta 9.9"&&
-        $("updInstalled").textContent==="Beta 2.7"&&
+        $("updInstalled").textContent===GAME_VERSION_LABEL&&
         $("updServer").textContent==="Beta 9.9"&&
         $("updDate").textContent.indexOf("28/12/2026")>=0&&
-        $("updNews").textContent.indexOf("Novidade de teste")>=0&&
-        $("updImprovements").textContent.indexOf("Melhoria de teste")>=0&&
-        $("updFixes").textContent.indexOf("Correção de teste")>=0&&
-        $("updHistory").textContent.indexOf("HISTÓRICO")<0&&
-        $("updHistory").textContent.indexOf("Beta 2.3")>=0&&
-        $("updHistory").textContent.indexOf("28/12/2026")>=0&&
-        !!$("updDownload")&&
-        $("updDownload").textContent.indexOf("12,0 MB")>=0&&
+        $("updSub").textContent.indexOf("Atualização disponível")>=0&&
+        !!$("updHotApply")&&!$("srvCard")&&!$("updHistory")&&
+        $("updatePanel").textContent.indexOf("DIAGNÓSTICO")<0&&
         $("menuUpdateSub").textContent.indexOf("disponível")>=0);
       ok("Beta 2.2: híbrido pronto só com arquivos+SHA-256 completos",
         hotUpdateReady({hotUpdate:{enabled:true,
@@ -25789,8 +25821,7 @@ window.__test0317=function(){
           fileHashes:{"index.html":"a","assets/bigfoot.glb":"b"}}})&&
         !hotUpdateReady({hotUpdate:{enabled:true,
           files:["index.html"],fileHashes:{}}})&&
-        !!$("updHotStatus")&&!!$("updSteps")&&
-        $("updRemoteVsApk").textContent.indexOf("Arquivos remotos")>=0&&
+        !$("updSteps")&&
         typeof applyHotUpdate==="function"&&
         typeof rollbackHotUpdate==="function");
       ok("Beta 2.2: selo NOVO e aviso espera fora da partida",
@@ -25806,28 +25837,25 @@ window.__test0317=function(){
         latestVersion:GAME_VERSION,versionCode:GAME_VERSION_CODE,
         releasedAt:"2026-12-28",categories:UPDATE_CATEGORIES_LOCAL},
         "assets/update.json");
-      ok("Beta 2.7: mais recente instalada = notas e histórico, sem download",
-        $("updVer").textContent==="Beta 2.7"&&
-        $("updatePanel").textContent.indexOf("PRINCIPAIS ATUALIZAÇÕES")>=0&&
-        $("updatePanel").textContent.indexOf("HISTÓRICO DE VERSÕES")>=0&&
-        !$("updDownload")&&!$("updRetry"));
+      ok("Beta 2.9: atualizado = mensagem discreta, sem download",
+        $("updVer").textContent===GAME_VERSION_LABEL&&
+        $("updSub").textContent.indexOf("está atualizado")>=0&&
+        !$("updHotApply")&&!$("updRetry"));
       UPDATE_STATE.lastError={kind:"server-http",status:403};
       renderUpdateState("offline",null,null);
-      ok("Beta 2.3: servidor recusou (HTTP) não culpa a internet + verificar de novo",
-        !!$("updRetry")&&!$("updDownload")&&
-        $("updSub").textContent.indexOf("HTTP 403")>=0&&
-        $("updSub").textContent.indexOf("confira a internet")<0&&
-        $("updHint").textContent.indexOf("internet está funcionando")>=0&&
-        $("updHistory").textContent.indexOf("Beta 0.1")>=0);
+      ok("Beta 2.9: falha de verificacao = mensagem limpa + tentar de novo",
+        !!$("updRetry")&&!$("updHotApply")&&
+        $("updSub").textContent.indexOf("Não foi possível verificar")>=0&&
+        $("updHint").textContent.indexOf("continua funcionando")>=0);
       UPDATE_STATE.lastError={kind:"no-internet"};
       renderUpdateState("offline",null,null);
-      ok("Beta 2.3: sem internet é dito como sem internet",
-        $("updSub").textContent.indexOf("Sem internet")>=0&&
-        $("updServer").textContent==="Sem internet");
+      ok("Beta 2.9: sem internet nao expoe diagnostico",
+        $("updSub").textContent.indexOf("Não foi possível verificar")>=0&&
+        $("updServer").textContent==="—");
       UPDATE_STATE.lastError={kind:"server-down"};
       renderUpdateState("offline",null,null);
-      ok("Beta 2.3: servidor fora do ar é dito como servidor, não internet",
-        $("updSub").textContent.indexOf("servidor de atualização não respondeu")>=0&&
+      ok("Beta 2.9: servidor fora do ar = mesma mensagem limpa",
+        $("updSub").textContent.indexOf("Não foi possível verificar")>=0&&
         !!$("updRetry"));
       UPDATE_STATE.lastError=null;
       SAVE.updateSeenVersion=savedSeen;G.mode=savedMode;
@@ -25917,7 +25945,7 @@ window.__test0317=function(){
         slotFound===3&&mpFindSlotByClientId("",1)===null);
       ok("Beta 2.4: lobby mostra servidor e botão sair da sala",
         !!$("mpServerInfo")&&!!$("mpLeaveBtn")&&
-        mpServerInfoText().indexOf("protocolo "+MP_VER)>=0&&
+        mpServerInfoText().indexOf(GAME_VERSION_LABEL)>=0&&
         typeof mpHeartbeat==="function"&&typeof mpLeave==="function");
     })();
     (function(){ /* Beta 2.5: descoberta automática do servidor oficial */
@@ -26005,12 +26033,11 @@ window.__test0317=function(){
         srvMask("falha em "+UPDATE_SERVER_BASE+"assets/update.js")
           .indexOf(UPDATE_SERVER_TOKEN)<0&&
         srvHostOf(OFFICIAL_SERVER.manifestBase).length>0);
-      ok("Beta 2.5: cartão de diagnóstico e estado no lobby",
-        !!$("srvCard")&&!!$("srvStatus")&&!!$("srvTestBtn")&&
-        !!$("srvLHttps")&&!!$("srvLWss")&&
-        mpServerInfoText().indexOf("Descoberta automática")>=0&&
+      ok("Beta 2.9: sem painel de diagnostico, descoberta/WSS preservados",
+        !$("srvCard")&&!$("srvTestBtn")&&
         typeof srvDiscover==="function"&&
-        typeof srvProbeWss==="function");
+        typeof srvProbeWss==="function"&&
+        TITLE_MUSIC.playing===false&&!$("titleMusicHint"));
       ok("Beta 2.7: Beta 2.3/2.4/2.5/2.6 jogam com a 2.7 (protocolo 14)",
         mpClientCompat(14,"Beta2.3",MP_CFG_DEFAULT).ok&&
         mpClientCompat(14,"Beta2.4",MP_CFG_DEFAULT).ok&&
@@ -26785,7 +26812,7 @@ window.__test0317=function(){
   });
   SAVE.masterKey=savedMasterKey;
   if(SAVE.masterKey)applyMasterKey(true);
-  var out="AUTOTESTE 03:17-Beta2.7 — "+pass+" passaram, "+fail+" falharam\n"+
+  var out="AUTOTESTE 03:17-Beta2.8 — "+pass+" passaram, "+fail+" falharam\n"+
     R.join("\n");
   console.log(out);
   return out;

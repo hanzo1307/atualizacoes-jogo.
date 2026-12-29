@@ -1,8 +1,8 @@
 {
   "game": "03:17",
-  "version": "Beta2.7",
-  "versionCode": 40,
-  "preparedAt": "2026-12-28T23:02:10-03:00",
+  "version": "Beta2.9",
+  "versionCode": 42,
+  "preparedAt": "2026-12-28T23:55:00-03:00",
   "entry": "index.html",
   "basePath": ".",
   "optimization": {
@@ -87,13 +87,13 @@
     },
     {
       "path": "assets/manifesto.js",
-      "sizeBytes": 20899,
-      "sha256": "9998e406b21a47eed9e1f1da58fd16839d25451a57678a104e94d99d97accd08"
+      "sizeBytes": 18739,
+      "sha256": "513a8153b4e5d8d57bcd60ac12c4b3e5c2decd3c1c06a3fdf6ad42fe6d160cd2"
     },
     {
       "path": "assets/manifesto.json",
-      "sizeBytes": 19899,
-      "sha256": "a9ed60c49f0e8ee83f838165ad42c3b68f2ae9d407847aa184ab8ace334632b2"
+      "sizeBytes": 18427,
+      "sha256": "1124e27955418e9440fb1b8ee1b8d3f466446a1b947956c8eec47cd965354fb8"
     },
     {
       "path": "assets/menu-corredor.webp",
@@ -142,21 +142,21 @@
     },
     {
       "path": "assets/update.js",
-      "sizeBytes": 20899,
-      "sha256": "9998e406b21a47eed9e1f1da58fd16839d25451a57678a104e94d99d97accd08"
+      "sizeBytes": 18739,
+      "sha256": "513a8153b4e5d8d57bcd60ac12c4b3e5c2decd3c1c06a3fdf6ad42fe6d160cd2"
     },
     {
       "path": "assets/update.json",
-      "sizeBytes": 19899,
-      "sha256": "a9ed60c49f0e8ee83f838165ad42c3b68f2ae9d407847aa184ab8ace334632b2"
+      "sizeBytes": 18427,
+      "sha256": "1124e27955418e9440fb1b8ee1b8d3f466446a1b947956c8eec47cd965354fb8"
     },
     {
       "path": "index.html",
-      "sizeBytes": 2023358,
-      "sha256": "4cc5baa7fd1edb7db4d3d8ecf46142ab196689b0d2979da9e9a65f5b6eb36550"
+      "sizeBytes": 2022139,
+      "sha256": "75b1fe4105df859166d3d00a5a951c5b0b05a6da0778891d98a43fa7a0d26521"
     }
   ],
-  "totalBytes": 12836121,
+  "totalBytes": 12827638,
   "fileCount": 26,
   "updateServer": {
     "primaryBase": "https://raw.githubusercontent.com/hanzo1307/atualizacoes-jogo./main/",
