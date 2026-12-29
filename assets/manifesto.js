@@ -1,28 +1,40 @@
-/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.12).
+/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.13).
    Manter igual ao update.json/manifesto.json. */
 (function(){
 var manifest={
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.12",
-  "versionCode": 45,
+  "latestVersion": "Beta2.13",
+  "versionCode": 46,
   "releasedAt": "2026-12-29",
   "mandatory": false,
-  "title": "Correcao da atualizacao do menu novo",
-  "summary": "Corrige a atualizacao da Beta2.10 para o menu novo: o tamanho total do pacote estava desatualizado e o mapa de arquivos do servidor nao incluia a imagem do menu, entao o download nao conferia e a versao anterior era mantida. Agora o pacote confere por completo. Menu minimalista, multiplayer e salvamentos preservados.",
+  "title": "Otimizacao, monstro de quatro, personagens e inventario novo",
+  "summary": "Jogo mais leve no celular; o monstro anda em pe patrulhando e, quando ve voce, desce de quatro e corre que nem lobo; sobreviventes param de girar e se contorcer; inventario novo com categorias, grade de itens e detalhes. Multiplayer, salvamentos e progresso intactos.",
   "image": "assets/menu-novo.jpg",
   "categories": {
     "novidades": [
-      "Menu inicial refeito a partir da imagem do Renato: corredor abandonado com a criatura parada ao fundo, titulo centrado e opcoes em lista simples a esquerda, com a barrinha vermelha na opcao selecionada."
+      "Inventario novo, sombrio e minimalista, na pegada da referencia do Renato: categorias (armas, municao, cura, ferramentas, chaves, documentos), grade de itens com quantidade e painel de detalhes com descricao, atributos reais e acoes usar/equipar/entregar. Sanidade, vida e espaco da mochila no topo.",
+      "O monstro anda em pe patrulhando e investigando; quando ve o jogador e persegue, desce de quatro e corre que nem lobo, e levanta de novo ao perder o alvo.",
+      "Sobreviventes corrigidos: sem girar sem parar e sem se contorcer — cabeca e tronco com limites humanos, corpo virado pra direcao certa.",
+      "Na escolha do personagem, cada um se apresenta com gesto da sua categoria: o seguranca saca o tranquilizante e mira, a medica confere o estojo, o mecanico gira a chave, a investigadora levanta a camera e assim por diante, voltando a olhar pra voce."
     ],
     "melhorias": [
-      "Menu minimalista: sairam icones, descricoes, relogio, perfil e placas do menu; sobrou so o essencial, bonito e direto. O ponto verde/vermelho do servidor continua ao lado de ATUALIZACAO."
+      "Otimizacao de desempenho para aparelhos como o Moto g34, sem remover nenhum sistema.",
+      "Grao de filme pre-renderizado, luzes tremendo a meia taxa no Leve/Medio e resolucao dinamica sem oscilar.",
+      "Menos trabalho por quadro: olhos do monstro sem alocacao, luzes invisiveis fora da conta e HUD da equipe atualizada a ~7 Hz.",
+      "Transicao entre andares continua: luzes pre-aquecidas em pares na escada/elevador, resolucao dinamica sem reagir ao pico da troca e estado do co-op fora do frame da transicao."
     ],
     "correcoes": [
-      "Atualizacao corrigida: tamanho total do pacote recalculado e imagem do menu incluida no mapa de download do servidor; o download agora confere e aplica sem reinstalar."
+      "Personagens girando/contorcendo: rotacoes procedurais nos eixos errados dos ossos foram removidas/corrigidas e a mistura de animacoes nao cai mais na pose de repouso.",
+      "Giro do parceiro no multiplayer limitado e normalizado.",
+      "Travada ao subir/descer escadas (sensacao de troca de mapa): a causa era o conjunto de luzes pontuais mudando inteiro no frame da troca de andar, forcando recompilacao dos shaders. Agora as luzes do andar de destino sao pre-aquecidas em pares durante a subida, o culling usa o alcance real de cada luz com teto por qualidade e nada e forcado no frame da troca — transicao continua, sem congelamento."
     ]
   },
   "notes": [
+    {
+      "b": "O que chegou de novo:",
+      "t": " otimizacao de desempenho, escadas sem travada ao trocar de andar, monstro correndo de quatro na perseguicao, sobreviventes sem girar/contorcer, apresentacao de cada personagem na escolha e inventario novo com categorias e detalhes (Beta2.13)."
+    },
     {
       "b": "Atualização:",
       "t": " baixa só os arquivos alterados, valida a integridade e mantém a versão anterior se algo falhar."
@@ -46,9 +58,9 @@ var manifest={
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.12.apk",
+    "apkFileName": "0317-Beta2.13.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.12.zip",
+    "zipFileName": "03-17-Beta2.13.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -81,6 +93,42 @@ var manifest={
     "assets/manifesto.json"
   ],
   "history": [
+    {
+      "version": "Beta2.13",
+      "releasedAt": "2026-12-29",
+      "title": "Otimizacao, monstro de quatro, personagens e inventario novo",
+      "image": "assets/menu-novo.jpg",
+      "summary": "Jogo mais leve no celular; o monstro anda em pe patrulhando e, quando ve voce, desce de quatro e corre que nem lobo; sobreviventes param de girar e se contorcer; inventario novo com categorias, grade de itens e detalhes. Multiplayer, salvamentos e progresso intactos.",
+      "categories": {
+        "novidades": [
+          "Inventario novo, sombrio e minimalista, na pegada da referencia do Renato: categorias (armas, municao, cura, ferramentas, chaves, documentos), grade de itens com quantidade e painel de detalhes com descricao, atributos reais e acoes usar/equipar/entregar. Sanidade, vida e espaco da mochila no topo.",
+          "O monstro anda em pe patrulhando e investigando; quando ve o jogador e persegue, desce de quatro e corre que nem lobo, e levanta de novo ao perder o alvo.",
+          "Sobreviventes corrigidos: sem girar sem parar e sem se contorcer — cabeca e tronco com limites humanos, corpo virado pra direcao certa.",
+          "Na escolha do personagem, cada um se apresenta com gesto da sua categoria: o seguranca saca o tranquilizante e mira, a medica confere o estojo, o mecanico gira a chave, a investigadora levanta a camera e assim por diante, voltando a olhar pra voce."
+        ],
+        "melhorias": [
+          "Otimizacao de desempenho para aparelhos como o Moto g34, sem remover nenhum sistema.",
+          "Grao de filme pre-renderizado, luzes tremendo a meia taxa no Leve/Medio e resolucao dinamica sem oscilar.",
+          "Menos trabalho por quadro: olhos do monstro sem alocacao, luzes invisiveis fora da conta e HUD da equipe atualizada a ~7 Hz.",
+          "Transicao entre andares continua: luzes pre-aquecidas em pares na escada/elevador, resolucao dinamica sem reagir ao pico da troca e estado do co-op fora do frame da transicao."
+        ],
+        "correcoes": [
+          "Personagens girando/contorcendo: rotacoes procedurais nos eixos errados dos ossos foram removidas/corrigidas e a mistura de animacoes nao cai mais na pose de repouso.",
+          "Giro do parceiro no multiplayer limitado e normalizado.",
+          "Travada ao subir/descer escadas (sensacao de troca de mapa): a causa era o conjunto de luzes pontuais mudando inteiro no frame da troca de andar, forcando recompilacao dos shaders. Agora as luzes do andar de destino sao pre-aquecidas em pares durante a subida, o culling usa o alcance real de cada luz com teto por qualidade e nada e forcado no frame da troca — transicao continua, sem congelamento."
+        ]
+      },
+      "notes": [
+        {
+          "b": "O que chegou de novo:",
+          "t": " otimizacao de desempenho, monstro correndo de quatro na perseguicao, sobreviventes sem girar/contorcer, apresentacao de cada personagem na escolha e inventario novo com categorias e detalhes (Beta2.13)."
+        },
+        {
+          "b": "Atualização:",
+          "t": " baixa só os arquivos alterados, valida a integridade e mantém a versão anterior se algo falhar."
+        }
+      ]
+    },
     {
       "version": "Beta2.12",
       "releasedAt": "2026-12-29",
@@ -340,7 +388,7 @@ var manifest={
       "assets/temporex-numbers.mp3"
     ],
     "fileHashes": {
-      "index.html": "2b57e8c68d95633f1935e900ce2f1152d2286a444f312fd6f5f400ba426e7292",
+      "index.html": "52aac40d08faa9b24a44da6e016b7f21b27017f1d70696b24c35fd2191b1d00c",
       "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -354,23 +402,23 @@ var manifest={
       "assets/jumpscare-rosto2.webp": "34731afd65679df208f7387f539aeb77347dbc4006f08b01b18f77c37720af43",
       "assets/menu-corredor.webp": "c075b17e39545af276c22b8dc89c1aff15041d429489065de79d4e9e35c6115d",
       "assets/menu-fundo.webp": "d7efbce3c44c96693126be0e3e5443886d10e1f77dd846ec60077197c09dc205",
+      "assets/menu-novo.jpg": "0cb12e6ceca776d5e72f2d6a1d1f8ff070374cfb95a98b181c2264ba487aa59e",
       "assets/monstro-voz.mp3": "5eeeac44f7f69415633e420628f31a3b87de0fc31238ab753204383553213b2e",
       "assets/pistola-recarga.mp3": "1faf414486ba8daf71b0800d9f1fea94128425c8d866a4c4112587f98b5a4c37",
       "assets/pistola-tiro.mp3": "8a558777d41d09920b93e0f10c5c60c02646258538087ea9808e27c224780e2b",
       "assets/surv-female.glb": "dadbe5750c73d9077c6c8841d4fcb71b76aa4073041944e66c271a16876821de",
       "assets/surv-male-a.glb": "699cbb06a252d370f42f1c903317826679969a55249c4fff81eb30134e42b61f",
       "assets/surv-male-b.glb": "fad00f6b6e48f0c948dd9b8608aeb14a11fd266db645056608ab7d6f2c3dec8c",
-      "assets/temporex-numbers.mp3": "f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf",
-      "assets/menu-novo.jpg": "0cb12e6ceca776d5e72f2d6a1d1f8ff070374cfb95a98b181c2264ba487aa59e"
+      "assets/temporex-numbers.mp3": "f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf"
     },
-    "totalBytes": 12814456,
+    "totalBytes": 12851703,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "2b57e8c68d95633f1935e900ce2f1152d2286a444f312fd6f5f400ba426e7292",
+    "index.html": "52aac40d08faa9b24a44da6e016b7f21b27017f1d70696b24c35fd2191b1d00c",
     "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -384,14 +432,14 @@ var manifest={
     "assets/jumpscare-rosto2.webp": "34731afd65679df208f7387f539aeb77347dbc4006f08b01b18f77c37720af43",
     "assets/menu-corredor.webp": "c075b17e39545af276c22b8dc89c1aff15041d429489065de79d4e9e35c6115d",
     "assets/menu-fundo.webp": "d7efbce3c44c96693126be0e3e5443886d10e1f77dd846ec60077197c09dc205",
+    "assets/menu-novo.jpg": "0cb12e6ceca776d5e72f2d6a1d1f8ff070374cfb95a98b181c2264ba487aa59e",
     "assets/monstro-voz.mp3": "5eeeac44f7f69415633e420628f31a3b87de0fc31238ab753204383553213b2e",
     "assets/pistola-recarga.mp3": "1faf414486ba8daf71b0800d9f1fea94128425c8d866a4c4112587f98b5a4c37",
     "assets/pistola-tiro.mp3": "8a558777d41d09920b93e0f10c5c60c02646258538087ea9808e27c224780e2b",
     "assets/surv-female.glb": "dadbe5750c73d9077c6c8841d4fcb71b76aa4073041944e66c271a16876821de",
     "assets/surv-male-a.glb": "699cbb06a252d370f42f1c903317826679969a55249c4fff81eb30134e42b61f",
     "assets/surv-male-b.glb": "fad00f6b6e48f0c948dd9b8608aeb14a11fd266db645056608ab7d6f2c3dec8c",
-    "assets/temporex-numbers.mp3": "f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf",
-    "assets/menu-novo.jpg": "0cb12e6ceca776d5e72f2d6a1d1f8ff070374cfb95a98b181c2264ba487aa59e"
+    "assets/temporex-numbers.mp3": "f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf"
   },
   "multiplayer": {
     "revision": 3,
