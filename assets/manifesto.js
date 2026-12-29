@@ -1,19 +1,21 @@
-/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.21).
+/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.22).
    Manter igual ao update.json/manifesto.json. */
 (function(){
 var manifest=
 {
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.21",
-  "versionCode": 54,
+  "latestVersion": "Beta2.22",
+  "versionCode": 55,
   "releasedAt": "2026-12-29",
   "mandatory": false,
-  "title": "Porão seco: águas removidas, corpos ficam",
-  "summary": "A pedido do Renato, as águas do porão foram removidas: sem água rasa, sem poças, sem piso molhado, sem passo molhado e sem pingos no subsolo. O porão continua sujo, com mofo, ferrugem, canos, ralos e barris — e os corpos ficam: 9 no total, a maior parte no porão, sem exagero. A antiga área alagada virou área de serviço seca. Tudo o resto continua: abertura corrigida, texturas, armas remodeladas, animações, portas falsas removidas, móveis fora das portas, quinas fechadas e desempenho.",
+  "title": "Cabeça sem girar, lanterna 10 minutos, convidado sem trava e voz pra todos",
+  "summary": "Cabeça dos bonecos sem girar: corrigido de verdade na prévia, no lobby e no multiplayer — a cabeça acompanha o olhar com limite humano e nunca acumula volta. Lanterna de 10 minutos exatos: bateria cheia rende 600 s de luz contínua, e cada pilha recarrega 50% da carga. Pilha rápida: quando a lanterna fraqueja, aparece o botão USAR PILHA na tela — um toque troca e recarrega 50% da carga, sem abrir a mochila nem descer nas informações; na mochila, usar pilha e equipar ficam no topo do detalhe. Multiplayer sem trava pra quem não é o dono da sala: posição atrasada não acumula mais no canal do convidado, estado igual não reaplica e parceiro longe anima mais leve. Chat de voz pra todos: a chamada de voz agora se forma mesmo com o microfone de alguém desligado — quem liga o mic depois entra falando sem precisar reconectar, e chamada que falha tenta de novo sozinha. Chat escrito melhor: mensagem aparece no topo livre sem HUD cobrindo, histórico rolável pra subir e ver as últimas (com botão de novas mensagens), nome com a cor do jogador e teclado sem esconder o campo. Campanha solo sem chat de voz: os botões de chat e microfone só aparecem no multiplayer. Os SINAIS continuam no solo, porque gritar atrai o monstro. Tudo o resto continua: porão seco com corpos, texturas, armas remodeladas, portas falsas fora, móveis fora das portas e quinas fechadas. Além disso, 10 vistorias focadas no travamento do multiplayer corrigiram fila de posição/monstro, retorno de vaga, voz pesada e picos ao entrar/trocar de andar; e o histórico de salas recentes agora apaga depois de 10 minutos. Comunicação com Walkie-Talkie: segure o rádio pra falar com a sala toda de qualquer distância; fone abre volume e silêncio de cada jogador. O Amém agora só toca no começo da partida, uma vez. Walkie-Talkies no prédio: o rádio coletivo agora precisa ser encontrado (70% segurança, 30% máquinas do porão; grupo de 4 acha 2) — ou comprado permanente na loja por 5.000 moedas, pra sempre. Salvamentos, moedas e códigos intactos.",
   "image": "assets/menu-novo.jpg",
   "categories": {
     "novidades": [
+      "Walkie-Talkies no prédio: 1 por partida no solo/duo/trio (70% Sala de Segurança e 30% área de máquinas do porão — Sala ou Depósito de Máquinas); grupo de 4 encontra 2, um em cada área. Achar um libera o rádio coletivo pra equipe toda; antes disso só voz por proximidade. Na loja (ITENS), Walkie-Talkie permanente por 5.000 moedas: compra única, fica seu pra sempre neste aparelho e já entra com o rádio liberado.",
+      "Histórico de salas recentes apaga depois de 10 minutos exatos do registro — limpeza ao abrir a tela e durante o uso, sem apagar a sala atual ativa nem o nome fixo.",
       "Porão seco: águas removidas — sem água rasa, poças, piso molhado, passo molhado ou pingos no subsolo. A área alagada virou área de serviço. Sujeira, mofo, ferrugem, canos, registros, ralos e barris continuam, e os corpos ficam.",
       "Porta falsa fora: fim de corredor que não abria virou parede de verdade, sem folha nem maçaneta de enfeite. Porta real, trancada e barricada continuam como eram.",
       "Móveis fora das portas: bancadas, mesas e prateleiras que tampavam a passagem no 3º andar (e uma no 2º) foram afastadas — porta abre e o caminho fica livre.",
@@ -50,6 +52,13 @@ var manifest=
       "Pacotes do multiplayer menores e parceiro longe sem custar desenho nem animação."
     ],
     "correcoes": [
+      "10 vistorias do travamento multiplayer: posição/monstro descartam atraso cedo em vez de acumular rajada, quem retoma a vaga não congela pros colegas, sinalizador aceso não força snapshot inteiro, voz com teto de bitrate e silêncio leve, nome do parceiro sem reconstruir textura a cada roster, entrar no meio e trocar de andar sem pico de varredura.",
+      "Cabeça dos bonecos sem girar: corrigido de verdade na prévia, no lobby e no multiplayer — a cabeça acompanha o olhar com limite humano e nunca acumula volta.",
+      "Lanterna de 10 minutos exatos: bateria cheia rende 600 s de luz contínua, e cada pilha recarrega 50% da carga. Pilhas reserva continuam valendo o mesmo.",
+      "Multiplayer sem trava pra quem não é o dono da sala: posição atrasada não acumula mais no canal do convidado, estado igual não reaplica e parceiro longe anima mais leve.",
+      "Chat de voz pra todos: a chamada de voz agora se forma mesmo com o microfone de alguém desligado — quem liga o mic depois entra falando sem precisar reconectar, e chamada que falha tenta de novo sozinha.",
+      "Chat escrito melhor: mensagem aparece no topo livre sem HUD cobrindo, histórico rolável pra subir e ver as últimas (com botão de novas mensagens), nome com a cor do jogador e teclado sem esconder o campo.",
+      "Campanha solo sem chat de voz: os botões de chat e microfone só aparecem no multiplayer. Os SINAIS continuam no solo, porque gritar atrai o monstro.",
       "Abertura corrigida: o erro que impedia o 3D de iniciar na Beta2.19 foi resolvido na raiz — menu, campanha, multiplayer e loja voltam a abrir normalmente, com tudo da atualização anterior preservado.",
       "Quinas fechadas: os pontos abertos nos cantos dos cômodos e fins de corredor foram vedados em todos os andares — sem fresta pra dentro da parede, sem ver o vazio encostando a câmera na quina. Vergas novas fecham também o vão sobre os vidros da observação e da sala de espera do 3º andar. A estante secreta ganhou fundo fechado e verga sobre a passagem, e a fresta no batente da porta da Oficina do subsolo foi fechada.",
       "Animação de todos os personagens corrigida: cabeça acompanha o olhar sem girar, interagir não contorce o corpo, parceiro lento anda no ritmo certo e agachar não afunda no piso.",
@@ -72,6 +81,42 @@ var manifest=
     ]
   },
   "notes": [
+    {
+      "b": "Walkie-Talkies no prédio:",
+      "t": " agora o rádio coletivo precisa ser encontrado — solo, duo e trio têm 1 por partida (70% na Sala de Segurança, 30% na área de máquinas do porão); grupo de 4 tem 2, um em cada área. Achar um libera o rádio pra equipe toda. Na loja, o Walkie-Talkie permanente custa 5.000 moedas, compra única pra sempre: quem tem já entra com o rádio liberado, sem precisar achar no mapa."
+    },
+    {
+      "b": "Amém só no começo:",
+      "t": " o canto do rádio agora toca só no início da partida, uma vez — não volta no gerador, nos sustos, na morte nem na fuga."
+    },
+    {
+      "b": "Walkie-Talkie:",
+      "t": " segure o botão do rádio pra falar com a sala toda de qualquer distância, solte pra parar — com bip de rádio e nome de quem transmite. O fone abre a comunicação: volume e silêncio de cada jogador, ouvir equipe ligado/desligado e ativar/desativar o rádio. Voz por proximidade continua igual."
+    },
+    {
+      "b": "Multiplayer sem trava:",
+      "t": " 10 vistorias no travamento — posição e monstro sem acumular atraso no convidado, quem retoma a vaga não congela, sinalizador não força ressincronização inteira, voz mais leve no uplink e nome do parceiro sem reconstruir textura a cada entrada."
+    },
+    {
+      "b": "Salas recentes:",
+      "t": " o histórico de salas apaga sozinho depois de 10 minutos — só ficam salas reais recentes deste aparelho, sem sala inventada."
+    },
+    {
+      "b": "Cabeça e lanterna:",
+      "t": " bonecos sem cabeça girando na prévia e no multiplayer; lanterna de 10 minutos exatos e cada pilha recarregando 50% da carga."
+    },
+    {
+      "b": "Pilha rápida:",
+      "t": " botão USAR PILHA na tela quando a lanterna fraqueja e ações no topo da mochila — sem descer nas informações pra usar ou equipar."
+    },
+    {
+      "b": "Multiplayer:",
+      "t": " convidado sem trava de posição atrasada e chat de voz formando pra todos, mesmo com mic desligado no começo."
+    },
+    {
+      "b": "Solo:",
+      "t": " chat e microfone somem na campanha; SINAIS continuam."
+    },
     {
       "b": "Porão seco:",
       "t": " águas removidas a pedido — sem água nos pés, sem poças, sem passo molhado e sem pingos. Sujeira, mofo, ferrugem, canos, ralos e barris continuam."
@@ -135,9 +180,9 @@ var manifest=
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.21.apk",
+    "apkFileName": "0317-Beta2.22.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.21.zip",
+    "zipFileName": "03-17-Beta2.22.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -186,6 +231,13 @@ var manifest=
     "assets/icons/tranqGun.webp"
   ],
   "history": [
+    {
+      "version": "Beta2.22",
+      "releasedAt": "2026-12-29",
+      "title": "Cabeça sem girar, lanterna 10 minutos, convidado sem trava e voz pra todos",
+      "image": "assets/menu-novo.jpg",
+      "summary": "Cabeça dos bonecos sem girar: corrigido de verdade na prévia, no lobby e no multiplayer — a cabeça acompanha o olhar com limite humano e nunca acumula volta. Lanterna de 10 minutos exatos: bateria cheia rende 600 s de luz contínua, e cada pilha recarrega 50% da carga. Pilha rápida: quando a lanterna fraqueja, aparece o botão USAR PILHA na tela — um toque troca e recarrega 50% da carga, sem abrir a mochila nem descer nas informações; na mochila, usar pilha e equipar ficam no topo do detalhe. Multiplayer sem trava pra quem não é o dono da sala: posição atrasada não acumula mais no canal do convidado, estado igual não reaplica e parceiro longe anima mais leve. Chat de voz pra todos: a chamada de voz agora se forma mesmo com o microfone de alguém desligado — quem liga o mic depois entra falando sem precisar reconectar, e chamada que falha tenta de novo sozinha. Chat escrito melhor: mensagem aparece no topo livre sem HUD cobrindo, histórico rolável pra subir e ver as últimas (com botão de novas mensagens), nome com a cor do jogador e teclado sem esconder o campo. Campanha solo sem chat de voz: os botões de chat e microfone só aparecem no multiplayer. Os SINAIS continuam no solo, porque gritar atrai o monstro. Tudo o resto continua: porão seco com corpos, texturas, armas remodeladas, portas falsas fora, móveis fora das portas e quinas fechadas. Salvamentos, moedas e códigos intactos."
+    },
     {
       "version": "Beta2.21",
       "releasedAt": "2026-12-29",
@@ -718,7 +770,7 @@ var manifest=
       "assets/icons/tranqGun.webp"
     ],
     "fileHashes": {
-      "index.html": "a94acb75a5efcbfa8384871e76d8b8466c1afca42055d0bcab614d0c67d8dfbd",
+      "index.html": "9de1ef5d75f1828e6c0a1c9c1f82d20ff5225bffed51ebbd4a110f2b18e1f939",
       "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -757,14 +809,14 @@ var manifest=
       "assets/icons/sinalizador.webp": "286fe8296cfd011ec4d2c57af93249e16efb55891cf4b2c771364cc22d1d961b",
       "assets/icons/tranqGun.webp": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780"
     },
-    "totalBytes": 13132662,
+    "totalBytes": 13186278,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "a94acb75a5efcbfa8384871e76d8b8466c1afca42055d0bcab614d0c67d8dfbd",
+    "index.html": "9de1ef5d75f1828e6c0a1c9c1f82d20ff5225bffed51ebbd4a110f2b18e1f939",
     "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -858,6 +910,16 @@ var manifest=
     "wss": true
   },
   "highlights": [
+    "Amém só no começo: o áudio que você mandou toca uma única vez no início da partida, no rádio — removidos os disparos no gerador/objetivo, nos sustos e sussurros, na morte e no final da fuga.",
+    "Comunicação nova: três botões discretos no mesmo canto — fone (abre a comunicação e mostra se você ouve a equipe), microfone e Walkie-Talkie Push-to-Talk pra falar com a sala toda de qualquer distância, com bip suave de rádio e indicação de quem transmite. No painel, volume e silêncio individuais por jogador. Solo continua sem comunicação multiplayer.",
+    "10 vistorias do travamento multiplayer: posição/monstro descartam atraso cedo em vez de acumular rajada, quem retoma a vaga não congela pros colegas, sinalizador aceso não força snapshot inteiro, voz com teto de bitrate e silêncio leve, nome do parceiro sem reconstruir textura a cada roster, entrar no meio e trocar de andar sem pico de varredura.",
+    "Histórico de salas recentes apaga depois de 10 minutos exatos do registro — limpeza ao abrir a tela e durante o uso, sem apagar a sala atual ativa nem o nome fixo.",
+    "Cabeça dos bonecos sem girar: corrigido de verdade na prévia, no lobby e no multiplayer — a cabeça acompanha o olhar com limite humano e nunca acumula volta.",
+    "Lanterna de 10 minutos exatos: bateria cheia rende 600 s de luz contínua, e cada pilha recarrega 50% da carga. Pilhas reserva continuam valendo o mesmo.",
+    "Multiplayer sem trava pra quem não é o dono da sala: posição atrasada não acumula mais no canal do convidado, estado igual não reaplica e parceiro longe anima mais leve.",
+    "Chat de voz pra todos: a chamada de voz agora se forma mesmo com o microfone de alguém desligado — quem liga o mic depois entra falando sem precisar reconectar, e chamada que falha tenta de novo sozinha.",
+    "Chat escrito melhor: mensagem aparece no topo livre sem HUD cobrindo, histórico rolável pra subir e ver as últimas (com botão de novas mensagens), nome com a cor do jogador e teclado sem esconder o campo.",
+    "Campanha solo sem chat de voz: os botões de chat e microfone só aparecem no multiplayer. Os SINAIS continuam no solo, porque gritar atrai o monstro.",
     "Porão seco: as águas foram removidas a pedido do Renato — sem água rasa, poças, piso molhado, passo molhado ou pingos no subsolo; a antiga área alagada virou área de serviço seca. O porão mantém sujeira, mofo, ferrugem, canos, registros, ralos e barris, e os 9 corpos continuam (maioria no porão, sem exagero).",
     "Abertura corrigida: o erro que impedia o 3D de iniciar na Beta2.19 foi resolvido na raiz — menu, campanha, multiplayer e loja voltam a abrir normalmente, com tudo da atualização anterior preservado.",
     "Quinas fechadas: os pontos abertos nos cantos dos cômodos e fins de corredor foram vedados em todos os andares — sem fresta pra dentro da parede, sem ver o vazio encostando a câmera na quina. Vergas novas fecham também o vão sobre os vidros da observação e da sala de espera do 3º andar. A estante secreta ganhou fundo fechado e verga sobre a passagem, e a fresta no batente da porta da Oficina do subsolo foi fechada.",
