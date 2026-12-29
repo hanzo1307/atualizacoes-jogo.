@@ -1,23 +1,19 @@
 {
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.9",
-  "versionCode": 42,
+  "latestVersion": "Beta2.10",
+  "versionCode": 43,
   "releasedAt": "2026-12-28",
   "mandatory": false,
-  "title": "Tela de atualização limpa e menu inicial sem música",
-  "summary": "Interface de atualização elegante e direta: versão instalada, versão mais recente, data e status. Menu inicial volta a ser silencioso, como antes. Multiplayer e salvamentos preservados.",
+  "title": "Indicador do servidor",
+  "summary": "Ponto verde quando o servidor esta ativo e vermelho quando esta offline, no menu e na tela de atualizacao. Sem texto tecnico; multiplayer, atualizacoes e menu silencioso preservados.",
   "image": "assets/menu-corredor.webp",
   "categories": {
     "novidades": [
-      "Tela de atualização limpa: só versão instalada, versão mais recente, data e status, com botão claro para atualizar."
+      "Indicador simples do servidor: verde ativo, vermelho offline."
     ],
-    "melhorias": [
-      "Menu inicial sem música, como antes."
-    ],
-    "correcoes": [
-      "Painel de diagnóstico técnico removido da interface do jogador; sistema de atualização, HTTPS e salas WSS preservados."
-    ]
+    "melhorias": [],
+    "correcoes": []
   },
   "notes": [
     {
@@ -43,9 +39,9 @@
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.9.apk",
+    "apkFileName": "0317-Beta2.10.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.9.zip",
+    "zipFileName": "03-17-Beta2.10.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -77,6 +73,13 @@
     "assets/manifesto.json"
   ],
   "history": [
+    {
+      "version": "Beta2.10",
+      "releasedAt": "2026-12-28",
+      "title": "Indicador do servidor",
+      "image": "assets/menu-corredor.webp",
+      "summary": "Ponto verde quando o servidor esta ativo e vermelho quando esta offline, no menu e na tela de atualizacao. Sem texto tecnico; multiplayer, atualizacoes e menu silencioso preservados."
+    },
     {
       "version": "Beta2.9",
       "releasedAt": "2026-12-28",
@@ -314,7 +317,7 @@
       "assets/temporex-numbers.mp3"
     ],
     "fileHashes": {
-      "index.html": "75b1fe4105df859166d3d00a5a951c5b0b05a6da0778891d98a43fa7a0d26521",
+      "index.html": "ac21b6024635f122c7022b2e200cd09cb76ee1110dd62c16e1e7c9197d874d49",
       "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -336,14 +339,14 @@
       "assets/surv-male-b.glb": "fad00f6b6e48f0c948dd9b8608aeb14a11fd266db645056608ab7d6f2c3dec8c",
       "assets/temporex-numbers.mp3": "f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf"
     },
-    "totalBytes": 12753306,
+    "totalBytes": 12754709,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "75b1fe4105df859166d3d00a5a951c5b0b05a6da0778891d98a43fa7a0d26521",
+    "index.html": "ac21b6024635f122c7022b2e200cd09cb76ee1110dd62c16e1e7c9197d874d49",
     "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",

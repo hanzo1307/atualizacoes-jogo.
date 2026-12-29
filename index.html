@@ -8,7 +8,7 @@
 <link rel="preload" as="image" href="assets/menu-corredor.webp">
 <link rel="icon" href="assets/capa-apk.jpg">
 <link rel="apple-touch-icon" href="assets/capa-apk.jpg">
-<title>03:17-Beta2.9</title>
+<title>03:17-Beta2.10</title>
 <script type="application/json" id="updateManifestEmbedded">{"game":"03:17","channel":"beta","latestVersion":"Beta2.7","versionCode":40,"releasedAt":"2026-12-28","mandatory":false,"title":"Gateway das atualizações: manifesto redundante contra o 502","summary":"Manifesto publicado em objetos redundantes e embutido na página pública; se o gateway falhar num objeto, o próximo responde — logs com a origem de cada tentativa e WSS intacto.","image":"assets/menu-corredor.webp","categories":{"novidades":["Manifesto com objetos redundantes no servidor: além de assets/update.js e assets/update.json, o mesmo manifesto é publicado como assets/manifesto.js e embutido na própria página pública do jogo. Se o gateway falhar ao entregar um objeto (HTTP 502), o jogo tenta o próximo, um por vez, até um responder de verdade.","Diagnóstico com origem de cada tentativa: rota, objeto consultado (script, JSON ou página), caminho sem a chave do link, código HTTP e tempo em ms — e a última verificação fica guardada no aparelho para identificar a origem de falhas futuras."],"melhorias":["A rota fresca (que fura o cache) entra logo após a primeira falha do gateway: se o 502 estiver guardado no cache do gateway/CDN para o endereço limpo, o endereço fresco busca direto na origem em vez de repetir o erro guardado.","A página pública só é baixada uma única vez, depois que todas as rotas do manifesto falharem e com espera progressiva; o manifesto embutido nela passa pela mesma validação de identidade e versão das outras rotas."],"correcoes":["Investigação do 502: o arquivo do manifesto existe no servidor, a URL de origem e a chave do link conferem com o link público atual, e internet e WSS estavam funcionando — a falha é o gateway não entregar o objeto do manifesto da origem dos arquivos. A Beta 2.7 contorna esse objeto específico com cópias redundantes e a cópia embutida na página, sem mascarar erro nenhum: sucesso só com manifesto válido recebido.","Snapshot desatualizado detectado: se o servidor responder um manifesto mais velho que a versão instalada, o diagnóstico registra que a cópia publicada está atrasada (link precisa ser republicado), em vez de fingir que está tudo atual.","Multiplayer WSS intacto: salas, protocolo 14 e sinalização não mudaram — Beta 2.3 a 2.7 jogam juntas, e o solo continua offline."]},"notes":[{"b":"Gateway:","t":" o 502 nasce na entrega do objeto do manifesto pela hospedagem (gateway não conseguiu resposta válida da origem/snapshot dos arquivos), não no aparelho. A Beta 2.7 publica o manifesto em objetos redundantes e embutido na página pública — o objeto que o gateway comprovadamente entrega, pois é ele que abre o jogo no link — e registra a origem de cada tentativa. Republicar o link público atualiza o snapshot da origem; se ele estiver atrasado, o diagnóstico diz isso com todas as letras."},{"b":"Compatibilidade:","t":" protocolo 14 inalterado — Beta 2.3, 2.4, 2.5, 2.6 e 2.7 (APK ou link, Wi-Fi ou dados móveis) jogam juntas. Sem internet, o solo e o pacote já aplicado continuam abrindo normalmente."}],"compatibility":{"platform":"Android","minAndroid":"7.0 (API 24)","packageName":"com.renato.oultimosinal","preservesData":true,"installOverPrevious":true,"multiplayerProtocol":14,"multiplayerSameVersionRequired":false,"apkRequiredFor":["invólucro nativo Android","permissões","ícone","nome do pacote"],"multiplayerMinClientVersion":"Beta2.3"},"download":{"apk":"","apkFileName":"0317-Beta2.7.apk","zip":"","zipFileName":"03-17-Beta2.7.zip","sizeBytes":null,"sha256":""},"files":["index.html","assets/update.json","assets/update.js","assets/amem-final.mp3","assets/amem-radio.mp3","assets/amem-sussurro.mp3","assets/bigfoot.glb","assets/capa-apk.jpg","assets/capa2-criatura.webp","assets/escopeta-recarga.mp3","assets/escopeta-tiro.mp3","assets/jumpscare-grito.mp3","assets/jumpscare-rosto.webp","assets/jumpscare-rosto2.webp","assets/menu-corredor.webp","assets/menu-fundo.webp","assets/monstro-voz.mp3","assets/pistola-recarga.mp3","assets/pistola-tiro.mp3","assets/surv-female.glb","assets/surv-male-a.glb","assets/surv-male-b.glb","assets/temporex-numbers.mp3","assets/manifesto.js","assets/manifesto.json"],"hotUpdate":{"enabled":false,"files":[],"fileHashes":{}},"fileHashes":{"assets/amem-final.mp3":"0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb","assets/amem-radio.mp3":"cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f","assets/amem-sussurro.mp3":"d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5","assets/bigfoot.glb":"ebd1aa9b2de42b441609d47d16365a2642a28fa08229764edbe4fe99c5f669d6","assets/capa-apk.jpg":"8308a647274cd08578440fed6b6f2e5542b6f710ea07b334d9861586e18e0647","assets/capa2-criatura.webp":"3ba2459b5e7bee39b03993b40f0ba680abee35e2aef1028f3ec69cf25124be88","assets/escopeta-recarga.mp3":"81b440868d2235ddbb521a3fa8052e53bba4e286b2259df0987cb6cf7f2ea6b7","assets/escopeta-tiro.mp3":"28ac5cfaeffb6946a6ad839cb7ad33ea2b2f3f7131b9d9782c4f0dbe61802234","assets/jumpscare-grito.mp3":"5ecdb786e1a3a79d37f276fd6979ebdc43bc0ed013042a2f90b9cd93ec078e4a","assets/jumpscare-rosto.webp":"bb31fd0e29642ee2a629c07f7495a45a366b977a247e6d582db307c62d03baf8","assets/jumpscare-rosto2.webp":"34731afd65679df208f7387f539aeb77347dbc4006f08b01b18f77c37720af43","assets/menu-corredor.webp":"c075b17e39545af276c22b8dc89c1aff15041d429489065de79d4e9e35c6115d","assets/menu-fundo.webp":"d7efbce3c44c96693126be0e3e5443886d10e1f77dd846ec60077197c09dc205","assets/monstro-voz.mp3":"5eeeac44f7f69415633e420628f31a3b87de0fc31238ab753204383553213b2e","assets/pistola-recarga.mp3":"1faf414486ba8daf71b0800d9f1fea94128425c8d866a4c4112587f98b5a4c37","assets/pistola-tiro.mp3":"8a558777d41d09920b93e0f10c5c60c02646258538087ea9808e27c224780e2b","assets/surv-female.glb":"dadbe5750c73d9077c6c8841d4fcb71b76aa4073041944e66c271a16876821de","assets/surv-male-a.glb":"699cbb06a252d370f42f1c903317826679969a55249c4fff81eb30134e42b61f","assets/surv-male-b.glb":"fad00f6b6e48f0c948dd9b8608aeb14a11fd266db645056608ab7d6f2c3dec8c","assets/temporex-numbers.mp3":"f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf"},"multiplayer":{"revision":3,"protocol":14,"minProtocol":14,"maxProtocol":14,"minClientVersion":"Beta2.3","maxPlayers":4,"roomPrefix":"oultimosinal-","maintenance":"","motd":"","signaling":{"host":"0.peerjs.com","port":443,"path":"/","secure":true},"iceServers":[{"urls":"stun:stun.l.google.com:19302"},{"urls":"stun:stun1.l.google.com:19302"},{"urls":"turn:openrelay.metered.ca:80","username":"openrelayproject","credential":"openrelayproject"},{"urls":"turn:openrelay.metered.ca:443","username":"openrelayproject","credential":"openrelayproject"},{"urls":"turn:openrelay.metered.ca:443?transport=tcp","username":"openrelayproject","credential":"openrelayproject"}],"discovery":{"auto":true,"https":true,"wss":true,"reconnectInitialMs":15000,"reconnectMaxMs":300000}},"serverIdentity":{"game":"03:17","name":"Servidor oficial 03:17","discovery":"auto","https":true,"wss":true},"embeddedInPage":true}</script>
 <script>
 /* Beta 2.2 — carregador da atualização híbrida (sem reinstalar).
@@ -20,7 +20,7 @@
    jogo confirmar que abriu; se não confirmar, a abertura seguinte
    descarta o pacote e volta à versão do APK sozinha. */
 (function(){
-  var BUNDLED_VERSION="Beta2.9";
+  var BUNDLED_VERSION="Beta2.10";
   if(!window.__0317BundledVersion)
     window.__0317BundledVersion=BUNDLED_VERSION;
   window.__0317HotAssetMap=window.__0317HotAssetMap||{};
@@ -1379,6 +1379,16 @@
   .updClean{max-width:560px}
   .updGridClean{grid-template-columns:1fr 1fr}
   .updCheckClean{opacity:.85}
+  .srvDot{display:inline-block;width:10px;height:10px;border-radius:50%;
+    margin-left:8px;vertical-align:middle;background:#c9a227;
+    box-shadow:0 0 8px rgba(201,162,39,.8)}
+  .srvDot.on{background:#3ddc68;box-shadow:0 0 10px rgba(61,220,104,.9)}
+  .srvDot.off{background:#e5484d;box-shadow:0 0 10px rgba(229,72,77,.8)}
+  .srvPill{display:inline-flex;align-items:center;gap:8px;margin-top:10px;
+    padding:6px 14px;border:1px solid rgba(255,255,255,.16);
+    border-radius:999px;background:rgba(0,0,0,.45);
+    font-size:12.5px;letter-spacing:.08em;color:#e8ece9}
+  .srvPill .srvDot{margin-left:0}
   .updStatusClean{text-align:center;color:#a9b3aa;font-size:13.5px;
     letter-spacing:.04em;margin:12px 4px 2px;line-height:1.55}
   .srvLayers{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
@@ -1485,7 +1495,7 @@
         <span class="miArrow">▸</span></button>
       <button class="menuItem" id="menuUpdate">
         <svg viewBox="0 0 24 24"><path d="M12 3v11M7 10l5 5 5-5"/><path d="M4 17v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
-        <span><span class="miT">ATUALIZAÇÃO</span><span class="miS" id="menuUpdateSub">Beta 2.7 · verificar atualização.</span></span>
+        <span><span class="miT">ATUALIZAÇÃO<span class="srvDot" id="menuSrvDot" aria-hidden="true"></span></span><span class="miS" id="menuUpdateSub">Beta 2.10</span></span>
         <span class="updBadge hidden" id="menuUpdateBadge">NOVO</span>
         <span class="miArrow">▸</span></button>
       <button class="menuItem" id="menuOptions">
@@ -1563,13 +1573,14 @@
       <img id="updHeroImg" src="assets/capa2-criatura.webp" alt="">
       <div class="updHeroShade"></div>
       <div class="updHeroTxt">
-        <div class="updVer" id="updVer">Beta 2.9</div>
+        <div class="updVer" id="updVer">Beta 2.10</div>
         <div class="updSub" id="updSub">Verificando…</div>
         <div class="updDate" id="updDate"></div>
+        <div class="srvPill" id="srvPill"><span class="srvDot" id="srvDot"></span><span id="srvPillTxt">Verificando servidor…</span></div>
       </div>
     </div>
     <div class="updGrid updGridClean" aria-label="Versões">
-      <div class="updCard"><small>Versão instalada</small><b id="updInstalled">Beta 2.9</b></div>
+      <div class="updCard"><small>Versão instalada</small><b id="updInstalled">Beta 2.10</b></div>
       <div class="updCard"><small>Versão mais recente</small><b id="updServer">Verificando…</b><span id="updServerDate"></span></div>
     </div>
     <div id="updAction"></div>
@@ -16507,8 +16518,8 @@ var panelReturn=null;
    Versões anteriores à Beta2.2 consultavam o endereço errado: elas
    não enxergam versão nova nesta aba — a Beta2.2 precisa ser
    instalada uma vez por fora; daí em diante, a aba baixa as próximas. */
-var GAME_VERSION="Beta2.9";
-var GAME_VERSION_LABEL="Beta 2.9";
+var GAME_VERSION="Beta2.10";
+var GAME_VERSION_LABEL="Beta 2.10";
 /* Endereço público completo do servidor de atualização. O invólucro
    do APK pode injetar window.__UPDATE_MANIFEST_URL__ para apontar
    outro servidor sem recompilar o jogo. */
@@ -16553,7 +16564,7 @@ var UPDATE_ASSETS=["assets/amem-final.mp3","assets/amem-radio.mp3",
   "assets/pistola-tiro.mp3","assets/surv-female.glb","assets/surv-male-a.glb",
   "assets/surv-male-b.glb","assets/temporex-numbers.mp3",
   "assets/update.js","assets/manifesto.js"];
-var GAME_VERSION_CODE=42;
+var GAME_VERSION_CODE=43;
 /* Conteúdo local da versão instalada: aparece sem internet e quando o
    servidor confirma que esta já é a mais recente. O manifesto do
    servidor traz os mesmos campos para a versão nova (categorias,
@@ -17958,6 +17969,18 @@ function srvLayerText(layer){
   return "… "+(layer.detail||"não testado");
 }
 function srvRender(){
+  /* Indicador simples pro jogador; diagnostico interno continua
+     em SRV_STATE/log, sem texto tecnico na tela. */
+  var srvOn=SRV_STATE.status==="online"||SRV_STATE.status==="degraded";
+  var srvOff=SRV_STATE.status==="offline"||
+    SRV_STATE.status==="unavailable";
+  ["menuSrvDot","srvDot"].forEach(function(id){
+    var d=$(id);if(!d)return;
+    d.className="srvDot"+(srvOn?" on":srvOff?" off":"");
+  });
+  var pillTxt=$("srvPillTxt");
+  if(pillTxt)pillTxt.textContent=srvOn?"Servidor ativo":
+    srvOff?"Servidor offline":"Verificando servidor…";
   var st=$("srvStatus");if(!st)return;
   st.textContent=SRV_STATE.label;
   var hint=$("srvHint");if(hint)hint.textContent=SRV_STATE.hint;
@@ -26033,7 +26056,8 @@ window.__test0317=function(){
         srvMask("falha em "+UPDATE_SERVER_BASE+"assets/update.js")
           .indexOf(UPDATE_SERVER_TOKEN)<0&&
         srvHostOf(OFFICIAL_SERVER.manifestBase).length>0);
-      ok("Beta 2.9: sem painel de diagnostico, descoberta/WSS preservados",
+      ok("Beta 2.10: indicador verde/vermelho sem diagnostico na tela",
+        !!$("menuSrvDot")&&!!$("srvDot")&&!!$("srvPillTxt")&&
         !$("srvCard")&&!$("srvTestBtn")&&
         typeof srvDiscover==="function"&&
         typeof srvProbeWss==="function"&&
