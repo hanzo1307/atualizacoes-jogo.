@@ -1,15 +1,20 @@
 {
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.22",
-  "versionCode": 55,
+  "latestVersion": "Beta2.23",
+  "versionCode": 56,
   "releasedAt": "2026-12-29",
   "mandatory": false,
-  "title": "Cabeça sem girar, lanterna 10 minutos, convidado sem trava e voz pra todos",
-  "summary": "Cabeça dos bonecos sem girar: corrigido de verdade na prévia, no lobby e no multiplayer — a cabeça acompanha o olhar com limite humano e nunca acumula volta. Lanterna de 10 minutos exatos: bateria cheia rende 600 s de luz contínua, e cada pilha recarrega 50% da carga. Pilha rápida: quando a lanterna fraqueja, aparece o botão USAR PILHA na tela — um toque troca e recarrega 50% da carga, sem abrir a mochila nem descer nas informações; na mochila, usar pilha e equipar ficam no topo do detalhe. Multiplayer sem trava pra quem não é o dono da sala: posição atrasada não acumula mais no canal do convidado, estado igual não reaplica e parceiro longe anima mais leve. Chat de voz pra todos: a chamada de voz agora se forma mesmo com o microfone de alguém desligado — quem liga o mic depois entra falando sem precisar reconectar, e chamada que falha tenta de novo sozinha. Chat escrito melhor: mensagem aparece no topo livre sem HUD cobrindo, histórico rolável pra subir e ver as últimas (com botão de novas mensagens), nome com a cor do jogador e teclado sem esconder o campo. Campanha solo sem chat de voz: os botões de chat e microfone só aparecem no multiplayer. Os SINAIS continuam no solo, porque gritar atrai o monstro. Tudo o resto continua: porão seco com corpos, texturas, armas remodeladas, portas falsas fora, móveis fora das portas e quinas fechadas. Além disso, 10 vistorias focadas no travamento do multiplayer corrigiram fila de posição/monstro, retorno de vaga, voz pesada e picos ao entrar/trocar de andar; e o histórico de salas recentes agora apaga depois de 10 minutos. Comunicação com Walkie-Talkie: segure o rádio pra falar com a sala toda de qualquer distância; fone abre volume e silêncio de cada jogador. O Amém agora só toca no começo da partida, uma vez. Walkie-Talkies no prédio: o rádio coletivo agora precisa ser encontrado (70% segurança, 30% máquinas do porão; grupo de 4 acha 2) — ou comprado permanente na loja por 5.000 moedas, pra sempre. Salvamentos, moedas e códigos intactos.",
+  "title": "Missões redistribuídas, senhas novas a cada partida, monstro presente, chat no lobby e servidor online/offline, itens em qualquer ordem, drop de itens ao morrer no co-op",
+  "summary": "Morreu no co-op, seus itens caem onde você morreu pra equipe recolher — moedas nunca caem e o espectador mantém a lanterna infinita. Item coletado fora da ordem agora é reconhecido: fusível, chaves, cartão e módulo contam assim que entram na mochila da equipe, sem o objetivo pedir de novo o que já foi pego. O monstro voltou a aparecer: ele agora ronda as regiões onde houve ruído, porta e objetivo, investiga gerador, senha errada e grade sempre, e não fica minutos sumido — no Médio você ouve sinal dele em até 1 minuto e ele investiga a sua região em até cerca de 1min45, sem nascer na sua frente. A missão mudou de verdade: os itens e documentos de cada partida agora ficam em salas sorteadas dos três andares — chave do laboratório, fusível e chave da sala elétrica, módulo e documentos mudam de lugar a cada vez, longe um do outro, e ninguém termina sem passar pelo 2º andar e pelo subsolo. As senhas também são novas a cada partida: gerador, Sala de Segurança e Sala Elétrica têm códigos de 4 dígitos diferentes, escondidos em documentos pelo prédio; depois de ler, a senha fica anotada nos objetivos pra equipe toda. Errar a senha faz bipe — e algo pode ouvir. Chat da sala no lobby: antes de acordar, quem está na sala conversa por texto e voz na própria tela da sala — histórico rolável com nome e cor de cada jogador, quem entrar depois vê as mensagens recentes e sair da sala limpa a conversa. Queda de FPS ao virar à direita saindo da sala inicial corrigida: o corredor leste agora é pré-aquecido em fatias durante a intro e a abertura da porta, objetos atrás de paredes a mais de 20 m não são desenhados e a sombra da lanterna só projeta objetos até 20 m — sem baixar o visual. Na aba ATUALIZAÇÃO o indicador agora diz “Servidor online” em verde ou “Servidor offline” em vermelho, sem texto técnico. Tudo da Beta2.22 continua: cabeça sem girar, lanterna de 10 minutos, pilha rápida +50%, travamento do convidado corrigido, voz pra todos, Walkie-Talkie completo, chat escrito rolável, histórico de salas de 10 minutos e Amém só no começo. Salvamentos, moedas, códigos e Walkie-Talkie permanente intactos.",
   "image": "assets/menu-novo.jpg",
   "categories": {
     "novidades": [
+      "Monstro presente de verdade: nada de partida inteira vendo ele só duas vezes. Ele guarda memória das regiões onde houve barulho, porta aberta e objetivo avançado (com o tempo essa memória esfria), patrulha mais por lá e às vezes some pra outro andar sem avisar. Gerador ligado, senha errada no painel e grade chacoalhada ele sempre investiga, errando o ponto conforme a distância. O ciclo dele encurtou — patrulha, retorno e sumiço mais curtos, reaparição só no som bem mais rara no Médio — e quando ele investiga e não acha, fareja os esconderijos e ronda a mesma região antes de ir embora. Ele nunca nasce na sua frente: aparece fora da vista, no fim do corredor, e vem investigando. Barreira inicial, tempos de atordoamento e sumiço de 8 segundos depois de matar continuam os mesmos.",
+      "Missões redistribuídas: a cada partida, chave do laboratório, fusível, chave da sala elétrica, módulo do leitor e os documentos com as senhas ficam em salas sorteadas dos três andares — Observação, Enfermaria, ala sul, Escritórios, Reuniões, Almoxarifado, Caldeira, Cisterna, Oficina e outras salas pouco usadas entram no caminho. Ninguém termina sem passar pelo 2º andar e pelo subsolo, e cada objetivo fica longe do anterior, sem maratona.",
+      "Senhas novas a cada partida: gerador, Sala de Segurança (energia + senha) e Sala Elétrica (chave + senha) têm códigos de 4 dígitos diferentes a cada vez — o código antigo não vale mais. Cada senha está em um documento pelo prédio; depois de lido, fica anotada nos objetivos pra equipe toda. Errar faz bipe e pode atrair a criatura, mas nunca bloqueia a fechadura.",
+      "Objetivos mais claros: a tela de objetivos mostra o passo atual com a sala certa daquela partida, o progresso das 5 etapas e as senhas já anotadas. No multiplayer, o anfitrião sorteia a missão pra sala toda — quem entra no meio ou reconecta recebe a mesma missão, as mesmas senhas e o progresso da equipe.",
+      "Chat no lobby: na tela da sala, antes de começar, dá pra conversar por texto e voz com quem está no lobby — histórico rolável, nome e cor por jogador, mensagens recentes pra quem entrar depois e conversa limpa ao sair/trocar de sala, sem vazar pra outra sala.",
       "Walkie-Talkies no prédio: 1 por partida no solo/duo/trio (70% Sala de Segurança e 30% área de máquinas do porão — Sala ou Depósito de Máquinas); grupo de 4 encontra 2, um em cada área. Achar um libera o rádio coletivo pra equipe toda; antes disso só voz por proximidade. Na loja (ITENS), Walkie-Talkie permanente por 5.000 moedas: compra única, fica seu pra sempre neste aparelho e já entra com o rádio liberado.",
       "Histórico de salas recentes apaga depois de 10 minutos exatos do registro — limpeza ao abrir a tela e durante o uso, sem apagar a sala atual ativa nem o nome fixo.",
       "Porão seco: águas removidas — sem água rasa, poças, piso molhado, passo molhado ou pingos no subsolo. A área alagada virou área de serviço. Sujeira, mofo, ferrugem, canos, registros, ralos e barris continuam, e os corpos ficam.",
@@ -43,11 +48,15 @@
       "Pegou do chão, foi pra mão: arma ou item de defesa largado entra equipado na hora, trocando com o que estava na mão sem perder nada — e o sinalizador aceso largado no chão dá pra pegar de volta, aceso pelo tempo que falta."
     ],
     "melhorias": [
+      "Indicador do servidor mais claro: na aba ATUALIZAÇÃO agora aparece “Servidor online” em verde quando está tudo no ar e “Servidor offline” em vermelho quando está fora — sem texto técnico.",
       "Desempenho ao sair da sala: paredes por andar, revelação em fatias, pré-aquecimento sem vazar entre andares e resolução que reage mais rápido à queda de FPS.",
       "Desempenho: pacotes do multiplayer menores, estado só quando muda, voz mais leve e luzes de efeito sem travar o primeiro tiro/sinalizador.",
       "Pacotes do multiplayer menores e parceiro longe sem custar desenho nem animação."
     ],
     "correcoes": [
+      "Verificação inteligente de itens: pegou o fusível antes da chave, a chave antes do fusível ou qualquer item de missão fora da ordem, o jogo reconhece na hora — objetivo nunca pede de novo item que já está na mochila da equipe. A reverificação acontece ao coletar, voltar a uma sala, interagir com mecanismo, abrir mochila/objetivos, renascer e sincronizar no multiplayer; item coletado cedo já aparece em CONCLUÍDOS.",
+      "Reauditoria: Fácil com menos encontros e Médio sem buraco longo sem ver a criatura; painel de senha cabe inteiro na tela deitada do celular; sala multiplayer agora exige todo mundo na Beta2.23 ou mais nova (versão antiga recebe aviso pra atualizar, em vez de missão quebrada).",
+      "Queda de FPS ao virar à direita saindo da sala inicial corrigida: o corredor leste agora é pré-aquecido em fatias durante a intro e a abertura da porta, objetos atrás de paredes a mais de 20 m não são desenhados e a sombra da lanterna só projeta objetos até 20 m — sem baixar o visual.",
       "10 vistorias do travamento multiplayer: posição/monstro descartam atraso cedo em vez de acumular rajada, quem retoma a vaga não congela pros colegas, sinalizador aceso não força snapshot inteiro, voz com teto de bitrate e silêncio leve, nome do parceiro sem reconstruir textura a cada roster, entrar no meio e trocar de andar sem pico de varredura.",
       "Cabeça dos bonecos sem girar: corrigido de verdade na prévia, no lobby e no multiplayer — a cabeça acompanha o olhar com limite humano e nunca acumula volta.",
       "Lanterna de 10 minutos exatos: bateria cheia rende 600 s de luz contínua, e cada pilha recarrega 50% da carga. Pilhas reserva continuam valendo o mesmo.",
@@ -73,10 +82,47 @@
       "Co-op sincroniza barricada removida, estante secreta e duto; loot não some com a mochila cheia.",
       "Segunda vistoria completa: espectador não atira mais, monstro some 8s de verdade sem barulho ressuscitar, voz dele e grito do jumpscare com os áudios do Renato tocando, loot e drops do co-op sincronizados pra quem entra no meio.",
       "Otimização completa em todos os andares: outro andar não desenha, geometrias repetidas compartilhadas, rota do monstro sem pico e chuva só no que aparece na tela.",
-      "Ratos com guincho de verdade: o áudio que você mandou, editado e espacial, ocasional e discreto em todos os andares."
+      "Ratos com guincho de verdade: o áudio que você mandou, editado e espacial, ocasional e discreto em todos os andares.",
+      "Objetivo sempre em dia: painéis abertos atualizam quando o parceiro coleta, subetapa já feita não é pedida de novo e reconexão não perde item de missão."
     ]
   },
   "notes": [
+    {
+      "b": "Morreu no co-op, itens caem:",
+      "t": " tudo que você carregava — cura, munição, pilhas, armas, lanterna, chaves, fusível, cartão e módulo — fica no chão onde você morreu, pra equipe recolher item a item. Item de missão caído não conta como possuído até alguém pegar de volta, e o objetivo aponta recuperar onde caiu. Moedas nunca caem: saldo intacto, sem desconto e ninguém recolhe moeda de outro. Espectador continua com lanterna infinita; ao respawnar vale a regra normal. Solo não muda."
+    },
+    {
+      "b": "Itens em qualquer ordem:",
+      "t": " pegou fusível, chave, cartão ou módulo fora da ordem guiada, o objetivo reconhece automaticamente e avança quando o requisito que faltava fecha. Vale solo e multiplayer, com item de qualquer jogador contando pra equipe."
+    },
+    {
+      "b": "Monstro presente:",
+      "t": " ele ronda as regiões de ruído, porta e objetivo, investiga gerador, senha errada e grade sempre, e não some por minutos. No Fácil ele aparece menos e dá mais respiro; no Médio, sinal dele em até cerca de 1 minuto e investigação da região mais frequente — sem nascer na sua frente. Barreira, atordoamentos e sumiço pós-morte iguais."
+    },
+    {
+      "b": "Missões redistribuídas:",
+      "t": " itens e documentos mudam de sala a cada partida, espalhados pelos três andares e longe um do outro — ninguém termina sem passar pelo 2º andar e pelo subsolo. O objetivo na tela diz a sala certa daquela partida."
+    },
+    {
+      "b": "Senhas novas a cada partida:",
+      "t": " gerador, Sala de Segurança e Sala Elétrica têm códigos diferentes a cada vez, em documentos pelo prédio. Leu o documento, a senha fica anotada nos objetivos pra equipe. Errar faz bipe e pode atrair a criatura."
+    },
+    {
+      "b": "Equipar/desequipar permanente:",
+      "t": " na loja, o Walkie-Talkie permanente comprado pode ser equipado ou desequipado — desequipado, o rádio volta a precisar ser achado no mapa; a compra continua sua."
+    },
+    {
+      "b": "Chat no lobby:",
+      "t": " na tela da sala, antes de começar, dá pra conversar por texto e voz com quem está no lobby — histórico rolável, nome e cor por jogador, mensagens recentes pra quem entrar depois e conversa limpa ao sair/trocar de sala, sem vazar pra outra sala."
+    },
+    {
+      "b": "Corredor leste sem queda de FPS:",
+      "t": " sair da sala inicial e virar à direita não trava mais — pré-aquecimento em fatias na intro/porta, oclusão atrás de paredes além de 20 m e sombra da lanterna só até 20 m, sem baixar o visual."
+    },
+    {
+      "b": "Servidor online / offline:",
+      "t": " na aba ATUALIZAÇÃO o indicador agora diz “Servidor online” em verde ou “Servidor offline” em vermelho, sem texto técnico."
+    },
     {
       "b": "Walkie-Talkies no prédio:",
       "t": " agora o rádio coletivo precisa ser encontrado — solo, duo e trio têm 1 por partida (70% na Sala de Segurança, 30% na área de máquinas do porão); grupo de 4 tem 2, um em cada área. Achar um libera o rádio pra equipe toda. Na loja, o Walkie-Talkie permanente custa 5.000 moedas, compra única pra sempre: quem tem já entra com o rádio liberado, sem precisar achar no mapa."
@@ -156,6 +202,10 @@
     {
       "b": "Atualização:",
       "t": " baixa só os arquivos alterados e mantém a versão anterior se algo falhar. Salvamentos e progresso intactos."
+    },
+    {
+      "b": "Objetivo sempre em dia:",
+      "t": " mochila e painel de objetivos abertos atualizam na hora quando um parceiro pega item de missão; porta já destravada e fusível já instalado não são pedidos de novo; reconectar não perde item coletado e progresso de outra sala não mistura com a partida atual."
     }
   ],
   "compatibility": {
@@ -176,9 +226,9 @@
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.22.apk",
+    "apkFileName": "0317-Beta2.23.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.22.zip",
+    "zipFileName": "03-17-Beta2.23.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -227,6 +277,13 @@
     "assets/icons/tranqGun.webp"
   ],
   "history": [
+    {
+      "version": "Beta2.23",
+      "releasedAt": "2026-12-29",
+      "title": "Missões redistribuídas, senhas novas a cada partida, monstro presente, chat no lobby e servidor online/offline, itens em qualquer ordem, drop de itens ao morrer no co-op",
+      "image": "assets/menu-novo.jpg",
+      "summary": "Morreu no co-op, seus itens caem onde você morreu pra equipe recolher — moedas nunca caem e o espectador mantém a lanterna infinita. Item coletado fora da ordem agora é reconhecido: fusível, chaves, cartão e módulo contam assim que entram na mochila da equipe, sem o objetivo pedir de novo o que já foi pego. O monstro voltou a aparecer: ele agora ronda as regiões onde houve ruído, porta e objetivo, investiga gerador, senha errada e grade sempre, e não fica minutos sumido — no Médio você ouve sinal dele em até 1 minuto e ele investiga a sua região em até cerca de 1min45, sem nascer na sua frente. A missão mudou de verdade: os itens e documentos de cada partida agora ficam em salas sorteadas dos três andares — chave do laboratório, fusível e chave da sala elétrica, módulo e documentos mudam de lugar a cada vez, longe um do outro, e ninguém termina sem passar pelo 2º andar e pelo subsolo. As senhas também são novas a cada partida: gerador, Sala de Segurança e Sala Elétrica têm códigos de 4 dígitos diferentes, escondidos em documentos pelo prédio; depois de ler, a senha fica anotada nos objetivos pra equipe toda. Errar a senha faz bipe — e algo pode ouvir. Chat da sala no lobby: antes de acordar, quem está na sala conversa por texto e voz na própria tela da sala — histórico rolável com nome e cor de cada jogador, quem entrar depois vê as mensagens recentes e sair da sala limpa a conversa. Queda de FPS ao virar à direita saindo da sala inicial corrigida: o corredor leste agora é pré-aquecido em fatias durante a intro e a abertura da porta, objetos atrás de paredes a mais de 20 m não são desenhados e a sombra da lanterna só projeta objetos até 20 m — sem baixar o visual. Na aba ATUALIZAÇÃO o indicador agora diz “Servidor online” em verde ou “Servidor offline” em vermelho, sem texto técnico. Tudo da Beta2.22 continua: cabeça sem girar, lanterna de 10 minutos, pilha rápida +50%, travamento do convidado corrigido, voz pra todos, Walkie-Talkie completo, chat escrito rolável, histórico de salas de 10 minutos e Amém só no começo. Salvamentos, moedas, códigos e Walkie-Talkie permanente intactos."
+    },
     {
       "version": "Beta2.22",
       "releasedAt": "2026-12-29",
@@ -766,7 +823,7 @@
       "assets/icons/tranqGun.webp"
     ],
     "fileHashes": {
-      "index.html": "9de1ef5d75f1828e6c0a1c9c1f82d20ff5225bffed51ebbd4a110f2b18e1f939",
+      "index.html": "75d6c6cd80a438a823d8f25a225bfff459b9cc760af1adc9d43994ab821e7612",
       "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -805,14 +862,14 @@
       "assets/icons/sinalizador.webp": "286fe8296cfd011ec4d2c57af93249e16efb55891cf4b2c771364cc22d1d961b",
       "assets/icons/tranqGun.webp": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780"
     },
-    "totalBytes": 13186278,
+    "totalBytes": 13300734,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "9de1ef5d75f1828e6c0a1c9c1f82d20ff5225bffed51ebbd4a110f2b18e1f939",
+    "index.html": "75d6c6cd80a438a823d8f25a225bfff459b9cc760af1adc9d43994ab821e7612",
     "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -856,7 +913,7 @@
     "protocol": 14,
     "minProtocol": 14,
     "maxProtocol": 14,
-    "minClientVersion": "Beta2.3",
+    "minClientVersion": "Beta2.23",
     "maxPlayers": 4,
     "roomPrefix": "oultimosinal-",
     "maintenance": "",
@@ -906,6 +963,16 @@
     "wss": true
   },
   "highlights": [
+    "Drop de itens ao morrer no multiplayer: morreu de verdade no co-op, tudo que carregava cai no local da morte — consumíveis e munição em pilhas por tipo (pega o que cabe na mochila, o resto fica), armas achadas, ferramenta, lanterna, chaves, fusível, cartão de acesso e módulo do leitor. A equipe vê os mesmos itens, o anfitrião arbitra a coleta pra ninguém duplicar nem pegar o mesmo item ao mesmo tempo, e os itens continuam lá mesmo se quem morreu sair da partida. Item de missão no chão não conta como possuído: o objetivo volta a pedir recuperar onde caiu e só avança quando alguém recolhe. Moedas protegidas: nunca caem, saldo intacto antes/depois da morte e da reconexão, sem desconto e sem ninguém recolher moeda de outro. Espectador mantém a lanterna infinita mesmo com a lanterna caída; ao respawnar na sala inicial vale a regra normal. Item permanente da loja e kit de classe não caem nem se perdem; walkie achado não cai porque o rádio coletivo já é da equipe. Solo intacto.",
+    "Verificação inteligente de itens: pegou o fusível antes da chave, a chave antes do fusível ou qualquer item de missão fora da ordem, o jogo reconhece na hora — objetivo nunca pede de novo item que já está na mochila da equipe. A reverificação acontece ao coletar, voltar a uma sala, interagir com mecanismo, abrir mochila/objetivos, renascer e sincronizar no multiplayer; item coletado cedo já aparece em CONCLUÍDOS.",
+    "Monstro presente de verdade: nada de partida inteira vendo ele só duas vezes. Ele guarda memória das regiões onde houve barulho, porta aberta e objetivo avançado (com o tempo essa memória esfria), patrulha mais por lá e às vezes some pra outro andar sem avisar. Gerador ligado, senha errada no painel e grade chacoalhada ele sempre investiga, errando o ponto conforme a distância. O ciclo dele encurtou — patrulha, retorno e sumiço mais curtos, reaparição só no som bem mais rara no Médio — e quando ele investiga e não acha, fareja os esconderijos e ronda a mesma região antes de ir embora. Ele nunca nasce na sua frente: aparece fora da vista, no fim do corredor, e vem investigando. Barreira inicial, tempos de atordoamento e sumiço de 8 segundos depois de matar continuam os mesmos.",
+    "Reauditoria: Fácil com menos encontros e Médio sem buraco longo sem ver a criatura; painel de senha cabe inteiro na tela deitada do celular; sala multiplayer agora exige todo mundo na Beta2.23 ou mais nova (versão antiga recebe aviso pra atualizar, em vez de missão quebrada).",
+    "Missões redistribuídas: a cada partida, chave do laboratório, fusível, chave da sala elétrica, módulo do leitor e os documentos com as senhas ficam em salas sorteadas dos três andares — Observação, Enfermaria, ala sul, Escritórios, Reuniões, Almoxarifado, Caldeira, Cisterna, Oficina e outras salas pouco usadas entram no caminho. Ninguém termina sem passar pelo 2º andar e pelo subsolo, e cada objetivo fica longe do anterior, sem maratona.",
+    "Senhas novas a cada partida: gerador, Sala de Segurança (energia + senha) e Sala Elétrica (chave + senha) têm códigos de 4 dígitos diferentes a cada vez — o código antigo não vale mais. Cada senha está em um documento pelo prédio; depois de lido, fica anotada nos objetivos pra equipe toda. Errar faz bipe e pode atrair a criatura, mas nunca bloqueia a fechadura.",
+    "Equipar/desequipar permanente: na loja, o Walkie-Talkie permanente comprado pode ser equipado ou desequipado — desequipado, o rádio volta a precisar ser achado no mapa; a compra continua sua.",
+    "Chat no lobby: na tela da sala, antes de começar, dá pra conversar por texto e voz com quem está no lobby — histórico rolável, nome e cor por jogador, mensagens recentes pra quem entrar depois e conversa limpa ao sair/trocar de sala, sem vazar pra outra sala.",
+    "Queda de FPS ao virar à direita saindo da sala inicial corrigida: o corredor leste agora é pré-aquecido em fatias durante a intro e a abertura da porta, objetos atrás de paredes a mais de 20 m não são desenhados e a sombra da lanterna só projeta objetos até 20 m — sem baixar o visual.",
+    "Indicador do servidor mais claro: na aba ATUALIZAÇÃO agora aparece “Servidor online” em verde quando está tudo no ar e “Servidor offline” em vermelho quando está fora — sem texto técnico.",
     "Amém só no começo: o áudio que você mandou toca uma única vez no início da partida, no rádio — removidos os disparos no gerador/objetivo, nos sustos e sussurros, na morte e no final da fuga.",
     "Comunicação nova: três botões discretos no mesmo canto — fone (abre a comunicação e mostra se você ouve a equipe), microfone e Walkie-Talkie Push-to-Talk pra falar com a sala toda de qualquer distância, com bip suave de rádio e indicação de quem transmite. No painel, volume e silêncio individuais por jogador. Solo continua sem comunicação multiplayer.",
     "10 vistorias do travamento multiplayer: posição/monstro descartam atraso cedo em vez de acumular rajada, quem retoma a vaga não congela pros colegas, sinalizador aceso não força snapshot inteiro, voz com teto de bitrate e silêncio leve, nome do parceiro sem reconstruir textura a cada roster, entrar no meio e trocar de andar sem pico de varredura.",
@@ -960,6 +1027,7 @@
     "Otimização completa em todos os andares: outro andar não desenha, geometrias repetidas compartilhadas, rota do monstro sem pico e chuva só no que aparece na tela.",
     "Ratos com guincho de verdade: o áudio que você mandou, editado e espacial, ocasional e discreto em todos os andares.",
     "Morreu, volta pra sala inicial: quem morre de verdade acorda no dormitório onde a partida começa — itens, moedas e objetivo da equipe ficam.",
-    "Pegou do chão, foi pra mão: arma ou item de defesa largado entra equipado na hora, trocando com o que estava na mão sem perder nada — e o sinalizador aceso largado no chão dá pra pegar de volta, aceso pelo tempo que falta."
+    "Pegou do chão, foi pra mão: arma ou item de defesa largado entra equipado na hora, trocando com o que estava na mão sem perder nada — e o sinalizador aceso largado no chão dá pra pegar de volta, aceso pelo tempo que falta.",
+    "Objetivo sempre em dia: painéis abertos atualizam quando o parceiro coleta, subetapa já feita não é pedida de novo e reconexão não perde item de missão."
   ]
 }
