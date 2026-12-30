@@ -1,13 +1,13 @@
 {
   "game": "03:17",
-  "version": "Beta2.23",
-  "versionCode": 56,
-  "preparedAt": "2026-12-29T20:40:00-03:00",
+  "version": "Beta2.24",
+  "versionCode": 57,
+  "preparedAt": "2026-12-30T13:30:00-03:00",
   "entry": "index.html",
   "basePath": ".",
   "optimization": {
     "indexHtmlBeforeBytes": 84933369,
-    "indexHtmlAfterBytes": 2436375,
+    "indexHtmlAfterBytes": 2439586,
     "embeddedDataUrisRemoved": 168,
     "uniqueAssetsExternalized": 23,
     "note": "Assets extraídos sem perda (bytes idênticos, SHA-256 conferidos); referências restauradas para caminhos relativos assets/ originais.",
@@ -93,13 +93,13 @@
     },
     {
       "path": "assets/manifesto.js",
-      "sizeBytes": 90831,
-      "sha256": "1d3efcaa7d5ead76f3b4c376566e23c27af30bcb484688a0c1aef42c69fe660c"
+      "sizeBytes": 91878,
+      "sha256": "c7002404d3ef72eb94e4dbb0d35b73264a42da63316542ff0207945bcd6cd117"
     },
     {
       "path": "assets/manifesto.json",
-      "sizeBytes": 90684,
-      "sha256": "e72a5b53faa578e66b27e8834bc4f96c9d6485b1f951e96fc6565a730f1e04d1"
+      "sizeBytes": 91730,
+      "sha256": "002c5c1cbf610289fd6dce8ed04683a2f41ccf6e536e609e92ee15bdf014ef84"
     },
     {
       "path": "assets/menu-corredor.webp",
@@ -158,13 +158,13 @@
     },
     {
       "path": "assets/update.json",
-      "sizeBytes": 90684,
-      "sha256": "e72a5b53faa578e66b27e8834bc4f96c9d6485b1f951e96fc6565a730f1e04d1"
+      "sizeBytes": 91730,
+      "sha256": "002c5c1cbf610289fd6dce8ed04683a2f41ccf6e536e609e92ee15bdf014ef84"
     },
     {
       "path": "index.html",
-      "sizeBytes": 2436375,
-      "sha256": "75d6c6cd80a438a823d8f25a225bfff459b9cc760af1adc9d43994ab821e7612"
+      "sizeBytes": 2439586,
+      "sha256": "ccaa946ff0e32840e0831aacec5ee1cb63a0d208d0515a49d19d9b7f2151ef91"
     },
     {
       "path": "assets/rato-guincho.mp3",
@@ -242,7 +242,7 @@
       "sha256": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780"
     }
   ],
-  "totalBytes": 13663764,
+  "totalBytes": 13670114,
   "fileCount": 43,
   "updateServer": {
     "primaryBase": "https://raw.githubusercontent.com/hanzo1307/atualizacoes-jogo./main/",
