@@ -1,16 +1,16 @@
-/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.28).
+/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.29).
    Manter igual ao update.json/manifesto.json. */
 (function(){
 var manifest=
 {
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.28",
-  "versionCode": 61,
+  "latestVersion": "Beta2.29",
+  "versionCode": 62,
   "releasedAt": "2026-12-30",
   "mandatory": false,
-  "title": "Geometria e texturas corrigidas: parede sem esticar, nada flutuando",
-  "summary": "Inspecao completa do mapa: a textura da parede nao estica mais (UV em aspecto quadrado, 1024px, normal de mundo), decal nao atravessa cartaz, grafite nem placa de protecao, manchas do subsolo encostaram na parede, barricada encostou na porta, pisos ganharam hierarquia sem z-fighting nem movel enterrado, cano nao fura viga nem estica ferrugem por 40 m e nada atravessa o chao. Sem remover detalhe, sem baixar qualidade. Auditoria completa de desempenho sem tirar nada do jogo: nenhum objeto removido, nenhuma textura reduzida, iluminação e atmosfera intactas. Portas, batentes, placas e avisos continuam sem pop-in, mas agora são desenhados agrupados por material e setor — na vista do corredor ELE ESCUTA os desenhos caíram de ~800 para ~340 por quadro. O culling varre só o andar atual, a colisão e a rota do monstro não varrem mais o mapa inteiro, o solo não paga as luzes de parceiro apagadas e vazamentos de memória de itens largados/sinalizadores foram fechados. Escadas e troca de andar sem descarregar o mapa. Portas e placas sem pop-in: folha, batente, soleira, leitor de trava, barricada, elevador, placas de sala, quadros AVISOS, placa SAÍDA e a pichação ELE ESCUTA não somem mais ao virar a câmera nem ao abrir porta — são importantes e agora revelam antes de entrar na vista. O corredor continua leve sem desenhar o prédio todo atrás da parede: varredura de culling menor por quadro, decals/papéis/entulho por setor, sombra da lanterna no alcance útil e oclusão recalibrada por qualidade. O 03:17 agora abre como produção da NOXIUM GAMES: tela preta com interferência, a logo oficial prateada surgindo com fumaça e som misterioso, o título 03:17 em clima de terror e o crédito CRIADO POR RENATO SOUSA, antes da transição suave pro menu. Uma vez por abertura do app e pulável com um toque. Sair do prédio não é mais o fim: ele persegue o grupo pela floresta de quatro, seguindo o rastro, e uma armadilha antiga de caça — fosso coberto e jaula que cai das copas — prende a criatura no trecho final. Prende, nunca mata: ele fica lutando contra as grades enquanto a porta final de ferro se abre. Todos os jogadores vivos precisam atravessar pra vir a transição pros créditos, com a recompensa da fuga de +100 moedas uma vez só. A floresta ganhou copas em camadas, árvores mortas emoldurando a trilha, samambaias, poças, cogumelos pálidos, postes com marca âmbar, feixes de luar, neblina baixa e sons de coruja e galhos quebrando — tudo instanciado/compartilhado, sem luz dinâmica nova. O item que a missão está pedindo agora — fusível, chave, cartão, módulo, lanterna ou o documento com a senha — ganha um contorno luminoso discreto amarelo/branco com brilho suave, pra achar sem percorrer a sala encostando em tudo. Só o alvo atual acende: item de missão futura não é revelado, nada acende atrás de parede e, quando alguém coleta, o destaque apaga pra equipe toda. Coletável comum visível (arma, pilhas, Walkie-Talkie e item largado/caído) acende de perto. Alcance de coleta maior: missão e documento a 2,6 m, coletável a 2,3 m e drop a 2,2 m, com nome e opção de interação ao olhar na direção. Sem luz dinâmica nova por item, pra não pesar no Android, e sem efeito exagerado que quebre o terror.",
+  "title": "Itens de progressão visíveis e tábuas apoiadas",
+  "summary": "Correção prioritária: os itens essenciais da campanha voltaram a aparecer na sala certa. A causa era o congelamento de matrizes da otimização: o ponto de coleta mudava pra sala sorteada, mas o desenho do item ficava na sala original. Agora lanterna, chaves, fusível, cartão, módulo e documentos de senha ficam fora do culling/oclusão, acompanham a sala sorteada com destaque e são reverificados a cada atualização de objetivo — sem duplicar, sem ressuscitar item coletado e sem pedir de novo item que já está com a equipe. Tábuas das barricadas encostadas na folha com pregos, e móveis/objetos flutuando apoiados: gaveteiro, pallet, encostos, pedestal, banquinho, escada de mão, colchão encostado, caixa inclinada, mala, caixa empilhada, garrafa do bebedouro e pernas do carrinho médico. Inspecao completa do mapa: a textura da parede nao estica mais (UV em aspecto quadrado, 1024px, normal de mundo), decal nao atravessa cartaz, grafite nem placa de protecao, manchas do subsolo encostaram na parede, barricada encostou na porta, pisos ganharam hierarquia sem z-fighting nem movel enterrado, cano nao fura viga nem estica ferrugem por 40 m e nada atravessa o chao. Sem remover detalhe, sem baixar qualidade. Auditoria completa de desempenho sem tirar nada do jogo: nenhum objeto removido, nenhuma textura reduzida, iluminação e atmosfera intactas. Portas, batentes, placas e avisos continuam sem pop-in, mas agora são desenhados agrupados por material e setor — na vista do corredor ELE ESCUTA os desenhos caíram de ~800 para ~340 por quadro. O culling varre só o andar atual, a colisão e a rota do monstro não varrem mais o mapa inteiro, o solo não paga as luzes de parceiro apagadas e vazamentos de memória de itens largados/sinalizadores foram fechados. Escadas e troca de andar sem descarregar o mapa. Portas e placas sem pop-in: folha, batente, soleira, leitor de trava, barricada, elevador, placas de sala, quadros AVISOS, placa SAÍDA e a pichação ELE ESCUTA não somem mais ao virar a câmera nem ao abrir porta — são importantes e agora revelam antes de entrar na vista. O corredor continua leve sem desenhar o prédio todo atrás da parede: varredura de culling menor por quadro, decals/papéis/entulho por setor, sombra da lanterna no alcance útil e oclusão recalibrada por qualidade. O 03:17 agora abre como produção da NOXIUM GAMES: tela preta com interferência, a logo oficial prateada surgindo com fumaça e som misterioso, o título 03:17 em clima de terror e o crédito CRIADO POR RENATO SOUSA, antes da transição suave pro menu. Uma vez por abertura do app e pulável com um toque. Sair do prédio não é mais o fim: ele persegue o grupo pela floresta de quatro, seguindo o rastro, e uma armadilha antiga de caça — fosso coberto e jaula que cai das copas — prende a criatura no trecho final. Prende, nunca mata: ele fica lutando contra as grades enquanto a porta final de ferro se abre. Todos os jogadores vivos precisam atravessar pra vir a transição pros créditos, com a recompensa da fuga de +100 moedas uma vez só. A floresta ganhou copas em camadas, árvores mortas emoldurando a trilha, samambaias, poças, cogumelos pálidos, postes com marca âmbar, feixes de luar, neblina baixa e sons de coruja e galhos quebrando — tudo instanciado/compartilhado, sem luz dinâmica nova. O item que a missão está pedindo agora — fusível, chave, cartão, módulo, lanterna ou o documento com a senha — ganha um contorno luminoso discreto amarelo/branco com brilho suave, pra achar sem percorrer a sala encostando em tudo. Só o alvo atual acende: item de missão futura não é revelado, nada acende atrás de parede e, quando alguém coleta, o destaque apaga pra equipe toda. Coletável comum visível (arma, pilhas, Walkie-Talkie e item largado/caído) acende de perto. Alcance de coleta maior: missão e documento a 2,6 m, coletável a 2,3 m e drop a 2,2 m, com nome e opção de interação ao olhar na direção. Sem luz dinâmica nova por item, pra não pesar no Android, e sem efeito exagerado que quebre o terror.",
   "image": "assets/menu-novo.jpg",
   "categories": {
     "novidades": [
@@ -62,6 +62,8 @@ var manifest=
       "Pacotes do multiplayer menores e parceiro longe sem custar desenho nem animação."
     ],
     "correcoes": [
+      "Itens essenciais invisíveis corrigidos na raiz (matriz do item acompanha a sala sorteada; progressão fora do culling/oclusão).",
+      "Tábuas de barricada sem vão nem interseção com a folha e objetos flutuando apoiados no chão/superfície.",
       "Portas e placas sem pop-in: folha, batente, soleira, leitor de trava, barricada, elevador, placas de sala, quadros AVISOS, placa SAÍDA e a pichação ELE ESCUTA não somem mais ao virar a câmera nem ao abrir porta — são importantes e agora revelam antes de entrar na vista. O corredor continua leve sem desenhar o prédio todo atrás da parede: varredura de culling menor por quadro, decals/papéis/entulho por setor, sombra da lanterna no alcance útil e oclusão recalibrada por qualidade.",
       "Travamentos por área investigados: desenho duplicado ao sair do dormitório removido, oclusão por qualidade e sombra da lanterna no alcance útil — sem remover objetos do cenário.",
       "Verificação inteligente de itens: pegou o fusível antes da chave, a chave antes do fusível ou qualquer item de missão fora da ordem, o jogo reconhece na hora — objetivo nunca pede de novo item que já está na mochila da equipe. A reverificação acontece ao coletar, voltar a uma sala, interagir com mecanismo, abrir mochila/objetivos, renascer e sincronizar no multiplayer; item coletado cedo já aparece em CONCLUÍDOS.",
@@ -97,6 +99,14 @@ var manifest=
     ]
   },
   "notes": [
+    {
+      "b": "Itens de progressão visíveis:",
+      "t": " chave, fusível, cartão, módulo, lanterna e documento de senha aparecem na sala indicada pelo objetivo, com o destaque da missão. Coletou, some pra equipe; já está na mochila, o objetivo reconhece em qualquer ordem."
+    },
+    {
+      "b": "Tábuas apoiadas:",
+      "t": " barricadas encostadas na folha com pregos e móveis/objetos que flutuavam agora apoiam no chão ou na superfície, sem remover detalhe do cenário."
+    },
     {
       "b": "Geometria e texturas:",
       "t": " Inspecao completa do mapa: a textura da parede nao estica mais (UV em aspecto quadrado, 1024px, normal de mundo), decal nao atravessa cartaz, grafite nem placa de protecao, manchas do subsolo encostaram na parede, barricada encostou na porta, pisos ganharam hierarquia sem z-fighting nem movel enterrado, cano nao fura viga nem estica ferrugem por 40 m e nada atravessa o chao. Sem remover detalhe, sem baixar qualidade."
@@ -268,9 +278,9 @@ var manifest=
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.28.apk",
+    "apkFileName": "0317-Beta2.29.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.28.zip",
+    "zipFileName": "03-17-Beta2.29.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -320,6 +330,12 @@ var manifest=
     "assets/noxium-games.jpg"
   ],
   "history": [
+    {
+      "version": "Beta2.29",
+      "releasedAt": "2026-12-30",
+      "title": "Itens de progressão visíveis e tábuas apoiadas",
+      "image": "assets/menu-novo.jpg"
+    },
     {
       "version": "Beta2.28",
       "releasedAt": "2026-12-30",
@@ -901,7 +917,7 @@ var manifest=
       "assets/noxium-games.jpg"
     ],
     "fileHashes": {
-      "index.html": "4364be92b90c80e8fd5b090603055d8edd7ea5bb81fe6f0e825404f83bdefb5d",
+      "index.html": "230708a16ed14b9f636b80c9b4da5435729d6b4ed35d97d6c8609c5fe765075e",
       "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -941,14 +957,14 @@ var manifest=
       "assets/icons/tranqGun.webp": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780",
       "assets/noxium-games.jpg": "56fda71fdf015be529602a3a8537dfd09f548056ffcb69a8a943572d9c6dabe0"
     },
-    "totalBytes": 13429869,
+    "totalBytes": 13436844,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "4364be92b90c80e8fd5b090603055d8edd7ea5bb81fe6f0e825404f83bdefb5d",
+    "index.html": "230708a16ed14b9f636b80c9b4da5435729d6b4ed35d97d6c8609c5fe765075e",
     "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -1043,6 +1059,8 @@ var manifest=
     "wss": true
   },
   "highlights": [
+    "Itens de progressão visíveis: lanterna, chaves, fusível, cartão, módulo e documentos com senha aparecem na sala sorteada da partida, com destaque da missão atual — corrigido o desenho que ficava na sala original enquanto a coleta ia pra sala certa. Item coletado não volta, item com a equipe não é pedido de novo e vale solo e multiplayer.",
+    "Tábuas e objetos apoiados: barricadas encostadas na folha com pregos e móveis flutuando corrigidos nos andares — gaveteiro, pallet, encostos de cadeira/banco, pedestal de mesa, banquinho, escada de mão, colchão, caixa inclinada e carrinho médico com pernas até as rodas.",
     "Inspecao completa do mapa: a textura da parede nao estica mais (UV em aspecto quadrado, 1024px, normal de mundo), decal nao atravessa cartaz, grafite nem placa de protecao, manchas do subsolo encostaram na parede, barricada encostou na porta, pisos ganharam hierarquia sem z-fighting nem movel enterrado, cano nao fura viga nem estica ferrugem por 40 m e nada atravessa o chao. Sem remover detalhe, sem baixar qualidade.",
     "Auditoria completa de desempenho sem tirar nada do jogo: nenhum objeto removido, nenhuma textura reduzida, iluminação e atmosfera intactas. Portas, batentes, placas e avisos continuam sem pop-in, mas agora são desenhados agrupados por material e setor — na vista do corredor ELE ESCUTA os desenhos caíram de ~800 para ~340 por quadro. O culling varre só o andar atual, a colisão e a rota do monstro não varrem mais o mapa inteiro, o solo não paga as luzes de parceiro apagadas e vazamentos de memória de itens largados/sinalizadores foram fechados. Escadas e troca de andar sem descarregar o mapa.",
     "Portas e placas sem pop-in: folha, batente, soleira, leitor de trava, barricada, elevador, placas de sala, quadros AVISOS, placa SAÍDA e a pichação ELE ESCUTA não somem mais ao virar a câmera nem ao abrir porta — são importantes e agora revelam antes de entrar na vista. O corredor continua leve sem desenhar o prédio todo atrás da parede: varredura de culling menor por quadro, decals/papéis/entulho por setor, sombra da lanterna no alcance útil e oclusão recalibrada por qualidade.",

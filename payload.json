@@ -1,7 +1,7 @@
 {
   "game": "03:17",
-  "version": "Beta2.28",
-  "versionCode": 61,
+  "version": "Beta2.29",
+  "versionCode": 62,
   "primaryBase": "https://raw.githubusercontent.com/hanzo1307/atualizacoes-jogo./main/",
   "fallbackBase": "https://cdn.jsdelivr.net/gh/hanzo1307/atualizacoes-jogo.@main/",
   "applyRule": "baixar partes em ordem da base principal; em falha HTTP/rede tentar fallback; decodificar base64; validar sizeBytes e SHA-256 de TODOS os arquivos antes de aplicar; qualquer falha = nao aplicar nada e manter a versao anterior instalada",
