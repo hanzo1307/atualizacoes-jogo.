@@ -1,7 +1,7 @@
 {
   "game": "03:17",
-  "version": "Beta2.24",
-  "versionCode": 57,
+  "version": "Beta2.25",
+  "versionCode": 58,
   "primaryBase": "https://raw.githubusercontent.com/hanzo1307/atualizacoes-jogo./main/",
   "fallbackBase": "https://cdn.jsdelivr.net/gh/hanzo1307/atualizacoes-jogo.@main/",
   "applyRule": "baixar partes em ordem da base principal; em falha HTTP/rede tentar fallback; decodificar base64; validar sizeBytes e SHA-256 de TODOS os arquivos antes de aplicar; qualquer falha = nao aplicar nada e manter a versao anterior instalada",
@@ -307,6 +307,14 @@
       "encoding": "base64-parts",
       "parts": [
         ".payload/icons-tranqGun.webp.part000"
+      ]
+    },
+    "assets/noxium-games.jpg": {
+      "sizeBytes": 29231,
+      "sha256": "56fda71fdf015be529602a3a8537dfd09f548056ffcb69a8a943572d9c6dabe0",
+      "encoding": "base64-parts",
+      "parts": [
+        ".payload/noxium-games.jpg.part000"
       ]
     }
   }

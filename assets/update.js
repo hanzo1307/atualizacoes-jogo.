@@ -1,19 +1,21 @@
-/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.23).
+/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.25).
    Manter igual ao update.json/manifesto.json. */
 (function(){
 var manifest=
 {
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.23",
-  "versionCode": 56,
-  "releasedAt": "2026-12-29",
+  "latestVersion": "Beta2.25",
+  "versionCode": 58,
+  "releasedAt": "2026-12-30",
   "mandatory": false,
-  "title": "Missões redistribuídas, senhas novas a cada partida, monstro presente, chat no lobby e servidor online/offline, itens em qualquer ordem, drop de itens ao morrer no co-op",
-  "summary": "Morreu no co-op, seus itens caem onde você morreu pra equipe recolher — moedas nunca caem e o espectador mantém a lanterna infinita. Item coletado fora da ordem agora é reconhecido: fusível, chaves, cartão e módulo contam assim que entram na mochila da equipe, sem o objetivo pedir de novo o que já foi pego. O monstro voltou a aparecer: ele agora ronda as regiões onde houve ruído, porta e objetivo, investiga gerador, senha errada e grade sempre, e não fica minutos sumido — no Médio você ouve sinal dele em até 1 minuto e ele investiga a sua região em até cerca de 1min45, sem nascer na sua frente. A missão mudou de verdade: os itens e documentos de cada partida agora ficam em salas sorteadas dos três andares — chave do laboratório, fusível e chave da sala elétrica, módulo e documentos mudam de lugar a cada vez, longe um do outro, e ninguém termina sem passar pelo 2º andar e pelo subsolo. As senhas também são novas a cada partida: gerador, Sala de Segurança e Sala Elétrica têm códigos de 4 dígitos diferentes, escondidos em documentos pelo prédio; depois de ler, a senha fica anotada nos objetivos pra equipe toda. Errar a senha faz bipe — e algo pode ouvir. Chat da sala no lobby: antes de acordar, quem está na sala conversa por texto e voz na própria tela da sala — histórico rolável com nome e cor de cada jogador, quem entrar depois vê as mensagens recentes e sair da sala limpa a conversa. Queda de FPS ao virar à direita saindo da sala inicial corrigida: o corredor leste agora é pré-aquecido em fatias durante a intro e a abertura da porta, objetos atrás de paredes a mais de 20 m não são desenhados e a sombra da lanterna só projeta objetos até 20 m — sem baixar o visual. Na aba ATUALIZAÇÃO o indicador agora diz “Servidor online” em verde ou “Servidor offline” em vermelho, sem texto técnico. Tudo da Beta2.22 continua: cabeça sem girar, lanterna de 10 minutos, pilha rápida +50%, travamento do convidado corrigido, voz pra todos, Walkie-Talkie completo, chat escrito rolável, histórico de salas de 10 minutos e Amém só no começo. Salvamentos, moedas, códigos e Walkie-Talkie permanente intactos.",
+  "title": "Abertura NOXIUM GAMES + Floresta e final cinematográfico: perseguição, armadilha que prende a criatura e porta final + itens da missão com destaque discreto",
+  "summary": "O 03:17 agora abre como produção da NOXIUM GAMES: tela preta com interferência, a logo oficial prateada surgindo com fumaça e som misterioso, o título 03:17 em clima de terror e o crédito CRIADO POR RENATO SOUSA, antes da transição suave pro menu. Uma vez por abertura do app e pulável com um toque. Sair do prédio não é mais o fim: ele persegue o grupo pela floresta de quatro, seguindo o rastro, e uma armadilha antiga de caça — fosso coberto e jaula que cai das copas — prende a criatura no trecho final. Prende, nunca mata: ele fica lutando contra as grades enquanto a porta final de ferro se abre. Todos os jogadores vivos precisam atravessar pra vir a transição pros créditos, com a recompensa da fuga de +100 moedas uma vez só. A floresta ganhou copas em camadas, árvores mortas emoldurando a trilha, samambaias, poças, cogumelos pálidos, postes com marca âmbar, feixes de luar, neblina baixa e sons de coruja e galhos quebrando — tudo instanciado/compartilhado, sem luz dinâmica nova. O item que a missão está pedindo agora — fusível, chave, cartão, módulo, lanterna ou o documento com a senha — ganha um contorno luminoso discreto amarelo/branco com brilho suave, pra achar sem percorrer a sala encostando em tudo. Só o alvo atual acende: item de missão futura não é revelado, nada acende atrás de parede e, quando alguém coleta, o destaque apaga pra equipe toda. Coletável comum visível (arma, pilhas, Walkie-Talkie e item largado/caído) acende de perto. Alcance de coleta maior: missão e documento a 2,6 m, coletável a 2,3 m e drop a 2,2 m, com nome e opção de interação ao olhar na direção. Sem luz dinâmica nova por item, pra não pesar no Android, e sem efeito exagerado que quebre o terror.",
   "image": "assets/menu-novo.jpg",
   "categories": {
     "novidades": [
+      "Identidade oficial NOXIUM GAMES: abertura cinematográfica com a logo do estúdio, interferência, fumaça, som misterioso gerado, título 03:17 e crédito CRIADO POR RENATO SOUSA, com transição suave pro menu. Pulável com um toque.",
+      "Floresta e final cinematográfico: sair do prédio não é mais o fim — ele persegue o grupo pela floresta de quatro, uma armadilha antiga (fosso e jaula que cai) prende a criatura no trecho final sem matar, a porta final se abre e todos os vivos precisam atravessar pra vir os créditos. Floresta mais densa e viva, com neblina, luar entre as copas, coruja e galhos quebrando.",
       "Monstro presente de verdade: nada de partida inteira vendo ele só duas vezes. Ele guarda memória das regiões onde houve barulho, porta aberta e objetivo avançado (com o tempo essa memória esfria), patrulha mais por lá e às vezes some pra outro andar sem avisar. Gerador ligado, senha errada no painel e grade chacoalhada ele sempre investiga, errando o ponto conforme a distância. O ciclo dele encurtou — patrulha, retorno e sumiço mais curtos, reaparição só no som bem mais rara no Médio — e quando ele investiga e não acha, fareja os esconderijos e ronda a mesma região antes de ir embora. Ele nunca nasce na sua frente: aparece fora da vista, no fim do corredor, e vem investigando. Barreira inicial, tempos de atordoamento e sumiço de 8 segundos depois de matar continuam os mesmos.",
       "Missões redistribuídas: a cada partida, chave do laboratório, fusível, chave da sala elétrica, módulo do leitor e os documentos com as senhas ficam em salas sorteadas dos três andares — Observação, Enfermaria, ala sul, Escritórios, Reuniões, Almoxarifado, Caldeira, Cisterna, Oficina e outras salas pouco usadas entram no caminho. Ninguém termina sem passar pelo 2º andar e pelo subsolo, e cada objetivo fica longe do anterior, sem maratona.",
       "Senhas novas a cada partida: gerador, Sala de Segurança (energia + senha) e Sala Elétrica (chave + senha) têm códigos de 4 dígitos diferentes a cada vez — o código antigo não vale mais. Cada senha está em um documento pelo prédio; depois de lido, fica anotada nos objetivos pra equipe toda. Errar faz bipe e pode atrair a criatura, mas nunca bloqueia a fechadura.",
@@ -52,12 +54,14 @@ var manifest=
       "Pegou do chão, foi pra mão: arma ou item de defesa largado entra equipado na hora, trocando com o que estava na mão sem perder nada — e o sinalizador aceso largado no chão dá pra pegar de volta, aceso pelo tempo que falta."
     ],
     "melhorias": [
+      "Visibilidade de itens: item da missão atual com contorno luminoso discreto e brilho suave, coletável comum acendendo de perto, sem atravessar parede, sem revelar item futuro e apagando pra equipe toda ao coletar; alcance de coleta maior, sem precisar encostar.",
       "Indicador do servidor mais claro: na aba ATUALIZAÇÃO agora aparece “Servidor online” em verde quando está tudo no ar e “Servidor offline” em vermelho quando está fora — sem texto técnico.",
       "Desempenho ao sair da sala: paredes por andar, revelação em fatias, pré-aquecimento sem vazar entre andares e resolução que reage mais rápido à queda de FPS.",
       "Desempenho: pacotes do multiplayer menores, estado só quando muda, voz mais leve e luzes de efeito sem travar o primeiro tiro/sinalizador.",
       "Pacotes do multiplayer menores e parceiro longe sem custar desenho nem animação."
     ],
     "correcoes": [
+      "Travamentos por área investigados: desenho duplicado ao sair do dormitório removido, oclusão por qualidade e sombra da lanterna no alcance útil — sem remover objetos do cenário.",
       "Verificação inteligente de itens: pegou o fusível antes da chave, a chave antes do fusível ou qualquer item de missão fora da ordem, o jogo reconhece na hora — objetivo nunca pede de novo item que já está na mochila da equipe. A reverificação acontece ao coletar, voltar a uma sala, interagir com mecanismo, abrir mochila/objetivos, renascer e sincronizar no multiplayer; item coletado cedo já aparece em CONCLUÍDOS.",
       "Reauditoria: Fácil com menos encontros e Médio sem buraco longo sem ver a criatura; painel de senha cabe inteiro na tela deitada do celular; sala multiplayer agora exige todo mundo na Beta2.23 ou mais nova (versão antiga recebe aviso pra atualizar, em vez de missão quebrada).",
       "Queda de FPS ao virar à direita saindo da sala inicial corrigida: o corredor leste agora é pré-aquecido em fatias durante a intro e a abertura da porta, objetos atrás de paredes a mais de 20 m não são desenhados e a sombra da lanterna só projeta objetos até 20 m — sem baixar o visual.",
@@ -91,6 +95,30 @@ var manifest=
     ]
   },
   "notes": [
+    {
+      "b": "Abertura NOXIUM GAMES:",
+      "t": " o jogo abre com a identidade oficial do estúdio — interferência, logo prateada com fumaça e som misterioso, título 03:17 e o crédito CRIADO POR RENATO SOUSA — antes de cair no menu. Uma vez por abertura do app, toque pra pular."
+    },
+    {
+      "b": "Final na floresta:",
+      "t": " ele persegue vocês pela trilha de quatro; a armadilha antiga prende ele na jaula (sem matar) e a porta final abre. Todos os vivos atravessam pra vir os créditos — quem caiu pode ser levantado, espectador e quem desconectou não travam a equipe. Recompensa da fuga +100 moedas, uma vez só."
+    },
+    {
+      "b": "Item da missão visível:",
+      "t": " o alvo atual ganha contorno luminoso discreto amarelo/branco e brilho suave; coletável comum acende de perto. Nada acende atrás de parede nem revela item futuro, e coletou, apaga pra equipe toda. Coleta a 2,6 m na missão/documento, 2,3 m em coletável e 2,2 m em drop — sem encostar no objeto."
+    },
+    {
+      "b": "Corredor da parede ELE ESCUTA leve:",
+      "t": " objetos das salas atrás da parede não desenham mais nessa vista (desenhos estimados de ~490 pra ~165 no Médio), sombra da lanterna sem projetor atrás de parede e decals/papéis só do andar atual. Sem remover detalhe nenhum."
+    },
+    {
+      "b": "Virar a câmera sem tranco:",
+      "t": " o desenho duplicado do pré-aquecimento do corredor leste saiu do gameplay; objetos atrás de parede saem do desenho mais cedo por qualidade e a sombra da lanterna projeta só o alcance útil. Nenhum objeto ou detalhe foi removido."
+    },
+    {
+      "b": "Menos custo contínuo:",
+      "t": " áudio reutiliza um buffer de ruído único, interação é varrida por distância, móveis animados param de recompor matriz, gamepad ausente não custa por quadro e o grão de filme pausa no Leve."
+    },
     {
       "b": "Morreu no co-op, itens caem:",
       "t": " tudo que você carregava — cura, munição, pilhas, armas, lanterna, chaves, fusível, cartão e módulo — fica no chão onde você morreu, pra equipe recolher item a item. Item de missão caído não conta como possuído até alguém pegar de volta, e o objetivo aponta recuperar onde caiu. Moedas nunca caem: saldo intacto, sem desconto e ninguém recolhe moeda de outro. Espectador continua com lanterna infinita; ao respawnar vale a regra normal. Solo não muda."
@@ -230,9 +258,9 @@ var manifest=
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.23.apk",
+    "apkFileName": "0317-Beta2.25.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.23.zip",
+    "zipFileName": "03-17-Beta2.25.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -278,9 +306,24 @@ var manifest=
     "assets/icons/pistola.webp",
     "assets/icons/remedio.webp",
     "assets/icons/sinalizador.webp",
-    "assets/icons/tranqGun.webp"
+    "assets/icons/tranqGun.webp",
+    "assets/noxium-games.jpg"
   ],
   "history": [
+    {
+      "version": "Beta2.25",
+      "releasedAt": "2026-12-30",
+      "title": "Abertura NOXIUM GAMES + Floresta e final cinematográfico: perseguição, armadilha que prende a criatura e porta final + itens da missão com destaque discreto",
+      "image": "assets/menu-novo.jpg",
+      "summary": "O 03:17 agora abre como produção da NOXIUM GAMES: tela preta com interferência, a logo oficial prateada surgindo com fumaça e som misterioso, o título 03:17 em clima de terror e o crédito CRIADO POR RENATO SOUSA, antes da transição suave pro menu. Uma vez por abertura do app e pulável com um toque. Sair do prédio não é mais o fim: ele persegue o grupo pela floresta de quatro, seguindo o rastro, e uma armadilha antiga de caça — fosso coberto e jaula que cai das copas — prende a criatura no trecho final. Prende, nunca mata: ele fica lutando contra as grades enquanto a porta final de ferro se abre. Todos os jogadores vivos precisam atravessar pra vir a transição pros créditos, com a recompensa da fuga de +100 moedas uma vez só. A floresta ganhou copas em camadas, árvores mortas emoldurando a trilha, samambaias, poças, cogumelos pálidos, postes com marca âmbar, feixes de luar, neblina baixa e sons de coruja e galhos quebrando — tudo instanciado/compartilhado, sem luz dinâmica nova. O item que a missão está pedindo agora — fusível, chave, cartão, módulo, lanterna ou o documento com a senha — ganha um contorno luminoso discreto amarelo/branco com brilho suave, pra achar sem percorrer a sala encostando em tudo. Só o alvo atual acende: item de missão futura não é revelado, nada acende atrás de parede e, quando alguém coleta, o destaque apaga pra equipe toda. Coletável comum visível (arma, pilhas, Walkie-Talkie e item largado/caído) acende de perto. Alcance de coleta maior: missão e documento a 2,6 m, coletável a 2,3 m e drop a 2,2 m, com nome e opção de interação ao olhar na direção. Sem luz dinâmica nova por item, pra não pesar no Android, e sem efeito exagerado que quebre o terror."
+    },
+    {
+      "version": "Beta2.24",
+      "releasedAt": "2026-12-30",
+      "title": "Correção de travamentos por área: virar a câmera sem tranco, objetos atrás de parede fora do desenho mais cedo e menos custo contínuo no Android",
+      "image": "assets/menu-novo.jpg",
+      "summary": "Investigação dos travamentos ao entrar em áreas cheias de objetos e virar a câmera, principalmente pra direita saindo do dormitório. Achado principal: durante o jogo, o pré-aquecimento do corredor leste desenhava a cena inteira uma segunda vez a cada poucos quadros — esse desenho duplicado saiu do gameplay e ficou só na intro. Objetos atrás de parede agora saem do desenho a partir de 14 m no Médio (antes 20 m) e a sombra da lanterna projeta até 14 m no Médio, sem remover nenhum objeto ou detalhe do cenário. Também caiu custo contínuo: um único buffer de ruído de áudio reutilizado em vez de criar um novo a cada passo/efeito, interação varrida por distância antes de testar condições, gavetas/estante sem recompor matriz pra sempre, sem consulta de gamepad quando não há controle e grão de filme parado no Leve. Multiplayer, solo, salvamentos, moedas, códigos e sistema de atualizações intactos. FPS real só o teste no aparelho confirma."
+    },
     {
       "version": "Beta2.23",
       "releasedAt": "2026-12-29",
@@ -824,10 +867,11 @@ var manifest=
       "assets/icons/pistola.webp",
       "assets/icons/remedio.webp",
       "assets/icons/sinalizador.webp",
-      "assets/icons/tranqGun.webp"
+      "assets/icons/tranqGun.webp",
+      "assets/noxium-games.jpg"
     ],
     "fileHashes": {
-      "index.html": "75d6c6cd80a438a823d8f25a225bfff459b9cc760af1adc9d43994ab821e7612",
+      "index.html": "39cd933cd5193d8aec7551f5644f2afc9ed033fdb9392e1c3f3012088f98be32",
       "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -864,16 +908,17 @@ var manifest=
       "assets/icons/pistola.webp": "4858ceafef318030c3e5d1f372163e79ee1d2454f7484653307303fc28cf7fbf",
       "assets/icons/remedio.webp": "7a3df04d48fe9fec95a9a76b42010fd8a79cf98259341e68a69a34eb2aa4d8f4",
       "assets/icons/sinalizador.webp": "286fe8296cfd011ec4d2c57af93249e16efb55891cf4b2c771364cc22d1d961b",
-      "assets/icons/tranqGun.webp": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780"
+      "assets/icons/tranqGun.webp": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780",
+      "assets/noxium-games.jpg": "56fda71fdf015be529602a3a8537dfd09f548056ffcb69a8a943572d9c6dabe0"
     },
-    "totalBytes": 13300734,
+    "totalBytes": 13394800,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "75d6c6cd80a438a823d8f25a225bfff459b9cc760af1adc9d43994ab821e7612",
+    "index.html": "39cd933cd5193d8aec7551f5644f2afc9ed033fdb9392e1c3f3012088f98be32",
     "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -910,7 +955,8 @@ var manifest=
     "assets/icons/pistola.webp": "4858ceafef318030c3e5d1f372163e79ee1d2454f7484653307303fc28cf7fbf",
     "assets/icons/remedio.webp": "7a3df04d48fe9fec95a9a76b42010fd8a79cf98259341e68a69a34eb2aa4d8f4",
     "assets/icons/sinalizador.webp": "286fe8296cfd011ec4d2c57af93249e16efb55891cf4b2c771364cc22d1d961b",
-    "assets/icons/tranqGun.webp": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780"
+    "assets/icons/tranqGun.webp": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780",
+    "assets/noxium-games.jpg": "56fda71fdf015be529602a3a8537dfd09f548056ffcb69a8a943572d9c6dabe0"
   },
   "multiplayer": {
     "revision": 3,
@@ -967,6 +1013,10 @@ var manifest=
     "wss": true
   },
   "highlights": [
+    "Identidade oficial NOXIUM GAMES: abertura cinematográfica com a logo do estúdio, interferência, fumaça, som misterioso gerado, título 03:17 e crédito CRIADO POR RENATO SOUSA, com transição suave pro menu. Pulável com um toque.",
+    "Floresta e final cinematográfico: sair do prédio não é mais o fim — ele persegue o grupo pela floresta de quatro, uma armadilha antiga (fosso e jaula que cai) prende a criatura no trecho final sem matar, a porta final se abre e todos os vivos precisam atravessar pra vir os créditos. Floresta mais densa e viva, com neblina, luar entre as copas, coruja e galhos quebrando.",
+    "Visibilidade de itens: item da missão atual com contorno luminoso discreto e brilho suave, coletável comum acendendo de perto, sem atravessar parede, sem revelar item futuro e apagando pra equipe toda ao coletar; alcance de coleta maior, sem precisar encostar.",
+    "Travamentos por área investigados: desenho duplicado ao sair do dormitório removido, oclusão por qualidade e sombra da lanterna no alcance útil — sem remover objetos do cenário.",
     "Drop de itens ao morrer no multiplayer: morreu de verdade no co-op, tudo que carregava cai no local da morte — consumíveis e munição em pilhas por tipo (pega o que cabe na mochila, o resto fica), armas achadas, ferramenta, lanterna, chaves, fusível, cartão de acesso e módulo do leitor. A equipe vê os mesmos itens, o anfitrião arbitra a coleta pra ninguém duplicar nem pegar o mesmo item ao mesmo tempo, e os itens continuam lá mesmo se quem morreu sair da partida. Item de missão no chão não conta como possuído: o objetivo volta a pedir recuperar onde caiu e só avança quando alguém recolhe. Moedas protegidas: nunca caem, saldo intacto antes/depois da morte e da reconexão, sem desconto e sem ninguém recolher moeda de outro. Espectador mantém a lanterna infinita mesmo com a lanterna caída; ao respawnar na sala inicial vale a regra normal. Item permanente da loja e kit de classe não caem nem se perdem; walkie achado não cai porque o rádio coletivo já é da equipe. Solo intacto.",
     "Verificação inteligente de itens: pegou o fusível antes da chave, a chave antes do fusível ou qualquer item de missão fora da ordem, o jogo reconhece na hora — objetivo nunca pede de novo item que já está na mochila da equipe. A reverificação acontece ao coletar, voltar a uma sala, interagir com mecanismo, abrir mochila/objetivos, renascer e sincronizar no multiplayer; item coletado cedo já aparece em CONCLUÍDOS.",
     "Monstro presente de verdade: nada de partida inteira vendo ele só duas vezes. Ele guarda memória das regiões onde houve barulho, porta aberta e objetivo avançado (com o tempo essa memória esfria), patrulha mais por lá e às vezes some pra outro andar sem avisar. Gerador ligado, senha errada no painel e grade chacoalhada ele sempre investiga, errando o ponto conforme a distância. O ciclo dele encurtou — patrulha, retorno e sumiço mais curtos, reaparição só no som bem mais rara no Médio — e quando ele investiga e não acha, fareja os esconderijos e ronda a mesma região antes de ir embora. Ele nunca nasce na sua frente: aparece fora da vista, no fim do corredor, e vem investigando. Barreira inicial, tempos de atordoamento e sumiço de 8 segundos depois de matar continuam os mesmos.",
