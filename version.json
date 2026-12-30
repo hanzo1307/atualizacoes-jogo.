@@ -1,13 +1,13 @@
 {
   "game": "03:17",
-  "version": "Beta2.25",
-  "versionCode": 58,
-  "preparedAt": "2026-12-30T13:40:00-03:00",
+  "version": "Beta2.28",
+  "versionCode": 61,
+  "preparedAt": "2026-12-30T14:30:00-03:00",
   "entry": "index.html",
   "basePath": ".",
   "optimization": {
     "indexHtmlBeforeBytes": 84933369,
-    "indexHtmlAfterBytes": 2501210,
+    "indexHtmlAfterBytes": 2536279,
     "embeddedDataUrisRemoved": 168,
     "uniqueAssetsExternalized": 23,
     "note": "Assets extraídos sem perda (bytes idênticos, SHA-256 conferidos); referências restauradas para caminhos relativos assets/ originais.",
@@ -93,13 +93,13 @@
     },
     {
       "path": "assets/manifesto.js",
-      "sizeBytes": 98086,
-      "sha256": "8207488320518975aa2a88bced51ecd5c1530fb526e591ae553fc754b2ef3e11"
+      "sizeBytes": 104402,
+      "sha256": "e68c0c6e03cb844d3421af9b32ab4aad72ca3c7a61c5cdd9ba12161f35a78d8c"
     },
     {
       "path": "assets/manifesto.json",
-      "sizeBytes": 97939,
-      "sha256": "a8b022da3658f4155c1c3f66bd0730f709d62560e41b26515c52632af03b8efa"
+      "sizeBytes": 104255,
+      "sha256": "3994a42618822adde88b40c608c730907a569cfefc73b91e8c88345e5f708e9b"
     },
     {
       "path": "assets/menu-corredor.webp",
@@ -153,18 +153,18 @@
     },
     {
       "path": "assets/update.js",
-      "sizeBytes": 98086,
-      "sha256": "8207488320518975aa2a88bced51ecd5c1530fb526e591ae553fc754b2ef3e11"
+      "sizeBytes": 104402,
+      "sha256": "e68c0c6e03cb844d3421af9b32ab4aad72ca3c7a61c5cdd9ba12161f35a78d8c"
     },
     {
       "path": "assets/update.json",
-      "sizeBytes": 97939,
-      "sha256": "a8b022da3658f4155c1c3f66bd0730f709d62560e41b26515c52632af03b8efa"
+      "sizeBytes": 104255,
+      "sha256": "3994a42618822adde88b40c608c730907a569cfefc73b91e8c88345e5f708e9b"
     },
     {
       "path": "index.html",
-      "sizeBytes": 2501210,
-      "sha256": "39cd933cd5193d8aec7551f5644f2afc9ed033fdb9392e1c3f3012088f98be32"
+      "sizeBytes": 2536279,
+      "sha256": "4364be92b90c80e8fd5b090603055d8edd7ea5bb81fe6f0e825404f83bdefb5d"
     },
     {
       "path": "assets/rato-guincho.mp3",
@@ -247,7 +247,7 @@
       "sha256": "56fda71fdf015be529602a3a8537dfd09f548056ffcb69a8a943572d9c6dabe0"
     }
   ],
-  "totalBytes": 13786850,
+  "totalBytes": 13847183,
   "fileCount": 44,
   "updateServer": {
     "primaryBase": "https://raw.githubusercontent.com/hanzo1307/atualizacoes-jogo./main/",
