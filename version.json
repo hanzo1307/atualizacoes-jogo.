@@ -94,12 +94,12 @@
     {
       "path": "assets/manifesto.js",
       "sizeBytes": 104402,
-      "sha256": "e68c0c6e03cb844d3421af9b32ab4aad72ca3c7a61c5cdd9ba12161f35a78d8c"
+      "sha256": "1b82c28580e8080574d98fb9152ec8bb98571ad5a6d4306756c723375ca770c8"
     },
     {
       "path": "assets/manifesto.json",
       "sizeBytes": 104255,
-      "sha256": "3994a42618822adde88b40c608c730907a569cfefc73b91e8c88345e5f708e9b"
+      "sha256": "dd6e7c61f542d9675f0f4717ae8bf151c9af8a444152a144b511b43893d67624"
     },
     {
       "path": "assets/menu-corredor.webp",
@@ -154,12 +154,12 @@
     {
       "path": "assets/update.js",
       "sizeBytes": 104402,
-      "sha256": "e68c0c6e03cb844d3421af9b32ab4aad72ca3c7a61c5cdd9ba12161f35a78d8c"
+      "sha256": "1b82c28580e8080574d98fb9152ec8bb98571ad5a6d4306756c723375ca770c8"
     },
     {
       "path": "assets/update.json",
       "sizeBytes": 104255,
-      "sha256": "3994a42618822adde88b40c608c730907a569cfefc73b91e8c88345e5f708e9b"
+      "sha256": "dd6e7c61f542d9675f0f4717ae8bf151c9af8a444152a144b511b43893d67624"
     },
     {
       "path": "index.html",
