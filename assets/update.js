@@ -1,19 +1,20 @@
-/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.29).
+/* Manifesto do servidor de atualizacao do 03:17 (Beta 2.31).
    Manter igual ao update.json/manifesto.json. */
 (function(){
 var manifest=
 {
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.29",
-  "versionCode": 62,
-  "releasedAt": "2026-12-30",
+  "latestVersion": "Beta2.31",
+  "versionCode": 64,
+  "releasedAt": "2026-12-31",
   "mandatory": false,
-  "title": "Itens de progressão visíveis e tábuas apoiadas",
-  "summary": "Correção prioritária: os itens essenciais da campanha voltaram a aparecer na sala certa. A causa era o congelamento de matrizes da otimização: o ponto de coleta mudava pra sala sorteada, mas o desenho do item ficava na sala original. Agora lanterna, chaves, fusível, cartão, módulo e documentos de senha ficam fora do culling/oclusão, acompanham a sala sorteada com destaque e são reverificados a cada atualização de objetivo — sem duplicar, sem ressuscitar item coletado e sem pedir de novo item que já está com a equipe. Tábuas das barricadas encostadas na folha com pregos, e móveis/objetos flutuando apoiados: gaveteiro, pallet, encostos, pedestal, banquinho, escada de mão, colchão encostado, caixa inclinada, mala, caixa empilhada, garrafa do bebedouro e pernas do carrinho médico. Inspecao completa do mapa: a textura da parede nao estica mais (UV em aspecto quadrado, 1024px, normal de mundo), decal nao atravessa cartaz, grafite nem placa de protecao, manchas do subsolo encostaram na parede, barricada encostou na porta, pisos ganharam hierarquia sem z-fighting nem movel enterrado, cano nao fura viga nem estica ferrugem por 40 m e nada atravessa o chao. Sem remover detalhe, sem baixar qualidade. Auditoria completa de desempenho sem tirar nada do jogo: nenhum objeto removido, nenhuma textura reduzida, iluminação e atmosfera intactas. Portas, batentes, placas e avisos continuam sem pop-in, mas agora são desenhados agrupados por material e setor — na vista do corredor ELE ESCUTA os desenhos caíram de ~800 para ~340 por quadro. O culling varre só o andar atual, a colisão e a rota do monstro não varrem mais o mapa inteiro, o solo não paga as luzes de parceiro apagadas e vazamentos de memória de itens largados/sinalizadores foram fechados. Escadas e troca de andar sem descarregar o mapa. Portas e placas sem pop-in: folha, batente, soleira, leitor de trava, barricada, elevador, placas de sala, quadros AVISOS, placa SAÍDA e a pichação ELE ESCUTA não somem mais ao virar a câmera nem ao abrir porta — são importantes e agora revelam antes de entrar na vista. O corredor continua leve sem desenhar o prédio todo atrás da parede: varredura de culling menor por quadro, decals/papéis/entulho por setor, sombra da lanterna no alcance útil e oclusão recalibrada por qualidade. O 03:17 agora abre como produção da NOXIUM GAMES: tela preta com interferência, a logo oficial prateada surgindo com fumaça e som misterioso, o título 03:17 em clima de terror e o crédito CRIADO POR RENATO SOUSA, antes da transição suave pro menu. Uma vez por abertura do app e pulável com um toque. Sair do prédio não é mais o fim: ele persegue o grupo pela floresta de quatro, seguindo o rastro, e uma armadilha antiga de caça — fosso coberto e jaula que cai das copas — prende a criatura no trecho final. Prende, nunca mata: ele fica lutando contra as grades enquanto a porta final de ferro se abre. Todos os jogadores vivos precisam atravessar pra vir a transição pros créditos, com a recompensa da fuga de +100 moedas uma vez só. A floresta ganhou copas em camadas, árvores mortas emoldurando a trilha, samambaias, poças, cogumelos pálidos, postes com marca âmbar, feixes de luar, neblina baixa e sons de coruja e galhos quebrando — tudo instanciado/compartilhado, sem luz dinâmica nova. O item que a missão está pedindo agora — fusível, chave, cartão, módulo, lanterna ou o documento com a senha — ganha um contorno luminoso discreto amarelo/branco com brilho suave, pra achar sem percorrer a sala encostando em tudo. Só o alvo atual acende: item de missão futura não é revelado, nada acende atrás de parede e, quando alguém coleta, o destaque apaga pra equipe toda. Coletável comum visível (arma, pilhas, Walkie-Talkie e item largado/caído) acende de perto. Alcance de coleta maior: missão e documento a 2,6 m, coletável a 2,3 m e drop a 2,2 m, com nome e opção de interação ao olhar na direção. Sem luz dinâmica nova por item, pra não pesar no Android, e sem efeito exagerado que quebre o terror.",
+  "title": "Loja nova, MEUS EQUIPAMENTOS e preparação",
+  "summary": "Loja reformulada: toda compra pede confirmação visual e mostra COMPRA REALIZADA com o saldo atualizado na hora; permanente e sobrevivente ficam COMPRADO e nunca são cobrados de novo. Nova aba MEUS EQUIPAMENTOS com tudo que você já comprou, separado em armas, equipamentos e sobreviventes, com nome, imagem, descrição e equipar/desequipar. Antes de acordar, a tela de PREPARAÇÃO mostra os 6 espaços: equipado da loja entra na partida e é usado nela; desequipado continua guardado pra outra partida. No multiplayer cada jogador tem o próprio inventário, moedas e equipamentos; só sincroniza o sobrevivente equipado e o Walkie-Talkie permanente equipado. Permanente nunca se perde ao sair ou morrer. Correcao das tabuas brancas atravessando o corredor: era a placa de protecao do corredor atravessando a folha de 6 portas e a grade, com material metalico estourando branco na lanterna. Vaos recentrados nas portas reais, material fosco, barricadas voltam a sumir ao destrancar e a grade do subsolo volta a subir visualmente. Desempenho com abordagem nova: preset Medio leve de verdade (resolucao, sombra 512, menos luzes no shader) e governador adaptativo pelo FPS real medido no aparelho, que corta resolucao/sombra/grao/vinheta/cone/poeira em niveis quando o FPS cai, sem tocar em portas, placas, texturas ou objetos. Criterio de sucesso e o teste no aparelho, sem promessa de FPS. Arma de fogo na Sala de Segurança: faz sentido sala de segurança guardar arma de verdade. Continuam 2 itens visíveis garantidos, mas um deles pode virar pistola, escopeta ou arma de tranquilizantes, já com munição. Chance por dificuldade: Fácil 40% (pistola 16%, escopeta 12%, tranquilizante 12%), Médio 35% (15/10/10), Difícil 30% (13/8,5/8,5) e HARD 25% (11/7/7). O conjunto garantido escondido nos caches não muda; se a mesma arma também estiver num cache, a segunda vira munição. No multiplayer o anfitrião sorteia e todo mundo vê a mesma sala. Correção prioritária: os itens essenciais da campanha voltaram a aparecer na sala certa. A causa era o congelamento de matrizes da otimização: o ponto de coleta mudava pra sala sorteada, mas o desenho do item ficava na sala original. Agora lanterna, chaves, fusível, cartão, módulo e documentos de senha ficam fora do culling/oclusão, acompanham a sala sorteada com destaque e são reverificados a cada atualização de objetivo — sem duplicar, sem ressuscitar item coletado e sem pedir de novo item que já está com a equipe. Tábuas das barricadas encostadas na folha com pregos, e móveis/objetos flutuando apoiados: gaveteiro, pallet, encostos, pedestal, banquinho, escada de mão, colchão encostado, caixa inclinada, mala, caixa empilhada, garrafa do bebedouro e pernas do carrinho médico. Inspecao completa do mapa: a textura da parede nao estica mais (UV em aspecto quadrado, 1024px, normal de mundo), decal nao atravessa cartaz, grafite nem placa de protecao, manchas do subsolo encostaram na parede, barricada encostou na porta, pisos ganharam hierarquia sem z-fighting nem movel enterrado, cano nao fura viga nem estica ferrugem por 40 m e nada atravessa o chao. Sem remover detalhe, sem baixar qualidade. Auditoria completa de desempenho sem tirar nada do jogo: nenhum objeto removido, nenhuma textura reduzida, iluminação e atmosfera intactas. Portas, batentes, placas e avisos continuam sem pop-in, mas agora são desenhados agrupados por material e setor — na vista do corredor ELE ESCUTA os desenhos caíram de ~800 para ~340 por quadro. O culling varre só o andar atual, a colisão e a rota do monstro não varrem mais o mapa inteiro, o solo não paga as luzes de parceiro apagadas e vazamentos de memória de itens largados/sinalizadores foram fechados. Escadas e troca de andar sem descarregar o mapa. Portas e placas sem pop-in: folha, batente, soleira, leitor de trava, barricada, elevador, placas de sala, quadros AVISOS, placa SAÍDA e a pichação ELE ESCUTA não somem mais ao virar a câmera nem ao abrir porta — são importantes e agora revelam antes de entrar na vista. O corredor continua leve sem desenhar o prédio todo atrás da parede: varredura de culling menor por quadro, decals/papéis/entulho por setor, sombra da lanterna no alcance útil e oclusão recalibrada por qualidade. O 03:17 agora abre como produção da NOXIUM GAMES: tela preta com interferência, a logo oficial prateada surgindo com fumaça e som misterioso, o título 03:17 em clima de terror e o crédito CRIADO POR RENATO SOUSA, antes da transição suave pro menu. Uma vez por abertura do app e pulável com um toque. Sair do prédio não é mais o fim: ele persegue o grupo pela floresta de quatro, seguindo o rastro, e uma armadilha antiga de caça — fosso coberto e jaula que cai das copas — prende a criatura no trecho final. Prende, nunca mata: ele fica lutando contra as grades enquanto a porta final de ferro se abre. Todos os jogadores vivos precisam atravessar pra vir a transição pros créditos, com a recompensa da fuga de +100 moedas uma vez só. A floresta ganhou copas em camadas, árvores mortas emoldurando a trilha, samambaias, poças, cogumelos pálidos, postes com marca âmbar, feixes de luar, neblina baixa e sons de coruja e galhos quebrando — tudo instanciado/compartilhado, sem luz dinâmica nova. O item que a missão está pedindo agora — fusível, chave, cartão, módulo, lanterna ou o documento com a senha — ganha um contorno luminoso discreto amarelo/branco com brilho suave, pra achar sem percorrer a sala encostando em tudo. Só o alvo atual acende: item de missão futura não é revelado, nada acende atrás de parede e, quando alguém coleta, o destaque apaga pra equipe toda. Coletável comum visível (arma, pilhas, Walkie-Talkie e item largado/caído) acende de perto. Alcance de coleta maior: missão e documento a 2,6 m, coletável a 2,3 m e drop a 2,2 m, com nome e opção de interação ao olhar na direção. Sem luz dinâmica nova por item, pra não pesar no Android, e sem efeito exagerado que quebre o terror.",
   "image": "assets/menu-novo.jpg",
   "categories": {
     "novidades": [
+      "MEUS EQUIPAMENTOS e tela de preparação: compre com confirmação, equipe o que vai levar e guarde o resto pra outra partida.",
       "Identidade oficial NOXIUM GAMES: abertura cinematográfica com a logo do estúdio, interferência, fumaça, som misterioso gerado, título 03:17 e crédito CRIADO POR RENATO SOUSA, com transição suave pro menu. Pulável com um toque.",
       "Floresta e final cinematográfico: sair do prédio não é mais o fim — ele persegue o grupo pela floresta de quatro, uma armadilha antiga (fosso e jaula que cai) prende a criatura no trecho final sem matar, a porta final se abre e todos os vivos precisam atravessar pra vir os créditos. Floresta mais densa e viva, com neblina, luar entre as copas, coruja e galhos quebrando.",
       "Monstro presente de verdade: nada de partida inteira vendo ele só duas vezes. Ele guarda memória das regiões onde houve barulho, porta aberta e objetivo avançado (com o tempo essa memória esfria), patrulha mais por lá e às vezes some pra outro andar sem avisar. Gerador ligado, senha errada no painel e grade chacoalhada ele sempre investiga, errando o ponto conforme a distância. O ciclo dele encurtou — patrulha, retorno e sumiço mais curtos, reaparição só no som bem mais rara no Médio — e quando ele investiga e não acha, fareja os esconderijos e ronda a mesma região antes de ir embora. Ele nunca nasce na sua frente: aparece fora da vista, no fim do corredor, e vem investigando. Barreira inicial, tempos de atordoamento e sumiço de 8 segundos depois de matar continuam os mesmos.",
@@ -99,6 +100,14 @@ var manifest=
     ]
   },
   "notes": [
+    {
+      "b": "Loja e equipamentos:",
+      "t": " confirmação e sucesso em toda compra, saldo na hora, aba MEUS EQUIPAMENTOS (armas/equipamentos/sobreviventes) e tela de preparação com 6 espaços antes da partida, no solo e no lobby. Desequipado fica guardado; permanente nunca se perde."
+    },
+    {
+      "b": "Arma de fogo na Segurança:",
+      "t": " 2 itens visíveis garantidos; um pode ser pistola, escopeta ou tranquilizante com munição. Fácil 40%, Médio 35%, Difícil 30%, HARD 25%. Caches garantidos intactos e sorteio sincronizado pelo anfitrião."
+    },
     {
       "b": "Itens de progressão visíveis:",
       "t": " chave, fusível, cartão, módulo, lanterna e documento de senha aparecem na sala indicada pelo objetivo, com o destaque da missão. Coletou, some pra equipe; já está na mochila, o objetivo reconhece em qualquer ordem."
@@ -278,9 +287,9 @@ var manifest=
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.29.apk",
+    "apkFileName": "0317-Beta2.31.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.29.zip",
+    "zipFileName": "03-17-Beta2.31.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -330,6 +339,20 @@ var manifest=
     "assets/noxium-games.jpg"
   ],
   "history": [
+    {
+      "version": "Beta2.31",
+      "releasedAt": "2026-12-31",
+      "title": "Loja nova, MEUS EQUIPAMENTOS e preparação",
+      "image": "assets/menu-novo.jpg",
+      "summary": "Loja reformulada: toda compra pede confirmação visual e mostra COMPRA REALIZADA com o saldo atualizado na hora; permanente e sobrevivente ficam COMPRADO e nunca são cobrados de novo. Nova aba MEUS EQUIPAMENTOS com tudo que você já comprou, separado em armas, equipamentos e sobreviventes, com nome, imagem, descrição e equipar/desequipar. Antes de acordar, a tela de PREPARAÇÃO mostra os 6 espaços: equipado da loja entra na partida e é usado nela; desequipado continua guardado pra outra partida. No multiplayer cada jogador tem o próprio inventário, moedas e equipamentos; só sincroniza o sobrevivente equipado e o Walkie-Talkie permanente equipado. Permanente nunca se perde ao sair ou morrer."
+    },
+    {
+      "version": "Beta2.30",
+      "releasedAt": "2026-12-30",
+      "title": "Arma de fogo pode nascer na Sala de Segurança",
+      "image": "assets/menu-novo.jpg",
+      "summary": "Arma de fogo na Sala de Segurança: faz sentido sala de segurança guardar arma de verdade. Continuam 2 itens visíveis garantidos, mas um deles pode virar pistola, escopeta ou arma de tranquilizantes, já com munição. Chance por dificuldade: Fácil 40% (pistola 16%, escopeta 12%, tranquilizante 12%), Médio 35% (15/10/10), Difícil 30% (13/8,5/8,5) e HARD 25% (11/7/7). O conjunto garantido escondido nos caches não muda; se a mesma arma também estiver num cache, a segunda vira munição. No multiplayer o anfitrião sorteia e todo mundo vê a mesma sala."
+    },
     {
       "version": "Beta2.29",
       "releasedAt": "2026-12-30",
@@ -917,7 +940,7 @@ var manifest=
       "assets/noxium-games.jpg"
     ],
     "fileHashes": {
-      "index.html": "230708a16ed14b9f636b80c9b4da5435729d6b4ed35d97d6c8609c5fe765075e",
+      "index.html": "8b5e800851c9517afdbaef7a9318d0719617e9fb026f36b4cf6de97c9d757b8c",
       "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -957,14 +980,14 @@ var manifest=
       "assets/icons/tranqGun.webp": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780",
       "assets/noxium-games.jpg": "56fda71fdf015be529602a3a8537dfd09f548056ffcb69a8a943572d9c6dabe0"
     },
-    "totalBytes": 13436844,
+    "totalBytes": 13474083,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "230708a16ed14b9f636b80c9b4da5435729d6b4ed35d97d6c8609c5fe765075e",
+    "index.html": "8b5e800851c9517afdbaef7a9318d0719617e9fb026f36b4cf6de97c9d757b8c",
     "assets/amem-final.mp3": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/amem-sussurro.mp3": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
@@ -1059,6 +1082,8 @@ var manifest=
     "wss": true
   },
   "highlights": [
+    "Loja reformulada: toda compra pede confirmação visual e mostra COMPRA REALIZADA com o saldo atualizado na hora; permanente e sobrevivente ficam COMPRADO e nunca são cobrados de novo. Nova aba MEUS EQUIPAMENTOS com tudo que você já comprou, separado em armas, equipamentos e sobreviventes, com nome, imagem, descrição e equipar/desequipar. Antes de acordar, a tela de PREPARAÇÃO mostra os 6 espaços: equipado da loja entra na partida e é usado nela; desequipado continua guardado pra outra partida. No multiplayer cada jogador tem o próprio inventário, moedas e equipamentos; só sincroniza o sobrevivente equipado e o Walkie-Talkie permanente equipado. Permanente nunca se perde ao sair ou morrer.",
+    "Arma de fogo na Sala de Segurança: faz sentido sala de segurança guardar arma de verdade. Continuam 2 itens visíveis garantidos, mas um deles pode virar pistola, escopeta ou arma de tranquilizantes, já com munição. Chance por dificuldade: Fácil 40% (pistola 16%, escopeta 12%, tranquilizante 12%), Médio 35% (15/10/10), Difícil 30% (13/8,5/8,5) e HARD 25% (11/7/7). O conjunto garantido escondido nos caches não muda; se a mesma arma também estiver num cache, a segunda vira munição. No multiplayer o anfitrião sorteia e todo mundo vê a mesma sala.",
     "Itens de progressão visíveis: lanterna, chaves, fusível, cartão, módulo e documentos com senha aparecem na sala sorteada da partida, com destaque da missão atual — corrigido o desenho que ficava na sala original enquanto a coleta ia pra sala certa. Item coletado não volta, item com a equipe não é pedido de novo e vale solo e multiplayer.",
     "Tábuas e objetos apoiados: barricadas encostadas na folha com pregos e móveis flutuando corrigidos nos andares — gaveteiro, pallet, encostos de cadeira/banco, pedestal de mesa, banquinho, escada de mão, colchão, caixa inclinada e carrinho médico com pernas até as rodas.",
     "Inspecao completa do mapa: a textura da parede nao estica mais (UV em aspecto quadrado, 1024px, normal de mundo), decal nao atravessa cartaz, grafite nem placa de protecao, manchas do subsolo encostaram na parede, barricada encostou na porta, pisos ganharam hierarquia sem z-fighting nem movel enterrado, cano nao fura viga nem estica ferrugem por 40 m e nada atravessa o chao. Sem remover detalhe, sem baixar qualidade.",
