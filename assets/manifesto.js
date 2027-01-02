@@ -5,12 +5,12 @@
 var manifest = {
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.35",
-  "versionCode": 68,
+  "latestVersion": "Beta2.36",
+  "versionCode": 69,
   "releasedAt": "2027-01-02",
   "mandatory": false,
-  "title": "Esqueleto no monstro, personagens vivos e correções da auditoria",
-  "summary": "Monstro com esqueleto de verdade: 17 ossos e animações de patrulha em pé, perseguição de quatro, farejar agachado, atordoado, desabar, levantar, atacar e rugir — mesma forma do modelo, olhos presos na cabeça. Sobreviventes agacham dobrando joelho com pé plantado e viram a cabeça antes do tronco no multiplayer. Tábuas do corredor fora das passagens, loja com confirmação e tela de preparação, e as correções da auditoria da Beta2.33: versão exibida certa, manifesto de atualização válido e pacote completo.",
+  "title": "Analógico, piscadas pretas e preparação legível",
+  "summary": "Correção do teste no Moto g34: analógico virtual não é mais roubado por segundo dedo nem trava em toque cancelado; governador de FPS não oscila nem recompila sombra em partida, reduzindo as piscadas pretas; tela de preparação reformulada com resumo grande do que você leva, slots com nome e cartões legíveis. Sobrevivente e Walkie-Talkie permanente não ocupam os 6 espaços de itens da loja.",
   "image": "assets/menu-novo.jpg",
   "categories": {
     "novidades": [
@@ -31,46 +31,9 @@ var manifest = {
     ]
   },
   "notes": [
-    {
-      "b": "Monstro mais limpo:",
-      "t": " pesos do esqueleto refeitos — esticamento do pelo na perseguição caiu de 7,5x para 3,0x no pior ponto."
-    },
-    {
-      "b": "Rotas honestas:",
-      "t": " o sorteio de objetivos não atalha mais pelo subsolo sem energia."
-    },
-    {
-      "b": "Recarga que volta:",
-      "t": " se trocar de arma na hora do tiro, a recarga automática retoma quando a arma voltar pra mão."
-    },
-    {
-      "b": "Moeda de verdade:",
-      "t": " ícone dourado no lugar do símbolo de texto; pacote ~600 KB mais leve sem áudios mortos."
-    },
-    {
-      "b": "Esqueleto do monstro:",
-      "t": " 17 ossos, patrulha em pé, caça de quatro, desaba e levanta animado."
-    },
-    {
-      "b": "Personagens:",
-      "t": " agachar com joelho dobrado e cabeça virando antes do tronco no multiplayer."
-    },
-    {
-      "b": "Tábuas do corredor:",
-      "t": " placa de proteção só onde há parede atrás — fora das portas, da passagem da escadaria e da coluna leste, sem trecho flutuando sobre passagem."
-    },
-    {
-      "b": "Loja e equipamentos:",
-      "t": " confirmação e sucesso em toda compra, saldo na hora, aba MEUS EQUIPAMENTOS (armas/equipamentos/sobreviventes) e tela de preparação com 6 espaços antes da partida, no solo e no lobby. Desequipado fica guardado; permanente nunca se perde."
-    },
-    {
-      "b": "Correções da auditoria:",
-      "t": " versão exibida certa no menu, nos códigos e na pausa; manifesto de atualização válido; pacote completo com ícones, garrafa, rato e abertura NOXIUM."
-    },
-    {
-      "b": "Atualização:",
-      "t": " baixa só os arquivos alterados e mantém a versão anterior se algo falhar. Progresso, moedas e compras ficam."
-    }
+    "Analógico virtual corrigido: segundo dedo não rouba o controle e toque cancelado não trava o movimento.",
+    "Piscadas pretas reduzidas: governador de FPS não oscila mais nem recompila sombra em partida.",
+    "Tela de preparação reformulada: resumo grande do que você leva, slots com nome e cartões legíveis."
   ],
   "compatibility": {
     "platform": "Android",
@@ -90,9 +53,9 @@ var manifest = {
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.35.apk",
+    "apkFileName": "0317-Beta2.36.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.35.zip",
+    "zipFileName": "03-17-Beta2.36.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -139,6 +102,13 @@ var manifest = {
     "assets/noxium-games.jpg"
   ],
   "history": [
+    {
+      "version": "Beta2.35",
+      "releasedAt": "2027-01-02",
+      "title": "Esqueleto no monstro, personagens vivos e correções da auditoria",
+      "image": "assets/menu-novo.jpg",
+      "summary": "Monstro com esqueleto, personagens agachando com joelho, efeitos por preset, tábuas fora das passagens e correções da auditoria."
+    },
     {
       "version": "Beta2.34",
       "releasedAt": "2027-01-02",
@@ -758,7 +728,7 @@ var manifest = {
       "assets/noxium-games.jpg"
     ],
     "fileHashes": {
-      "index.html": "e29b8fe00383075ac489978ff02b1b49871e549191ae5a55a1c3fb0d9a55602e",
+      "index.html": "3a1397268e78d0752047f71606e1b742392a16460ebd982405b3b86f079cf161",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/bigfoot.glb": "c2a9b4f315dd874aeea5f1e05afa3a95eda8680d1c10519d7f973613f232d323",
       "assets/capa-apk.jpg": "8308a647274cd08578440fed6b6f2e5542b6f710ea07b334d9861586e18e0647",
@@ -795,14 +765,14 @@ var manifest = {
       "assets/icons/tranqGun.webp": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780",
       "assets/noxium-games.jpg": "56fda71fdf015be529602a3a8537dfd09f548056ffcb69a8a943572d9c6dabe0"
     },
-    "totalBytes": 13720942,
+    "totalBytes": 13725593,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "e29b8fe00383075ac489978ff02b1b49871e549191ae5a55a1c3fb0d9a55602e",
+    "index.html": "3a1397268e78d0752047f71606e1b742392a16460ebd982405b3b86f079cf161",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/bigfoot.glb": "c2a9b4f315dd874aeea5f1e05afa3a95eda8680d1c10519d7f973613f232d323",
     "assets/capa-apk.jpg": "8308a647274cd08578440fed6b6f2e5542b6f710ea07b334d9861586e18e0647",
@@ -894,12 +864,11 @@ var manifest = {
     "wss": true
   },
   "highlights": [
-    "Monstro com esqueleto de verdade: 17 ossos e animações de patrulha em pé, perseguição de quatro, farejar agachado, atordoado, desabar, levantar, atacar e rugir — mesma forma do modelo, olhos presos na cabeça. Sobreviventes agacham dobrando joelho com pé plantado e viram a cabeça antes do tronco no multiplayer. Tábuas do corredor fora das passagens, loja com confirmação e tela de preparação, e as correções da auditoria da Beta2.33: versão exibida certa, manifesto de atualização válido e pacote completo.",
-    "Esqueleto do monstro: patrulha em pé, caça de quatro igual lobo, atordoado desaba e levanta com animação própria.",
-    "Tábuas do corredor: placa de proteção só onde há parede atrás — fora das portas, da passagem da escadaria e da coluna leste, sem trecho flutuando sobre passagem.",
-    "Loja e equipamentos: confirmação e sucesso em toda compra, saldo na hora, aba MEUS EQUIPAMENTOS e tela de preparação com 6 espaços antes da partida, no solo e no lobby.",
-    "Correções da auditoria: a versão exibida no menu, nos códigos e na pausa é a de verdade, e a atualização baixa o pacote completo, com ícones, sons e abertura NOXIUM."
-  ]
+    "Analógico virtual corrigido: segundo dedo não rouba o controle e toque cancelado não trava o movimento.",
+    "Piscadas pretas reduzidas: governador de FPS não oscila mais nem recompila sombra em partida.",
+    "Tela de preparação reformulada: resumo grande do que você leva, slots com nome e cartões legíveis."
+  ],
+  "version": "Beta2.36"
 };
 if (typeof window !== "undefined") {
   window.__0317Manifest = manifest;

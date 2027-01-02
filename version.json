@@ -1,8 +1,8 @@
 {
   "game": "03:17",
-  "version": "Beta2.35",
-  "versionCode": 68,
-  "preparedAt": "2027-01-02T09:55:00-03:00",
+  "version": "Beta2.36",
+  "versionCode": 69,
+  "preparedAt": "2027-01-02T13:30:00-03:00",
   "entry": "index.html",
   "basePath": ".",
   "optimization": {
@@ -83,13 +83,13 @@
     },
     {
       "path": "assets/manifesto.js",
-      "sizeBytes": 66966,
-      "sha256": "9f3e62823f6b27dfa32ba3d17c75458a6785c589e9e47cdbdac4b43f7abd9e42"
+      "sizeBytes": 64891,
+      "sha256": "415cc6edd017f381b169a644f6885fa2e23707c203f946f196116cef2315c5da"
     },
     {
       "path": "assets/manifesto.json",
-      "sizeBytes": 66298,
-      "sha256": "d30b08c8ef933ab2a34f05a26d735ff34627351f11614a276efe5573aa42b428"
+      "sizeBytes": 64223,
+      "sha256": "006cb11048815be6232f79794ea2e5d9c22f294720d379db172197b87d9dedd7"
     },
     {
       "path": "assets/menu-corredor.webp",
@@ -138,18 +138,18 @@
     },
     {
       "path": "assets/update.js",
-      "sizeBytes": 66966,
-      "sha256": "9f3e62823f6b27dfa32ba3d17c75458a6785c589e9e47cdbdac4b43f7abd9e42"
+      "sizeBytes": 64891,
+      "sha256": "415cc6edd017f381b169a644f6885fa2e23707c203f946f196116cef2315c5da"
     },
     {
       "path": "assets/update.json",
-      "sizeBytes": 66298,
-      "sha256": "d30b08c8ef933ab2a34f05a26d735ff34627351f11614a276efe5573aa42b428"
+      "sizeBytes": 64223,
+      "sha256": "006cb11048815be6232f79794ea2e5d9c22f294720d379db172197b87d9dedd7"
     },
     {
       "path": "index.html",
-      "sizeBytes": 2603315,
-      "sha256": "e29b8fe00383075ac489978ff02b1b49871e549191ae5a55a1c3fb0d9a55602e"
+      "sizeBytes": 2607966,
+      "sha256": "3a1397268e78d0752047f71606e1b742392a16460ebd982405b3b86f079cf161"
     },
     {
       "path": "assets/rato-guincho.mp3",
@@ -232,7 +232,7 @@
       "sha256": "56fda71fdf015be529602a3a8537dfd09f548056ffcb69a8a943572d9c6dabe0"
     }
   ],
-  "totalBytes": 13987470,
+  "totalBytes": 13983821,
   "fileCount": 41,
   "updateServer": {
     "primaryBase": "https://raw.githubusercontent.com/hanzo1307/atualizacoes-jogo./main/",
