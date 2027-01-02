@@ -1,37 +1,34 @@
 {
   "game": "03:17",
   "channel": "beta",
-  "latestVersion": "Beta2.38",
-  "versionCode": 71,
+  "latestVersion": "Beta2.40",
+  "versionCode": 73,
   "releasedAt": "2027-01-02",
   "mandatory": false,
-  "title": "HUD novo da referência",
-  "summary": "HUD redesenhado a partir do print do Renato: objetivo limpo no topo-esquerda, bússola no topo-centro com dificuldade e graus, FPS/moedas/vidas no topo-direita, fôlego/medo com ícones à esquerda, analógico com setas, hotbar 1–6 visível e rolável pros 10 equipamentos, prompt com mão vermelha e cluster direito com ícones SVG grandes pra toque no Moto g34 em landscape. Funções e editor de HUD preservados.",
+  "title": "Hotbar corrigida: ícones, arrasto e nota completa",
+  "summary": "Correções da hotbar personalizável: ícones de mão e itens de missão visíveis no inventário, arrastar por toque sem a lista rolar e cancelar, nota de atualização sem categorias duplicadas e histórico completo de versões restaurado. Hotbar de 6 espaços livres, HUD sem integridade e fôlego 50% maior preservados.",
   "image": "assets/menu-novo.jpg",
   "categories": {
     "novidades": [
-      "Esqueleto do monstro: 17 ossos, patrulha em pé, caça de quatro, desaba e levanta animado — mesma forma do modelo, olhos presos na cabeça.",
-      "Personagens: agachar com joelho dobrado e pé plantado; no multiplayer a cabeça vira antes do tronco.",
-      "MEUS EQUIPAMENTOS e tela de preparação: compre com confirmação, equipe o que vai levar nos 6 espaços e guarde o resto pra outra partida. Desequipado fica guardado; permanente nunca se perde.",
-      "Arma de fogo na Segurança: 2 itens visíveis garantidos; um pode ser pistola, escopeta ou tranquilizante com munição. Fácil 40%, Médio 35%, Difícil 30%, HARD 25%."
+      "Hotbar estilo Minecraft: 6 espaços livres, arrastar e soltar com toque ou mouse.",
+      "Salvar organização automaticamente, mesmo saindo e entrando no jogo.",
+      "Fôlego com capacidade 50% maior."
     ],
     "melhorias": [
-      "HUD da referência: legibilidade e tamanho de toque em landscape no Moto g34.",
-      "Mapa e luz: ruído procedural de sujeira/mofo/ferrugem, oclusão nos cantos, sombra suave, névoa no feixe da lanterna e brilho nos olhos — tudo por preset de qualidade.",
-      "Itens de progressão visíveis: chave, fusível, cartão, módulo, lanterna e documento de senha aparecem na sala indicada."
+      "Hotbar escura e limpa: ícones centralizados, sem nomes, destaque amarelo só no selecionado.",
+      "HUD sem barra de integridade, elementos reorganizados sem espaço vazio."
     ],
     "correcoes": [
-      "Preparação: tela rola em landscape, ACORDAR fixo e visível, equipar/desequipar alcançável.",
-      "Versão exibida corrigida: menu, códigos secretos e pausa mostram BETA 2.37.",
-      "Tábuas do corredor: placa só onde há parede atrás, fora das portas, da passagem da escadaria e da coluna leste.",
-      "Atualização corrigida: manifesto em script válido e pacote completo, com garrafa, rato, NOXIUM e todos os ícones.",
-      "Loja: confirmação e sucesso em toda compra, saldo atualizado na hora e sem compra duplicada."
+      "Ícones de mão e itens de missão visíveis e centralizados na hotbar do inventário.",
+      "Arrastar item do inventário por toque sem a lista rolar e cancelar o arrasto.",
+      "Nota de atualização sem categorias duplicadas e histórico completo restaurado."
     ]
   },
   "notes": [
-    "HUD novo igual à referência: objetivo limpo, bússola no topo, FPS, moedas e vidas no canto.",
-    "Fôlego e medo com ícones, analógico com setas e hotbar 1–6 grande pra toque (role pra ver os outros equipamentos).",
-    "Botões da direita com ícones: trocar arma, recarregar, correr, atirar, agachar, pular e luz."
+    "Ícones de mão e missão visíveis e centralizados na hotbar do inventário.",
+    "Arrastar item por toque sem a lista rolar e cancelar o arrasto.",
+    "Nota sem categorias duplicadas e histórico completo restaurado (60 versões).",
+    "Hotbar de 6 espaços livres, sem integridade na HUD e fôlego 50% maior preservados."
   ],
   "compatibility": {
     "platform": "Android",
@@ -51,9 +48,9 @@
   },
   "download": {
     "apk": "",
-    "apkFileName": "0317-Beta2.38.apk",
+    "apkFileName": "0317-Beta2.40.apk",
     "zip": "",
-    "zipFileName": "03-17-Beta2.38.zip",
+    "zipFileName": "03-17-Beta2.40.zip",
     "sizeBytes": null,
     "sha256": ""
   },
@@ -100,6 +97,20 @@
     "assets/noxium-games.jpg"
   ],
   "history": [
+    {
+      "version": "Beta2.39",
+      "releasedAt": "2027-01-02",
+      "title": "Hotbar personalizável estilo Minecraft",
+      "image": "assets/menu-novo.jpg",
+      "summary": "Hotbar reformulada: 6 espaços livres estilo Minecraft, arrastar e soltar, organização salva e sincronizada. HUD sem barra de integridade e fôlego 50% maior."
+    },
+    {
+      "version": "Beta2.38",
+      "releasedAt": "2027-01-02",
+      "title": "HUD novo da referência",
+      "image": "assets/menu-novo.jpg",
+      "summary": "HUD redesenhado a partir do print do Renato: objetivo limpo no topo-esquerda, bússola no topo-centro com dificuldade e graus, FPS/moedas/vidas no topo-direita, fôlego/medo com ícones à esquerda, analógico com setas, hotbar 1–6 visível e rolável pros 10 equipamentos, prompt com mão vermelha e cluster direito com ícones SVG grandes pra toque no Moto g34 em landscape. Funções e editor de HUD preservados."
+    },
     {
       "version": "Beta2.37",
       "releasedAt": "2027-01-02",
@@ -740,7 +751,7 @@
       "assets/noxium-games.jpg"
     ],
     "fileHashes": {
-      "index.html": "76b8b5a78c60eb4ded76ce2cfb66541f4985e5ec627f877b67bcbb52bc02b1e8",
+      "index.html": "68fe448428e580a5caeebe8ab01a5a1431278002ebccf16a93bd884fdde08327",
       "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
       "assets/bigfoot.glb": "c2a9b4f315dd874aeea5f1e05afa3a95eda8680d1c10519d7f973613f232d323",
       "assets/capa-apk.jpg": "8308a647274cd08578440fed6b6f2e5542b6f710ea07b334d9861586e18e0647",
@@ -777,14 +788,14 @@
       "assets/icons/tranqGun.webp": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780",
       "assets/noxium-games.jpg": "56fda71fdf015be529602a3a8537dfd09f548056ffcb69a8a943572d9c6dabe0"
     },
-    "totalBytes": 13744593,
+    "totalBytes": 13758512,
     "requiresReinstall": false,
     "rollback": "automatic-on-failed-first-boot",
     "preservesData": true,
     "worksOfflineAfterApply": true
   },
   "fileHashes": {
-    "index.html": "76b8b5a78c60eb4ded76ce2cfb66541f4985e5ec627f877b67bcbb52bc02b1e8",
+    "index.html": "68fe448428e580a5caeebe8ab01a5a1431278002ebccf16a93bd884fdde08327",
     "assets/amem-radio.mp3": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
     "assets/bigfoot.glb": "c2a9b4f315dd874aeea5f1e05afa3a95eda8680d1c10519d7f973613f232d323",
     "assets/capa-apk.jpg": "8308a647274cd08578440fed6b6f2e5542b6f710ea07b334d9861586e18e0647",
@@ -876,9 +887,9 @@
     "wss": true
   },
   "highlights": [
-    "HUD novo igual à referência: objetivo limpo, bússola no topo, FPS, moedas e vidas no canto.",
-    "Fôlego e medo com ícones, analógico com setas e hotbar 1–6 grande pra toque (role pra ver os outros equipamentos).",
-    "Botões da direita com ícones: trocar arma, recarregar, correr, atirar, agachar, pular e luz."
+    "Ícones de mão e missão visíveis e centralizados na hotbar do inventário.",
+    "Arrastar item por toque sem a lista rolar e cancelar o arrasto.",
+    "Nota sem categorias duplicadas e histórico completo restaurado (60 versões)."
   ],
-  "version": "Beta2.38"
+  "version": "Beta2.40"
 }
