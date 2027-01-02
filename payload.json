@@ -19,14 +19,12 @@
       "sha256": "c2a9b4f315dd874aeea5f1e05afa3a95eda8680d1c10519d7f973613f232d323",
       "encoding": "base64-parts",
       "parts": [
-        ".payload/bigfoot.glb.part000",
-        ".payload/bigfoot.glb.part001",
-        ".payload/bigfoot.glb.part002",
-        ".payload/bigfoot.glb.part003",
-        ".payload/bigfoot.glb.part004",
-        ".payload/bigfoot.glb.part005",
-        ".payload/bigfoot.glb.part006",
-        ".payload/bigfoot.glb.part007"
+        ".payload/bigfoot-beta235.glb.part000",
+        ".payload/bigfoot-beta235.glb.part001",
+        ".payload/bigfoot-beta235.glb.part002",
+        ".payload/bigfoot-beta235.glb.part003",
+        ".payload/bigfoot-beta235.glb.part004",
+        ".payload/bigfoot-beta235.glb.part005"
       ]
     },
     "assets/capa-apk.jpg": {
@@ -157,8 +155,7 @@
       "encoding": "base64-parts",
       "parts": [
         ".payload/surv-male-b.glb.part000",
-        ".payload/surv-male-b.glb.part001",
-        ".payload/surv-male-b.glb.part002"
+        ".payload/surv-male-b.glb.part001"
       ]
     },
     "assets/menu-novo.jpg": {
@@ -182,7 +179,7 @@
       "sha256": "ccef900fe5b6fcab1f24228fdfac90ca7feaef61124acfa7db292e49eb99c680",
       "encoding": "base64-parts",
       "parts": [
-        ".payload/balas.webp.part000"
+        ".payload/icons-balas.webp.part000"
       ]
     },
     "assets/icons/bandagem.webp": {
@@ -190,7 +187,7 @@
       "sha256": "f7a8a1faccbc882af7480fda1fe0c51fa5ee98890511ceaffee00445f878016f",
       "encoding": "base64-parts",
       "parts": [
-        ".payload/bandagem.webp.part000"
+        ".payload/icons-bandagem.webp.part000"
       ]
     },
     "assets/icons/bastao.webp": {
@@ -198,7 +195,7 @@
       "sha256": "3b1d438e06924674ae839ad3d4d682f1ed12dcb602ecbbe9f0c601a72ad41fd7",
       "encoding": "base64-parts",
       "parts": [
-        ".payload/bastao.webp.part000"
+        ".payload/icons-bastao.webp.part000"
       ]
     },
     "assets/icons/cartuchos.webp": {
@@ -206,7 +203,7 @@
       "sha256": "17afd77fa18e75e07102229bc796c5c101708b3bb3ff0860821b2344a49cc884",
       "encoding": "base64-parts",
       "parts": [
-        ".payload/cartuchos.webp.part000"
+        ".payload/icons-cartuchos.webp.part000"
       ]
     },
     "assets/icons/choque.webp": {
@@ -214,7 +211,7 @@
       "sha256": "ccae9459ada07221eeab495fe00068b424aa9bb492783e0b092069b76ca801ca",
       "encoding": "base64-parts",
       "parts": [
-        ".payload/choque.webp.part000"
+        ".payload/icons-choque.webp.part000"
       ]
     },
     "assets/icons/dardos.webp": {
@@ -222,7 +219,7 @@
       "sha256": "a69aba322974cff089699d79be05131f164dc8f74ba1b7d65d4b7637567d1a1d",
       "encoding": "base64-parts",
       "parts": [
-        ".payload/dardos.webp.part000"
+        ".payload/icons-dardos.webp.part000"
       ]
     },
     "assets/icons/escopeta.webp": {
@@ -230,7 +227,7 @@
       "sha256": "a7384e90bc77f121c2e08e3a84d63ea42f0188f544dd549d51b3382bbeabe062",
       "encoding": "base64-parts",
       "parts": [
-        ".payload/escopeta.webp.part000"
+        ".payload/icons-escopeta.webp.part000"
       ]
     },
     "assets/icons/garrafa.webp": {
@@ -238,7 +235,7 @@
       "sha256": "875f6a3bf4b44bae7bf70ad2f5330216d9e3abd26f6424a6ec8e08303642d415",
       "encoding": "base64-parts",
       "parts": [
-        ".payload/garrafa.webp.part000"
+        ".payload/icons-garrafa.webp.part000"
       ]
     },
     "assets/icons/lanterna.webp": {
@@ -246,7 +243,7 @@
       "sha256": "5403cab9c92f9962072aadddbb16a5049be5b68f947f3e489c5cf42b5a246ea4",
       "encoding": "base64-parts",
       "parts": [
-        ".payload/lanterna.webp.part000"
+        ".payload/icons-lanterna.webp.part000"
       ]
     },
     "assets/icons/pilhas.webp": {
@@ -254,7 +251,7 @@
       "sha256": "91bd3055a46d95a9c78a1f9d4e9341b521c0af341b14e725213690a6c2dc6ab4",
       "encoding": "base64-parts",
       "parts": [
-        ".payload/pilhas.webp.part000"
+        ".payload/icons-pilhas.webp.part000"
       ]
     },
     "assets/icons/pistola.webp": {
@@ -262,7 +259,7 @@
       "sha256": "4858ceafef318030c3e5d1f372163e79ee1d2454f7484653307303fc28cf7fbf",
       "encoding": "base64-parts",
       "parts": [
-        ".payload/pistola.webp.part000"
+        ".payload/icons-pistola.webp.part000"
       ]
     },
     "assets/icons/remedio.webp": {
@@ -270,7 +267,7 @@
       "sha256": "7a3df04d48fe9fec95a9a76b42010fd8a79cf98259341e68a69a34eb2aa4d8f4",
       "encoding": "base64-parts",
       "parts": [
-        ".payload/remedio.webp.part000"
+        ".payload/icons-remedio.webp.part000"
       ]
     },
     "assets/icons/sinalizador.webp": {
@@ -278,7 +275,7 @@
       "sha256": "286fe8296cfd011ec4d2c57af93249e16efb55891cf4b2c771364cc22d1d961b",
       "encoding": "base64-parts",
       "parts": [
-        ".payload/sinalizador.webp.part000"
+        ".payload/icons-sinalizador.webp.part000"
       ]
     },
     "assets/icons/tranqGun.webp": {
@@ -286,7 +283,7 @@
       "sha256": "02de9b3e5b3d6683c24c8021a0bf56ca4a249aca302f8a85426109c7c8735780",
       "encoding": "base64-parts",
       "parts": [
-        ".payload/tranqGun.webp.part000"
+        ".payload/icons-tranqGun.webp.part000"
       ]
     },
     "assets/noxium-games.jpg": {
