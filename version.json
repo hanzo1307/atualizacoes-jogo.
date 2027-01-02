@@ -1,8 +1,8 @@
 {
   "game": "03:17",
-  "version": "Beta2.31",
-  "versionCode": 64,
-  "preparedAt": "2026-12-31T11:58:45-03:00",
+  "version": "Beta2.35",
+  "versionCode": 68,
+  "preparedAt": "2027-01-02T09:55:00-03:00",
   "entry": "index.html",
   "basePath": ".",
   "optimization": {
@@ -32,24 +32,14 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "path": "assets/amem-final.mp3",
-      "sizeBytes": 90640,
-      "sha256": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb"
-    },
-    {
       "path": "assets/amem-radio.mp3",
       "sizeBytes": 60640,
       "sha256": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f"
     },
     {
-      "path": "assets/amem-sussurro.mp3",
-      "sizeBytes": 68896,
-      "sha256": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5"
-    },
-    {
       "path": "assets/bigfoot.glb",
-      "sizeBytes": 4271048,
-      "sha256": "ebd1aa9b2de42b441609d47d16365a2642a28fa08229764edbe4fe99c5f669d6"
+      "sizeBytes": 5094776,
+      "sha256": "c2a9b4f315dd874aeea5f1e05afa3a95eda8680d1c10519d7f973613f232d323"
     },
     {
       "path": "assets/capa-apk.jpg",
@@ -93,13 +83,13 @@
     },
     {
       "path": "assets/manifesto.js",
-      "sizeBytes": 112407,
-      "sha256": "7c023dadfa05c6b39ea15fc748db74c933499fbc94d904e4fa70ba61bbaa4955"
+      "sizeBytes": 66966,
+      "sha256": "9f3e62823f6b27dfa32ba3d17c75458a6785c589e9e47cdbdac4b43f7abd9e42"
     },
     {
       "path": "assets/manifesto.json",
-      "sizeBytes": 112260,
-      "sha256": "8e5284b4742a4e2c9ce8cef003047e5779b3cbb28f265fb29494e0c08305aede"
+      "sizeBytes": 66298,
+      "sha256": "d30b08c8ef933ab2a34f05a26d735ff34627351f11614a276efe5573aa42b428"
     },
     {
       "path": "assets/menu-corredor.webp",
@@ -147,24 +137,19 @@
       "sha256": "fad00f6b6e48f0c948dd9b8608aeb14a11fd266db645056608ab7d6f2c3dec8c"
     },
     {
-      "path": "assets/temporex-numbers.mp3",
-      "sizeBytes": 440155,
-      "sha256": "f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf"
-    },
-    {
       "path": "assets/update.js",
-      "sizeBytes": 112407,
-      "sha256": "7c023dadfa05c6b39ea15fc748db74c933499fbc94d904e4fa70ba61bbaa4955"
+      "sizeBytes": 66966,
+      "sha256": "9f3e62823f6b27dfa32ba3d17c75458a6785c589e9e47cdbdac4b43f7abd9e42"
     },
     {
       "path": "assets/update.json",
-      "sizeBytes": 112260,
-      "sha256": "8e5284b4742a4e2c9ce8cef003047e5779b3cbb28f265fb29494e0c08305aede"
+      "sizeBytes": 66298,
+      "sha256": "d30b08c8ef933ab2a34f05a26d735ff34627351f11614a276efe5573aa42b428"
     },
     {
       "path": "index.html",
-      "sizeBytes": 2580493,
-      "sha256": "8b5e800851c9517afdbaef7a9318d0719617e9fb026f36b4cf6de97c9d757b8c"
+      "sizeBytes": 2603315,
+      "sha256": "e29b8fe00383075ac489978ff02b1b49871e549191ae5a55a1c3fb0d9a55602e"
     },
     {
       "path": "assets/rato-guincho.mp3",
@@ -247,8 +232,8 @@
       "sha256": "56fda71fdf015be529602a3a8537dfd09f548056ffcb69a8a943572d9c6dabe0"
     }
   ],
-  "totalBytes": 13923417,
-  "fileCount": 44,
+  "totalBytes": 13987470,
+  "fileCount": 41,
   "updateServer": {
     "primaryBase": "https://raw.githubusercontent.com/hanzo1307/atualizacoes-jogo./main/",
     "fallbackBase": "https://cdn.jsdelivr.net/gh/hanzo1307/atualizacoes-jogo.@main/",

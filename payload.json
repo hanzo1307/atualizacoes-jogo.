@@ -1,19 +1,11 @@
 {
   "game": "03:17",
-  "version": "Beta2.31",
-  "versionCode": 64,
+  "version": "Beta2.35",
+  "versionCode": 68,
   "primaryBase": "https://raw.githubusercontent.com/hanzo1307/atualizacoes-jogo./main/",
   "fallbackBase": "https://cdn.jsdelivr.net/gh/hanzo1307/atualizacoes-jogo.@main/",
   "applyRule": "baixar partes em ordem da base principal; em falha HTTP/rede tentar fallback; decodificar base64; validar sizeBytes e SHA-256 de TODOS os arquivos antes de aplicar; qualquer falha = nao aplicar nada e manter a versao anterior instalada",
   "files": {
-    "assets/amem-final.mp3": {
-      "sizeBytes": 90640,
-      "sha256": "0506f96c4bac861e7c50213bd56aa14e15b85773d553594782dd87646e76fefb",
-      "encoding": "base64-parts",
-      "parts": [
-        ".payload/amem-final.mp3.part000"
-      ]
-    },
     "assets/amem-radio.mp3": {
       "sizeBytes": 60640,
       "sha256": "cf23791d8f0250466f9af2cd1a6b8da9318e2c1f2856dedb62bc2cbae291409f",
@@ -22,24 +14,17 @@
         ".payload/amem-radio.mp3.part000"
       ]
     },
-    "assets/amem-sussurro.mp3": {
-      "sizeBytes": 68896,
-      "sha256": "d91fc40ad18651d854dec6e7e022ac763da8dd8b9eb34e54692db3b56f6f5bd5",
-      "encoding": "base64-parts",
-      "parts": [
-        ".payload/amem-sussurro.mp3.part000"
-      ]
-    },
     "assets/bigfoot.glb": {
-      "sizeBytes": 4271048,
-      "sha256": "ebd1aa9b2de42b441609d47d16365a2642a28fa08229764edbe4fe99c5f669d6",
+      "sizeBytes": 5094776,
+      "sha256": "c2a9b4f315dd874aeea5f1e05afa3a95eda8680d1c10519d7f973613f232d323",
       "encoding": "base64-parts",
       "parts": [
-        ".payload/bigfoot.glb.part000",
-        ".payload/bigfoot.glb.part001",
-        ".payload/bigfoot.glb.part002",
-        ".payload/bigfoot.glb.part003",
-        ".payload/bigfoot.glb.part004"
+        ".payload/bigfoot-beta235.glb.part000",
+        ".payload/bigfoot-beta235.glb.part001",
+        ".payload/bigfoot-beta235.glb.part002",
+        ".payload/bigfoot-beta235.glb.part003",
+        ".payload/bigfoot-beta235.glb.part004",
+        ".payload/bigfoot-beta235.glb.part005"
       ]
     },
     "assets/capa-apk.jpg": {
@@ -171,14 +156,6 @@
       "parts": [
         ".payload/surv-male-b.glb.part000",
         ".payload/surv-male-b.glb.part001"
-      ]
-    },
-    "assets/temporex-numbers.mp3": {
-      "sizeBytes": 440155,
-      "sha256": "f2deca46b513ec757ece814defa53e25e9bced16cbfee9ba1fcbc961ae98d2cf",
-      "encoding": "base64-parts",
-      "parts": [
-        ".payload/temporex-numbers.mp3.part000"
       ]
     },
     "assets/menu-novo.jpg": {
